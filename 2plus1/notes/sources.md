@@ -136,3 +136,37 @@ Related searches also return [An, Chen and Yin, 2206.14012](https://arxiv.org/ab
 on a multiple-speed elasticity system, a different problem.
 This is a targeted comparison of the passages above, with no full
 proof audit, exhaustive literature search or priority claim.
+
+## Comparison for the positive gradient question
+
+The precise question is whether the null identity alone in the
+homogeneous reduced scalar equation gives existence at ordinary
+\(H^{11/4}\times H^{7/4}\). I checked A. Ai, M. Ifrim and D. Tataru,
+[arXiv:2110.15296v2, pp. 3–4](https://arxiv.org/pdf/2110.15296v2#page=3),
+(1.4)–(1.13), and [pp. 6–7](https://arxiv.org/pdf/2110.15296v2#page=6),
+Definition 1.2, (1.18), Theorem 1.3 and (1.19). Their nonlinear
+null condition specializes to (1) of [the gradient derivation](04-gradient-sufficiency.md).
+The equation in Theorem 1.3 is the timelike minimal graph equation.
+The metric is \(m+du\otimes du\) with Minkowski signature
+\((-+\cdots+)\). In this problem the covariant equation has
+the reduced expression (1.8). The null verification is in
+[Section 3.5, p. 19](https://arxiv.org/pdf/2110.15296v2#page=19).
+This uses special metric identities.
+
+In two space dimensions their critical order is \(2\), and
+(1.19) takes the potential order strictly above \(19/8\).
+The ordinary pair has Fourier weights \(\langle\xi\rangle^s\)
+and \(\langle\xi\rangle^{s-1}\) in \(L^2\). Their initial
+constraint is \(u_1^2-|\nabla u_0|^2<1\), with no small Sobolev
+norm requirement. The conclusions include continuity in the
+data topology, persistence of higher regularity and uniqueness
+as smooth limits. On a compactly admissible datum in this special
+case one can take the prescribed convolution approximations by
+ordinary norm convergence, uniform convergence of the gradient,
+the common local time and persistence. This last application is
+our inference. The theorem does not prescribe the selection
+rule of the overview. Its range includes the proposed endpoint
+for that metric, but the theorem statement supplies no general
+implication from Definition 1.2 to solvability for arbitrary
+symbols. This comparison is with the indicated preprint, with
+no claim to have audited the full proof or subsequent literature.

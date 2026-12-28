@@ -13,9 +13,12 @@ class and the continuous endpoint class without selection the scalar
 criterion is conformality, with the same local or all-data quantifier
 as in the question. The proof without selection uses
 [the continuation, Sections 8–12](03-scalar-comparison.md).
-For the homogeneous gradient problem the cubic null
-identity on a neighborhood of zero is necessary for universal
-small-data solvability. Section 8 spells out both conclusions.
+For the homogeneous gradient problem this note gives necessity
+of the cubic null identity on a neighborhood of zero for universal
+small-data solvability. The [gradient continuation](04-gradient-sufficiency.md)
+gives a separate derivation of sufficiency, including an all-data
+version with the identity throughout the admissible ball.
+Section 8 spells out the quantifiers.
 The strongest smooth lifespan bound for the original data is (47).
 
 | Hypothesis used on the negative side | Conclusion for a defective background | Proof |
@@ -814,8 +817,10 @@ defect vanishes at zero.
   \]
   Otherwise choose a sequence of defective states tending to zero
   and use Section 6. The all-data version requires the identity
-  throughout \(B_\rho\), using the larger cutoff there. No converse
-  for general gradient symbols follows from this test.
+  throughout \(B_\rho\), using the larger cutoff there. For the
+  converses see [the energy argument](04-gradient-sufficiency.md),
+  Sections 10 and 13. Its hypotheses use the identity on an open
+  set containing the initial state range.
 
 The negative assertions use one datum per obstruction, with a common
 support ball for the small-data family. For the monotone profile every
@@ -1645,8 +1650,8 @@ It does not continue any solution through it.
 
 The two requested **proper** necessity statements and the scalar
 converse close under the stated hypotheses. The continuation below
-also removes selection from both endpoint obstructions. Gradient
-sufficiency remains separate.
+also removes selection from both endpoint obstructions. The
+gradient converse requires a separate estimate, linked below.
 
 **Original scalar gap, now addressed.** The first missing
 step in the argument above was comparison of a continuous endpoint weak solution
@@ -1732,6 +1737,15 @@ The zero-difference argument in Section 9 of the scalar continuation
 cannot give this estimate with nonzero rough data. Even a uniform
 bound would still require a passage to continuous endpoint
 solutions with traces and selection.
+
+**Continuation of the gradient test.** The [fourth note](04-gradient-sufficiency.md)
+retains the mixed example, treats the two characteristic modes for
+a general symbol and derives a corrected energy bound (35).
+Section 10 there treats the original traces and selection, Sections
+11–13 treat variations, uniqueness and localization, and Section 14
+records the strict range obtained by varying the powers. These
+are author calculations and self-checks. The first open lower
+order in that argument is \(30/11\) for the potential.
 
 All conclusions concern the stated equations and solution classes.
 The arguments give upper lifespan bounds for the exact data

@@ -1275,9 +1275,10 @@ geometric high-frequency sum. This is impossible.
   from the cubic energy estimate. That conclusion for exact
   mollifications rests on the independent moving-disk argument
   of Section 13 in the obstruction note.
-* **Open question.** The neighborhood cubic identity for a
-  gradient symbol is necessary under the stated universal
-  quantifier. Its sufficiency remains unresolved here. A concrete
-  mixed-coefficient test is given at the end of the obstruction
-  note. All comparisons in this continuation are author
+* **Separate gradient question.** The neighborhood cubic identity
+  for a gradient symbol is necessary under the stated universal
+  quantifier. The mixed-coefficient test at the end of the
+  obstruction note and a derivation of the converse are pursued
+  in the [gradient continuation](04-gradient-sufficiency.md).
+  All comparisons in this scalar continuation are author
   calculations and self-checks.
