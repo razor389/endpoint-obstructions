@@ -1,0 +1,2344 @@
+% Run pdflatex, bibtex, pdflatex, pdflatex on paper-III.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[width=158mm,height=238mm,headheight=14pt,headsep=7mm,footskip=11mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,enumitem,booktabs}
+\usepackage[final]{microtype}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{RGB}{22,67,85}
+\usepackage[bookmarksnumbered=true,colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,
+ pdftitle={Nonlinear nullity and endpoint well-posedness for quasilinear waves in two space dimensions},
+ pdfauthor={}]{hyperref}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\scshape Nonlinear nullity and endpoint well-posedness}
+\fancyhead[R]{\small\itshape Quasilinear waves in two space dimensions}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlist[enumerate]{leftmargin=*,label=\textup{(\roman*)},itemsep=3pt,topsep=4pt}
+\setlength{\parindent}{1.3em}
+\setlength{\emergencystretch}{1.6em}
+\setcounter{secnumdepth}{2}
+\allowdisplaybreaks[2]
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb R}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\XX}{\mathcal X}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\der}{\partial}
+\newcommand{\dt}{\partial_t}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\la}{\lambda}
+\newcommand{\om}{\omega}
+\newcommand{\tht}{\vartheta}
+\newcommand{\sig}{\sigma}
+\newcommand{\av}[1]{\langle #1\rangle}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\cN}{\mathcal N}
+\newcommand{\cT}{\mathcal T}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\Op}{\operatorname{Op}}
+\newcommand{\weyl}{\operatorname{Op}^{w}}
+\newcommand{\secref}[1]{Section~\ref{#1}}
+\newcommand{\eqN}{\eqref{eq:null}}
+\newcommand{\eqG}{\eqref{eq:wave}}
+\newcommand{\bn}{b_*}
+\newcommand{\tP}{\widetilde P}
+\newcommand{\bxi}{\xi'}
+\newcommand{\rd}{\,d}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries Nonlinear nullity and endpoint well-posedness\\[3pt]
+for quasilinear waves in two space dimensions\par}
+\end{center}
+\smallskip
+
+\begin{abstract}
+We study a scalar wave equation whose principal symbol depends
+smoothly on the gradient and acts on the coordinate Hessian.
+If the derivative of the symbol in every characteristic covector
+direction vanishes on two copies of that covector, throughout a
+neighborhood of the initial state range, we obtain local well-posedness
+in the ordinary spaces $H^{11/4}\times H^{7/4}$ on the plane.
+Uniqueness holds in the continuous solution class. Smooth
+approximations converge strongly on a common interval. We construct
+a frequency-dependent energy for the gradient and a separate
+$L^2$ energy for its variations. A transport correction handles
+low coefficient frequencies and a trilinear correction handles
+the remaining interactions. We use one angular zero at coincidence,
+with the original time slices and without a variational hypothesis.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+For a wave with gradient-dependent speed, an estimate based on
+the supremum norm of the spatial derivative of the state can
+lose a quarter derivative at the two-dimensional wave endpoint.
+The question here is whether the absence of self-steepening along
+every characteristic direction suffices at that endpoint. There
+are two different difficulties. The speed of a short wave depends
+on all the longer waves, including waves nearly parallel to it.
+Also the linearized equation can put the derivative on the
+background when the variation has much lower frequency.
+We treat these difficulties in the energy, using the same
+characteristic roots for both estimates.
+
+\subsection{Equation and result}
+
+Write $x^0=t$, $x=(x^1,x^2)$, and use spacetime indices
+$a,b,c=0,1,2$ and spatial indices $h,k=1,2$. Repeated coordinate
+indices are summed. Let $q(p)$ be a smooth real symmetric
+contravariant matrix of signature $(-++)$ with $q^{00}<0$
+on a neighborhood of $\overline{B_\rho(0)}\subset\R^3$.
+Thus the time slices are spacelike. The coordinate time vector
+need not be timelike. Consider
+\begin{equation}\label{eq:wave}
+        q^{ab}(p)\der_a\der_b\phi=0,\qquad
+        p=\der\phi=(\phi_t,\nabla\phi)\in B_\rho(0).
+\end{equation}
+This is the homogeneous reduced equation. There is no derivative
+of a volume density or of a metric in \eqG. On an open set
+$\mathcal O\subset B_\rho(0)$ we impose
+\begin{equation}\label{eq:null}
+     dq(p)[\xi](\xi,\xi)
+        =\der_{p_c}q^{ab}(p)\xi_c\xi_a\xi_b=0
+        \quad\text{whenever } q^{ab}(p)\xi_a\xi_b=0,\quad p\in\mathcal O .
+\end{equation}
+The cone in this condition varies with the state.
+
+Use the inhomogeneous $L^2$ Sobolev spaces of $\R^2$ with
+Fourier weight $\av{\xi}^r=(1+|\xi|^2)^{r/2}$ in $H^r$.
+Use sum norms on pairs and put
+\[
+  s=7/4,\qquad \sig=s-1=3/4,\qquad
+  \HH^r=H^r\times H^{r-1},\qquad
+  \XX^r_T=C([0,T];H^r)\cap C^1([0,T];H^{r-1}).
+\]
+Data $(F,G)\in\HH^{s+1}$ are admissible if
+$p_{\rm in}=(G,\nabla F)$ takes values in $B_\rho(0)$.
+Its range closure $K$ is compact in that ball, since
+$H^s\subset C_0$. In particular $0\in K$. A continuous endpoint
+solution is a real $\phi\in\XX_T^{s+1}$ with the given two
+traces and admissible state, satisfying in distributions
+\begin{equation}\label{eq:solved}
+   \phi_{tt}=-(q^{00}(p))^{-1}
+       \big(2q^{0h}(p)\phi_{th}+q^{hk}(p)\phi_{hk}\big).
+\end{equation}
+The right side belongs to $C_t H^{s-1}$ by the product bounds
+below. Smooth Sobolev data and solutions are in all higher
+Sobolev orders.
+
+\begin{theorem}\label{thm:main}
+Assume $K\subset\mathcal O$ and \eqN. There are $T>0$ and an
+open neighborhood of $(F,G)$ in $\HH^{11/4}$ with the following
+properties.
+\begin{enumerate}
+\item Each datum in the neighborhood has a continuous endpoint
+solution through $T$. The states stay in a common compact subset
+of $\mathcal O$. The solution is unique among admissible continuous
+endpoint solutions on the common interval, without any approximation
+requirement on a competitor.
+\item The solution map into $\XX_T^{11/4}$ is continuous. For two
+solutions in this neighborhood one also has
+\begin{equation}\label{eq:weaklip}
+ \sup_{0\le t\le T}\norm{p^1(t)-p^2(t)}_2
+                 \le C\norm{p^1_{\rm in}-p^2_{\rm in}}_2 .
+\end{equation}
+Data in $\HH^r$, $r>11/4$, yield solutions in $\XX_T^r$.
+\item For any smooth Sobolev data converging to $(F,G)$ in
+$\HH^{11/4}$, all sufficiently late smooth solutions exist
+through $T$ and converge in $\XX_T^{11/4}$. This holds in
+particular for
+\begin{equation}\label{eq:moll}
+       (\eta_\eps*F,\eta_\eps*G),\qquad
+       \eta_\eps(x)=\eps^{-2}\eta(x/\eps),
+\end{equation}
+as $\eps\downarrow0$, for each nonnegative $\eta\in C^\infty_c$
+of integral one.
+\item There is finite propagation. With $V$ any strict upper
+bound for the causal speeds on the admissible ball, agreement
+of the two initial traces on $B(y,R)$ implies agreement in
+$B(y,R-Vt)$ while $0\le t\le T$ and $Vt<R$. In particular
+compact support propagates at finite speed.
+\end{enumerate}
+If \eqN\ holds around zero, one common interval works for all
+sufficiently small data. No support bound enters that smallness.
+\end{theorem}
+
+The maximal speed $V_0$ is given in \eqref{eq:speed}.
+The time assertion is local,
+and the compact neighborhood in the theorem can be reduced by
+reducing the time and data neighborhood. A negative time interval
+can also be obtained by reflecting time and the temporal component
+of the state in the symbol.
+
+\subsection{Quantifiers and the complementary obstruction}
+
+Fix any kernel as in \eqref{eq:moll}. A continuous solution
+is \emph{proper} if on each $0<\tau<T$ it is the distributional
+limit on $(0,\tau)\times\R^2$ of smooth
+admissible full-space solutions on $[0,\tau]$ with those exact
+mollified traces along some $\eps_j\downarrow0$. No bound on
+the sequence is required and it may depend on $\tau$.
+Theorem~\ref{thm:main} supplies the full limit, in a stronger
+topology, for every such kernel.
+
+\begin{corollary}[Using the necessity result of \cite{II}]\label{cor:iff}
+For compactly supported admissible data the following
+characterizations hold subject to the obstruction theorem
+of \cite{II}.
+\begin{enumerate}
+\item Local solvability in the continuous endpoint class for
+every sufficiently small datum is equivalent to \eqN\ on
+some neighborhood of zero.
+\item Local solvability in that class for every admissible datum
+is equivalent to \eqN\ throughout $B_\rho(0)$.
+\end{enumerate}
+In both statements one can require proper solutions or the
+local well-posedness conclusions of Theorem~\ref{thm:main}.
+The same equivalences hold with no support restriction.
+Local time may depend on the datum in the all-data assertion.
+\end{corollary}
+\begin{proof}
+For sufficiency take $\mathcal O$ as indicated, using Sobolev
+embedding for the small-data assertion. Necessity is precisely
+the implication of \cite[Theorems 1.3 and 1.4]{II} for continuous
+solutions with compactly supported data, which are included
+also in the unrestricted quantifiers.
+\end{proof}
+In fact, in either universal assertion it suffices to ask
+that for each datum the smooth admissible solutions of
+\eqref{eq:moll} exist on some common positive interval along
+some sequence $\eps_j\downarrow0$. Sufficiency follows from
+Theorem~\ref{thm:main}. In the absence of the corresponding
+nullity, \cite[Theorem 1.4]{II} gives compact counterexamples
+with smooth lifespans tending to zero for every such kernel,
+arbitrarily small in case \textup{(i)}.
+
+These necessity statements concern universal quantifiers.
+We make no necessity claim about the range of one solvable
+datum. No part of the proof of Theorem~\ref{thm:main} uses
+the corollary or any result from the companion manuscript.
+
+
+\subsection{Context}
+
+Smith and Tataru \cite[Definition 1.1 and Theorem 1.2]{ST}
+treat wave equations with coefficients depending on the field and
+a quadratic derivative source, with normalized time coefficient
+and the smoothness and boundedness assumptions on p.~291.
+In dimension two the field order is strictly above $7/4$.
+Their uniqueness class includes $du\in L^2_t L^\infty_x$.
+For the gradient-dependent interpretation see
+\cite[Theorem 1.1 and footnote 1]{AIT}. The generic order
+for the potential is then strictly above $11/4$. Our argument
+at equality does not assume a spacetime supremum estimate for
+the Hessian.
+
+Condition \eqN\ is the gradient-dependent case of the condition
+in Tataru \cite[Definition 11]{T} and Ai, Ifrim and Tataru
+\cite[Definition 1.2]{AIT}. The question of improvement below the
+generic threshold motivated by this condition is distinct from
+the question at equality studied here. In the language of
+Ferapontov and Moss \cite[(3), Theorem 1 and Section 3]{FM},
+we are considering linearly degenerate equations, related there
+to quadratic line complexes. Indeed the homogeneous cubic in
+\eqN\ is a linear form times the quadratic symbol. To see this,
+divide in $\xi_0$ by $q(p)[\xi,\xi]$. For each nonzero spatial
+covector the remainder has degree at most one and vanishes at
+two distinct roots, hence is zero. Polynomial division gives
+smooth dependence of the linear form on $p$. This is the
+completely symmetrized identity in \cite[(3)]{FM}.
+The classification in \cite[Theorem 2]{FM} uses projective
+normal forms. We do not use these changes of variables.
+In particular the argument requires no transformation mixing
+the time slicing with the unknown.
+
+For the timelike minimal graph equation there are positive results
+at lower orders. In two dimensions Ettinger
+\cite[Theorem 3.1.1, p.~38]{Ett} states existence and uniqueness
+with $H^{5/2}\times H^{3/2}$ data under bounds on the homogeneous
+data norm and spatial slope and a strict uniform timelike margin.
+The stated solution space there is $C_tH^{5/2}$ for the graph
+function. Ai, Ifrim and Tataru
+\cite[Theorem 1.3, pp.~751--752]{AIT} treat potential orders strictly
+above $2+3/8$, with initial constraint
+$G^2-|\nabla F|^2<1$. Their statement includes persistence,
+continuous dependence and uniqueness as limits of smooth solutions.
+In two dimensions their Lipschitz estimate for differences
+is at potential order $5/8$. Their theorem does not specify
+a mollifier. With a compact range inside the constraint, the
+smoothings \eqref{eq:moll} are one possible approximation.
+In that problem $g_{ab}=m_{ab}+p_a p_b$, with Minkowski $m$.
+For example, the inverse differentiates as
+\[
+  \der_{p_c}g^{ab}=-g^{ac}g^{bd}p_d-g^{bc}g^{ad}p_d .
+\]
+This tensor formula enters both the null verification
+\cite[Section 3.5]{AIT} and the construction of the multiplier
+in \cite[Lemma 7.4, (7.28)--(7.29)]{AIT}.
+The more recent geometric theory of Moschidis and Rodnianski
+\cite[Theorems 1.1, 3.2 and 3.3]{MR} treats timelike immersions
+of arbitrary codimension with three spatial variables, for small
+perturbations of flat toroidal data at order $>5/2+1/6$.
+It exploits the metric and second fundamental form of an immersion
+and treats uniqueness up to reparametrization. These results have
+specific geometric hypotheses.
+
+Here is a test of the difference. Let $m=\diag(-1,1,1)$,
+$e=(0,1,0)^t$, $Jp=(0,-p_2,p_1)^t$ and
+\begin{equation}\label{eq:skew}
+             q(p)=m+e\otimes Jp+Jp\otimes e .
+\end{equation}
+On a small ball this is admissible. Its cubic vanishes identically
+by skew symmetry. At zero let $k_\theta=(1,\cos\theta,\sin\theta)$.
+Then
+\[
+             dq(0)[k_\theta](k_0,k_0)=-2\sin\theta.
+\]
+In particular only one angular zero is available. Also no
+smooth nonvanishing multiple $a(p)q(p)$ is a Hessian in $p$
+near zero. Symmetry of its derivative in slots $0,0,j$ would
+give $\der_{p_j}a(0)=0$ for $j=1,2$, and slots $1,1,2$
+would then give $-2a(0)=a(0)$. This rules out the multiplier
+that a first-order Lagrangian depending on the gradient alone
+would supply. The example also admits arbitrary time-preserving
+linear shears $x=X+ct$, with the symbol and covector transformed
+by the linear change. The cubic test is invariant by the chain
+rule. Such a shear can give a zero characteristic speed or two
+speeds of the same sign in a given direction.
+
+\subsection{Plan of the proof}
+
+We first work with small states. After a low frequency cutoff
+of the background, a two-mode symmetrizer removes the order-one
+matrix term in the energy derivative. Three more steps are needed.
+\begin{enumerate}
+\item The diagonal part involves the derivative of the background.
+We transport the two weights by successively adding one background
+band at a time. The phase is quadratic in the signed angular
+separation. Near parallelism we keep the numerator and use
+the area of a sector.
+\item The off-diagonal part can be removed using the spectral
+gap. We retain the first left-to-Weyl correction and estimate
+the next terms on small direction neighborhoods in the Fourier
+kernel of the energy.
+\item Above the background cutoff we first exchange the two
+high factors whenever the low input is a background wave.
+Then a time correction to the energy divides by the three-wave
+phase away from parallelism. This requires two separate estimates
+of the error in closing a frequency triangle with variable
+coefficients.
+\end{enumerate}
+For the use of a normal form at the level of an energy see,
+for example, \cite[(4)--(5)]{HITW} for the Burgers--Hilbert
+equation. The solution and its variations here need different
+estimates of the differentiated products. After establishing both,
+we use frequency envelopes and slowly increasing weights for
+strong convergence, in the spirit of \cite[Sections 5--6]{IT}.
+A localized flow identity will identify arbitrary continuous
+solutions.
+
+\section{The two wave modes}\label{sec:modes}
+
+Divide $q$ by $-q^{00}$, continuing to write $q$.
+Both \eqG\ and \eqN\ are unchanged since the derivative on the
+multiplying factor contributes a multiple of the null symbol.
+Write
+\[
+ b^h=q^{0h},\qquad H^{hk}=q^{hk}+b^h b^k,\qquad
+ q[(\tau,\xi),(\tau,\xi)]=-(\tau-b\cdot\xi)^2+H[\xi,\xi].
+\]
+Here $\xi$ will henceforth be spatial. The Schur complement $H$
+is positive definite. By inversion the causal velocities with
+unit time component and a speed bound are
+\begin{equation}\label{eq:speed}
+       -b+H^{1/2}\overline{B_1(0)},\qquad
+       V_0=\max_{\substack{|p|\le\rho\\ |n|=1}}
+             (|b(p)\cdot n|+\sqrt{H(p)[n,n]}).
+\end{equation}
+Indeed maximize projection onto a unit vector over the velocity
+ellipsoid and then over directions.
+All small-state estimates are uniform for symbols on a fixed
+small closed ball inside $\mathcal O$ about zero with uniform
+hyperbolicity and uniform bounds on the finitely many coefficient
+derivatives used. Later the origin of the state chart will vary.
+
+\subsection{Compatibility and the symbols}
+
+For $p=(u,\alpha)$ with $\alpha$ a spatial one-form, set
+\[
+    \cF(p)=F^h(p)\der_h p,\qquad
+    F^h_0=(2q^{0h},q^{h1},q^{h2}),\qquad
+    F^h_j p=\delta_{jh}u\quad(j=1,2).
+\]
+Subscripts on $F^h$ denote rows. On the constraint
+$d_x\alpha=0$ the evolution is $p_t=\cF(p)$.
+Use $D_x=-\ii\nabla$, plane waves $e^{\ii x\cdot\xi}$, and
+absorb inversion constants in frequency integrals. Put
+\[
+ U=(\phi_t,\ii|D_x|\phi)^t,\quad n_\xi=\xi/|\xi|,
+ \quad \Pi(n)(u,v)^t=(u,nv)^t,\qquad
+                  \widehat p(\xi)=\Pi(n_\xi)\widehat U(\xi).
+\]
+Conversely $\widehat U_2$ here denotes the second entry
+$n_\xi\cdot\widehat\alpha(\xi)$ for any curl-free $L^2$ state.
+The multiplier at zero is immaterial. This correspondence is
+isometric for scalar Fourier weights. For a real state
+$\widehat U(-\xi)=\diag(1,-1)\overline{\widehat U(\xi)}$.
+Thus it is the full $\Pi(n_\xi)\widehat U(\xi)$ that obeys
+ordinary Fourier reality. We use Hermitian pairings.
+
+The exact equation uses \emph{left} quantization,
+\begin{equation}\label{eq:A}
+ \begin{split}
+ U_t&=\ii\Op(A(p))U,\qquad
+ \Op(a)f(x)=\int e^{\ii x\cdot\xi}a(x,\xi)\widehat f(\xi)\rd\xi ,\\
+ A(p,\xi)&=|\xi|\begin{pmatrix}2b\cdot n&q^{hk}n_hn_k\\1&0\end{pmatrix},
+                    \qquad n=n_\xi .
+ \end{split}
+\end{equation}
+The second row is the kinematic equation and the first follows
+from \eqref{eq:solved}. For signs $i,j,l\in\{+1,-1\}$ put
+\begin{equation}\label{eq:frame}
+ \om_i=b\cdot\xi+i\sqrt{H[\xi,\xi]},\quad
+ \gamma_i=\om_i/|\xi|,\quad e_i=(\gamma_i,1)^t,\quad
+ k_i=(\gamma_i,n)^t,\quad \ell_i e_j=\delta_{ij}.
+\end{equation}
+Here $i$ multiplying the square root is a real sign, and $\ii$
+is the imaginary unit. The rows $\ell_i$ are real,
+$e_i\ell_i$ are the two spectral projectors, and
+$Ae_i=\om_i e_i$, $F^h n_h k_i=\gamma_i k_i$.
+The gap is $2\sqrt{H[\xi,\xi]}\asymp|\xi|$.
+Reversing frequency and sign sends $k_i$ to $-k_i$ and $e_i$
+to $-\diag(1,-1)e_i$.
+
+As $q^{00}=-1$,
+\begin{equation}\label{eq:onezero}
+ d_p A(p,\xi)[w]e_i
+       =|\xi|\big(dq(p)[w](k_i,k_i),0\big)^t,\qquad
+ d_p A[k_i]e_i=0,\qquad d_p\gamma_i[k_i]=0 .
+\end{equation}
+The last identity follows by applying $\ell_i$ to the
+differentiated eigenvalue equation. Thus $d_p e_i[k_i]=0$.
+For inputs $(j,\eta),(i,\xi)$ the contraction
+$dq[k_j(n_\eta)](k_i(n_\xi),k_i(n_\xi))$ is bounded by
+$C|j n_\eta-i n_\xi|$, by smoothness and the reversal rule.
+This remains true after differentiating in the \emph{common}
+state, including every occurrence of the eigenvectors, because
+the zero holds on an open set.
+
+\subsection{Two phases}
+
+Write $v_i=\nabla_\xi\om_i$ and define the signed transport phase
+$\Omega_{ij}=\om_j(p,\eta)-v_i(p,\xi)\cdot\eta$. Then
+\begin{equation}\label{eq:lowphase}
+   |\Omega_{ij}|\asymp |\eta|\,|j n_\eta-i n_\xi|^2.
+\end{equation}
+Indeed the shift cancels and the absolute value is
+$|H^{1/2}\eta|$ times half the squared signed chord after
+applying $H^{1/2}$ and normalizing. This circle diffeomorphism
+and its inverse have uniform smooth bounds. Common state
+derivatives preserve the upper bound, as the difference
+of the transformed directions retains its zero. A derivative
+in either direction can remove one angular factor.
+
+For $\bxi=\eta+\zeta\ne0$ and nonzero inputs put
+\begin{equation}\label{eq:phase}
+ \Phi=\om_j(p,\eta)+\om_l(p,\zeta)-\om_i(p,\bxi),\qquad
+ \tht=\max_{a,b\in\{j n_\eta,l n_\zeta,i n_{\bxi}\}}|a-b|.
+\end{equation}
+Use incoming vectors $(\eta,\zeta,-\bxi)$ with signs $(j,l,-i)$.
+Let $\mu,\la$ be comparable respectively to the shortest and
+longest lengths. If two lengths are much larger than the third
+and their incoming signs are equal, $|\Phi|\asymp\la$ and
+$\tht\asymp1$. In every other case
+\begin{equation}\label{eq:phasebound}
+                      |\Phi|\asymp\mu\tht^2 .
+\end{equation}
+For three equal signs this follows by addition and closure.
+Otherwise put the odd sign on the other side. In the transformed
+coordinates the triangle defect is
+\[
+ A_1+A_2-|A_1 u_1+A_2 u_2|
+   =\frac{A_1 A_2 |u_1-u_2|^2}{A_1+A_2+|A_1 u_1+A_2 u_2|},
+ \qquad |u_1|=|u_2|=1 .
+\]
+Outside the stated exception the third length is comparable
+to $A_1+A_2$, so its signed direction is within $C|u_1-u_2|$
+of both. This expression proves the common state derivative
+upper bounds too. All comparisons of lengths allow fixed
+hyperbolicity constants. A separation threshold can be taken
+as large as needed in terms of those constants.
+
+The input derivatives of $\Phi$ are differences of the $v$'s,
+hence $O(\tht)$, also after common state derivatives.
+For $|\eta|\asymp\mu\ll N\asymp|\zeta|$ and $i=l$ we have
+\begin{equation}\label{eq:angle1}
+ |n_{\bxi}-n_\zeta|\lesssim (\mu/N)\tht,\qquad
+                 |\der_\zeta\Phi|\lesssim(\mu/N)\tht .
+\end{equation}
+Project $\bxi=\eta+\zeta$ perpendicular to $\zeta$ and use
+the closeness of the two large spatial directions. Similarly,
+if $|\eta|\asymp|\zeta|\asymp\la\gg N\asymp|\bxi|$ and
+$j=-l$, projection perpendicular to $\eta$ gives
+\begin{equation}\label{eq:angle2}
+               |j n_\eta-l n_\zeta|\lesssim(N/\la)\tht .
+\end{equation}
+The small spatial sum in \eqref{eq:angle2} will save a full
+frequency ratio in the estimate for variations.
+
+
+\section{The two smooth estimates and the frequency split}\label{sec:split}
+
+We work at first on any interval of smooth Sobolev existence
+with
+\begin{equation}\label{eq:boot}
+                \norm p_{H^s}=\norm U_{H^s}\le\eps\ll1.
+\end{equation}
+Use $\eps$ here for the small bound, independently of a
+mollification scale. All the states and their low passes
+then lie in a fixed ball of nullity. For a smooth variation
+through curl-free states denote the corresponding pair by $Z$,
+the state by $z=\Pi(D_x)Z$ (with symbol $\Pi(n_\xi)$), and put
+$G_*=\norm Z_2=\norm z_2$. The variation equation is
+\begin{equation}\label{eq:var}
+      Z_t=\ii\Op(A(p))Z+\big(dF^h_0(p)[z]\der_h p,0\big)^t .
+\end{equation}
+
+\subsection{Weights and estimates to be proved}
+
+Use a real smooth nonincreasing radial cutoff $\chi$ equal to
+one on the unit ball and zero beyond radius two.
+Write $P_{\le D}=\chi(D_x/D)$ and use the dyadic differences
+$P_D$, $D\ge2$, with $P_1=P_{\le1}$. Subscripts on fields
+denote bands. We use fixed smooth enlargements $\tP_D$,
+and also a smooth real radial square partition
+$\sum_N\psi_N(\xi)^2=1$ on the same scales, with bounded
+rescaled derivatives. All scale sums are dyadic.
+
+Let $m$ be positive smooth radial, comparable to one on the
+bottom ball. With $m_D=m(D)$ suppose, for all real radii,
+\begin{equation}\label{eq:weight}
+    (K/D)^s\lesssim m_K/m_D\lesssim(K/D)^5
+       \quad(K\ge D\ge1),\qquad
+ |\der_\xi^\gamma m(\xi)|\le C_\gamma m_D D^{-|\gamma|}
+                     \quad (|\xi|\asymp D)
+\end{equation}
+with the usual bottom bounds. We fix uniform constants, including
+for the weights constructed in \secref{sec:flow}. Define
+\[
+ E=\norm{m(D_x)U}_2,\qquad
+ f_D=\sum_K 2^{-|\log_2(K/D)|/4}m_K\norm{U_K}_2,\qquad
+ g_D=f_D/m_D .
+\]
+Then $\sum f_D^2\lesssim E^2$ by sequence convolution, and
+\begin{equation}\label{eq:envelope}
+   g_K\lesssim (K/D)^{-3/2}g_D\quad(K\ge D),\qquad
+   g_K\lesssim (D/K)^{5+1/4}g_D\quad(K\le D).
+\end{equation}
+In particular $\norm U_{H^1}\lesssim N^{1/4}f_N$ since
+$m_D\gtrsim D^s$ and $f_D\le\max(D/N,N/D)^{1/4} f_N$.
+
+\begin{proposition}[Smooth estimates]\label{prop:energy}
+Under \eqref{eq:boot}, with sufficiently small fixed $\eps$,
+there are real energies for the solution and independently
+for \eqref{eq:var} such that
+\begin{align}
+ \cE_m&\asymp E^2,     & |\cE_m'|&\lesssim E^2,\label{eq:energy}\\
+ \cE_{\rm v}&\asymp G_*^2,& |\cE_{\rm v}'|&\lesssim G_*^2 .
+                                                        \label{eq:variation}
+\end{align}
+The derivative bounds may equivalently be used in integrated
+form. The constants are independent of higher smooth norms and
+uniform in the weight class \eqref{eq:weight}. In particular
+$\norm{z(t)}_2\le C_T\norm{z(0)}_2$ for $0\le t\le T$.
+\end{proposition}
+
+We give a joint proof through \secref{sec:sum}. The variation
+energy uses the unweighted square partition and the same
+background. It is constructed directly for \eqref{eq:var},
+without differentiating the nonlinear energy with respect to
+initial data.
+
+For every sufficiently high test frequency $N$ use
+\begin{equation}\label{eq:params}
+ a=\frac9{50},\quad \bn=\frac{18}{25},\quad
+ L=2^{\lfloor\bn\log_2 N\rfloor},\quad
+ P^D=P_{\le D}p,\quad P=P^L,\quad h=p-P,\quad \delta_D=D^{-a}.
+\end{equation}
+Here $h$ when denoting the high field is not an index.
+The choices give the following strict inequalities.
+\begin{align}
+ 4a&<\sig,&1/4-3a/2&<0,& -1/2+5a/2&<0,\label{eq:strict1}\\
+ \bn(5/4+a/2)&<1,&\bn(3/2-a/2)&>1,&
+          \bn&<\sig,\qquad \bn(1+a)<1 .\label{eq:strict2}
+\end{align}
+In particular $NL^{-2\sig}$ and $LN^{-\sig}$ both decrease
+by fixed powers of $N$.
+
+\subsection{Fourier bounds with parameters}
+
+We detail the spatial Fourier estimates used for the operators.
+Let $W$ denote the norm given by the total variation of the
+Fourier transform, including the point mass of a constant.
+A common majorant of a family $a(x,\beta)$ is a positive
+measure in spatial frequency $r$ dominating
+$|\widehat a(r,\beta)|$ simultaneously for the permitted
+parameters $\beta$, entry by entry. Bounds on its mass
+will be called majorant bounds. They include the supremum
+over the parameters \emph{inside} the integral for densities.
+All measures below can be taken to be sums of densities and
+an atom at zero. Products use convolution of the majorants.
+A bound with moment $k$ inserts $|r|^k$, and moments of products
+are distributed by the triangle inequality. Time is fixed
+in these bounds.
+
+On an annulus of radius $D$, Fourier Cauchy--Schwarz gives
+\begin{equation}\label{eq:sector}
+   \norm{U_D}_W+\norm{p_D}_W\lesssim\eps D^{-\sig},
+ \qquad
+   \int_{\text{sector of width }\theta}|\widehat U_D|
+               \lesssim D\theta^{1/2}\norm{U_D}_2
+               \lesssim\eps D^{-\sig}\theta^{1/2}.
+\end{equation}
+Use the first bound also on the bottom ball. These facts imply
+uniform smallness in $W$. We use the elementary multiplier
+property of $H^s$ on $H^u$, $|u|\le s$. The algebra bound at
+$s>1$ follows by putting the Fourier weight on either factor
+and the other transform in $L^1$, then interpolate with the
+$L^2$ bound and use duality. Also $H^\sig\subset L^4$ by
+Fourier H\"older and Hausdorff--Young.
+
+\begin{lemma}\label{lem:coeff}
+For a fixed smooth function $B$ of $p,P,h$ on the state set,
+the nonconstant part has band $L^2$ bounds $C g_D$ and
+$C\eps D^{-s}$, and corresponding $W$ bounds multiplied by $C D$.
+The bounds hold also with fixed band enlargements.
+A smooth function of $P^D$ has bounded $W$ norm, and for
+spatial moments and time derivatives of total integer order $k>0$
+with at most two time derivatives it has bound
+$C_k\eps D^{k-\sig}$. For the undifferentiated function minus
+its value at zero the bound is $C\eps$.
+These Fourier estimates hold with common majorants for
+parameter families having uniform bounds on sufficiently many
+state derivatives.
+\end{lemma}
+\begin{proof}
+Telescope $B$ by passing all inputs through successive low
+cutoffs at $K$. An increment is a band input times a smooth
+averaged coefficient on the low passes. Its spatial derivatives
+through any fixed order $d$ satisfy
+$\norm{\nabla^d(\text{increment})}_2\lesssim K^d\norm{\tP_K U}_2$,
+by the product rule and \eqref{eq:sector} on low passes.
+Use subtraction at zero on the first ball. At output $D$
+sum with factor $\min(1,(K/D)^d)$, taking $d>6$ and using
+\eqref{eq:envelope} or the ordinary bound. This proof also
+gives continuity in $H^s$ of composition after subtracting
+the constant, by the integral difference formula and the
+algebra property.
+
+The state equation gives
+\begin{equation}\label{eq:timebounds}
+ \norm{p_t}_{H^\sig}+\norm{p_{tt}}_{H^{\sig-1}}\lesssim\eps .
+\end{equation}
+Indeed the differentiated equation uses the multiplier bound
+on $H^{\sig-1}$ and the product of two $H^\sig$ factors in
+$L^2$. The same holds for $U$ by the fixed Fourier map.
+Using Fourier Cauchy on bands and summing to $D$ now proves
+the positive-order bounds for $P^D$ itself. For $B(P^D)$
+distribute derivatives by the chain rule, using the $W$ bounds
+on smooth coefficients. Integer absolute moments are controlled
+by sums of norms of pure spatial derivatives. Splitting a positive
+order between several factors improves the bound. On a single
+band the sector estimate in \eqref{eq:sector} also holds for
+up to two time derivatives, with an extra $D$ per derivative.
+
+For the parameter assertion, cut off smoothly in state on a
+slightly larger box and expand there in a Fourier series in
+the state variable. If the needed state derivatives are bounded
+by $M(\beta)$, the coefficients are bounded by
+$C_d M(\beta)\av{k}^{-d}$ at lattice index $k$.
+All the preceding bounds for the exponentials of the state
+grow at most polynomially in $k$ for each fixed order.
+Take absolute values of the spatial transforms of these
+exponentials and sum with the decaying weights. This provides
+a common majorant after factoring out $M(\beta)$, including
+for differences or derivatives estimated first as functions
+of the common state. Subtract the value at zero in each
+exponential for the small zeroth-order estimate. An angular
+support condition independent of state is retained. Only
+finitely many estimates and hence finitely many derivatives
+will be needed.
+\end{proof}
+
+\subsection{Freezing on an input band}
+
+Write $\Delta_J$ for any smooth multiplier supported in a fixed
+annulus of radius $J$ with uniform rescaled derivative bounds.
+We will also use dyadic bands enlarged to contain auxiliary
+cutoffs. Put $g_J^0=\eps J^{-s}$.
+
+\begin{lemma}\label{lem:freeze}
+For $D\ge2$,
+\begin{equation}\label{eq:lowres}
+ \norm{(\Delta_D U)_t-\ii\Op(A(P^D))\Delta_D U}_W
+                             \lesssim\eps^2 D^{-1/2}.
+\end{equation}
+The corresponding assertion for $p_t=F^k\der_k p$ holds also
+with $\Delta_D=P_{\le D}$. For $J\gtrsim L$ one has
+\begin{equation}\label{eq:res}
+ \norm{(\Delta_J X)_t-\ii\Op(A(P))\Delta_J X}_2
+       \lesssim J L^{-\sig}
+       \begin{cases}
+          \eps g_J\ \text{or}\ \eps g_J^0,& X=U,\\
+          \eps G_*,& X=Z .
+       \end{cases}
+\end{equation}
+\end{lemma}
+
+Here and in subsequent estimates a bound on the right of
+\eqref{eq:res} refers to the band size indicated there, without
+division by an actual input norm, which might vanish.
+
+
+\begin{proof}
+For $U$ the second row is exact. In the first row, and likewise
+for $p$, the errors are the projected coefficient difference
+times $\nabla p$ and the cutoff commutator with $F(P)$ on
+$\nabla p$. The coefficient difference has $W$ norm
+$\lesssim\eps L^{-\sig}$, by factoring out $h$, and similarly
+at $D$. For \eqref{eq:lowres} use $W$ throughout. Inputs
+through $C D$ give the difference bound times $C\eps D^{1/4}$.
+The commutator uses $|\chi_D(\xi+r)-\chi_D(\xi)|\lesssim |r|/D$
+for the cutoff symbol $\chi_D$ and coefficient first moment
+$C\eps D^{1/4}$. For $K\gg D$ the coefficient must be at
+$K$, giving $\eps^2\sum_{K\gg D}K^{1/4-\sig}$. This proves
+the first claim including the low ball.
+
+For \eqref{eq:res} with $U$, the difference term on inputs
+$K\gtrsim J$ is bounded by
+$C\eps L^{-\sig}\sum_{K\gtrsim J}K g_K\lesssim
+\eps L^{-\sig}Jg_J$. The commutator on comparable inputs
+uses $|r|/J$ and $C\eps L^{1/4}$, and for $K\gg J$ uses the
+coefficient at $K$ of $W$ norm $C\eps K^{-\sig}$. For both
+errors on lower inputs put the coefficient at $J$ in $L^2$
+with bound $C g_J$ and sum the differentiated inputs in $W$
+at cost $C\eps J^{1/4}$. The same proof works with $g^0$.
+
+We supply the distinct calculation for $Z$. For $k=1,2$ and
+smooth coefficient $B=B(p,P)$ we claim
+\begin{equation}\label{eq:project}
+ \norm{\Delta_J(B h^k\nabla z)}_2+
+ \norm{\Delta_J(B h^{k-1}z\nabla p)}_2
+       \lesssim \eps^k J L^{-k\sig}G_*,\qquad J\gtrsim L ,
+\end{equation}
+where powers stand for component products, and the state and
+variation inputs may carry high-pass cutoffs. For the first
+term with variation frequencies through $C J$ use $W$ on
+the factors $B h^k$. Above $C J$ their product at frequency
+$K$ has $L^2$ bound $C\eps^k K^{-s}L^{-(k-1)\sig}$.
+Indeed put a largest factor, at $K'\gtrsim K$, in $L^2$ by
+Lemma~\ref{lem:coeff}, the remaining high fields in $W$ and
+sum $K'$. Now
+$\norm{\Delta_J(vw)}_2\lesssim J\norm v_2\norm w_2$
+by Fourier Cauchy and area. Against $\nabla z_K$ this gives
+the convergent upper tail
+\[
+ C\eps^k J L^{-(k-1)\sig}G_*\sum_{K\gg J}K^{-\sig}.
+\]
+For the second term sum $\nabla p$ through $C J$ in $W$
+with bound $C\eps J^{1/4}$ and use $L^2$ on $z$.
+For higher $K$ put $B h^{k-1}\nabla p_K$ in $L^2$,
+apply the projected product inequality with $z$ and obtain
+the very same tail.
+
+Taking $k=1$ accounts for the coefficient difference and
+the last term of \eqref{eq:var}. The commutator on inputs
+through $C J$ costs $C\eps L^{1/4}G_*$ by the first moment.
+Larger inputs use the projected product inequality with
+$F(P)$ at $K$, with $L^2$ norm $O(\eps K^{-s})$.
+This proves \eqref{eq:res} with only $L^2$ on the variation.
+\end{proof}
+
+\subsection{Which products must stay in the energy}
+
+For the current output $N$ define
+\[
+ M(x,\xi)V=\big(dF^k_0(P)[\Pi(n_\xi)V]\der_k P,0\big)^t,\quad
+ z^>=(1-P_{\le L})z .
+\]
+Split the equation as
+\begin{equation}\label{eq:split}
+ \begin{aligned}
+ X_t&=\ii\Op(A(P))X+\Op(M)X+T_X+\cR_X,\\
+ T_U&=(dF_0^k(P)[h]\der_k h,0)^t,\\
+ T_Z&=(dF_0^k(P)[h]\der_k z^>+
+                 dF_0^k(P)[z^>]\der_k h,0)^t .
+ \end{aligned}
+\end{equation}
+Set $B_N(U)=g_N$ and $B_N(Z)=G_*$. On any fixed enlarged
+output band,
+\begin{align}
+ \norm{\tP_N T_X}_2&\lesssim \eps N L^{-\sig}B_N(X),
+                                                      \label{eq:T}\\
+ \norm{\tP_N\cR_U}_2&\lesssim (1+N L^{-2\sig})g_N,\qquad
+ \norm{\tP_N\cR_Z}_2\lesssim(N L^{-2\sig}+LN^{-\sig})G_* .
+                                                      \label{eq:err}
+\end{align}
+
+For the solution expand $F(p)$ to first order at $P$.
+Since $M$ acts on the full pair, the residual consists of
+$B(p,P)h h\,\nabla p$ and the subtraction of
+$(dF_0^k(P)[P]\der_k P,0)^t$. The latter has $d$ spatial
+derivatives bounded in $L^2$ by $C_d L^{d+1}\norm U_2$,
+by putting one factor in $L^2$. Projection gains $N^{-d}$,
+which beats $N^{1/4}m_N$ for large fixed $d$ after including
+$L^{d+1}$. For the other products place a largest frequency
+$K\gtrsim N$ in $L^2$ at cost $C g_K$ before differentiation.
+Each spare $h$ has $W$ norm $C\eps L^{-\sig}$.
+If the differentiated input is spare, it costs
+$C\eps K^{1/4}\lesssim\eps K L^{-\sig}$ in $W$ through $K$.
+If the smooth coefficient is largest use Lemma~\ref{lem:coeff}
+on it. Thus the sum of $K g_K$ gives \eqref{eq:T} and
+\eqref{eq:err} for $U$.
+
+For $Z$, \eqref{eq:project} gives the retained bound and
+the second-order errors, respectively with $k=1,2$. The two
+additional terms discarded are $dF_0(P)[h]\nabla z_{\le L}$
+and $dF_0(P)[z_{\le L}]\nabla h$ with spatial contractions.
+The former is bounded at $N$ by $C\eps N^{-s}L^2G_*$
+by the high coefficient bound and the Fourier $L^1$ norm
+of the low derivative. For the latter, the band at $N$
+of $dF_0(P)\nabla h$ has $L^2$ norm $O(\eps N^{-\sig})$
+by $H^\sig$ multiplication. Use
+$\norm{z_{\le L}}_W\lesssim LG_*$. These estimates give
+\eqref{eq:err} and explain the upper restriction $\bn<\sig$.
+
+For distant frequencies we will also use
+\begin{equation}\label{eq:tails}
+ \norm{U_t}_2+\norm{T_U}_2\lesssim N^{1/4} f_N,\qquad
+ \norm{Z_t}_{H^{-1}}+\norm{T_Z}_{H^{-1}}\lesssim G_* .
+\end{equation}
+The first follows from the $H^1$ bound after \eqref{eq:envelope}.
+The second uses $H^s$ multiplication on $H^{-1}$ and
+$\norm{z\nabla p}_{H^{-1}}\lesssim\norm z_2\norm{\nabla p}_4$
+by the $H^1$ embedding in $L^4$. The principal and lower terms
+of \eqref{eq:split} have the same respective bounds.
+
+
+\section{Transport of the diagonal weights}\label{sec:transport}
+
+The energy should symmetrize the order-one generator and
+compensate for derivatives of its low coefficients. In this
+section we construct the symbol. The operator error analysis
+is given in \secref{sec:operators}.
+
+\subsection{The diagonal equation}
+
+Use $y=\xi/N$ on a fixed annulus. Set
+\begin{equation}\label{eq:S}
+ S=\sum_i d_i(x,y)\ell_i(P,n_\xi)^t\ell_i(P,n_\xi),\qquad
+ d_i^0(y)=\psi_N(Ny)^2
+ \begin{cases}
+    m(Ny)^2/m_N^2,& X=U,\\
+    1,& X=Z.
+ \end{cases}
+\end{equation}
+Here and below sums in sign indices are explicit. Time
+dependence is suppressed. For real weights, $S$ is symmetric
+and $SA=A^t S$ at the common state $P$. Define
+\begin{align}
+ R&=M-\tfrac12 A_{x_k\xi_k},\qquad
+ \{C,D\}=C_{\xi_k}D_{x_k}-C_{x_k}D_{\xi_k},\nonumber\\
+ B(S)&=S_t+SR+R^t S+
+        \tfrac12\big(\{S,A\}-\{A^t,S\}\big).\label{eq:B}
+\end{align}
+This is the first uncancelled term for the Weyl energy and
+the left generator. The mixed derivative is needed even for
+a scalar transport generator.
+
+Temporarily replace $P_t$ in the frame by $F^k(P)\der_kP$,
+keeping the actual derivatives of $d$. In the resulting expression
+\begin{equation}\label{eq:diag}
+ e_i^t B(S)e_i=(\dt-v_i(P,n_y)\cdot\nabla_x)d_i+
+   \cB_i(P,y,\nabla P;d,\nabla_y d).
+\end{equation}
+Here $\cB_i$ is defined by \eqref{eq:S}--\eqref{eq:B} with
+the explicit $x,t$ derivatives of the weights set to zero,
+using the indicated substitution. It is linear in each of
+$\nabla P$ and the jet $(d,\nabla_y d)$. Indeed,
+$\ell_i A_{\xi_k}e_i=\der_{\xi_k}\om_i$, giving the negative
+transport sign from the bracket. The frequency derivative
+of the weight enters only as
+$N^{-1}\der_{x_k}\om_i(P,Ny)\der_{y_k}d_i$.
+These checks also show that $\cB_i$ is scale independent.
+
+For a spatial unit vector $u$ and a jet $D'$ define
+\[
+ B_{ij}(p,y,u;D')=
+   \cB_i\big(p,y,(u_k k_j(p,u))_k;D'\big).
+\]
+We need the cancellation
+\begin{equation}\label{eq:Bzero}
+          |B_{ij}(p,y,u;D')|\lesssim |j u-i n_y|\,|D'|.
+\end{equation}
+At signed coincidence the derivative array is
+$((n_y)_k k_i)_k$, and the substituted time derivative is
+$\gamma_i k_i$. Along this state direction $e_i$ has zero
+derivative by \eqref{eq:onezero}. Thus the frame terms from
+differentiating $e_i^t S e_i=d_i$ vanish when the weight is
+held fixed. The array also gives $M e_i=0$ by the top row of
+\eqref{eq:onezero}. In the mixed derivative of $A$ the sum
+against $n_y$ gives the state derivative of $A/|\xi|$
+by homogeneity, which kills $e_i$. In the bracket
+$A_{x_k}e_i=0$ for every $k$, and
+$(n_y)_k A_{\xi_k}e_i=\gamma_i e_i$ after summation, leaving
+only the zero frame derivative. This proves the zero for every
+jet, hence \eqref{eq:Bzero} by smoothness. The bound persists
+for common state derivatives. A $y$ derivative can remove
+the angular zero.
+
+For example take \eqref{eq:skew} at zero with $i=j=+1$,
+$y=(1,0)$, $u=(\cos\theta,\sin\theta)$. Test the linear
+functional on a jet with all entries zero except
+$\nabla_y d_+=(1,0)$. Since $\ell_+=(1,1)/2$ here,
+$d_p\om_+(0,y)[k_+(0,u)]=-\sin\theta$ by \eqref{eq:onezero}.
+Thus $B_{++}=-\sin\theta\cos\theta$, whereas
+$\Omega_{++}(0,y,u)=1-\cos\theta$. The quotient is unbounded
+even for this part of the transport equation.
+
+\subsection{Construction from lower to higher frequencies}
+
+If each correction used the final background $P$, a time
+derivative of its coefficients could cost $L^{1/4}$ even in
+a fixed band. We use $P^D$ at step $D$ and include the weights
+already built in the forcing jet. Choose a fixed large dyadic
+$D_0$ and then the bottom threshold for $N$ so that $L\ge D_0$.
+Starting with $d^0$, let $d^{<D}$ be the weight so far.
+Convolve it in $y$ with an even smooth compact bump of integral
+one and radius $\delta_D$, giving $J_D$, and put
+$\mathcal J_D=(J_D,\nabla_y J_D)$. Choose $D_0$ so large
+that $\sum_{D\ge D_0}\delta_D$ is less than a small fraction
+of the initial annulus inner radius. Each increment can
+therefore be extended smoothly by zero on a common annulus
+enlargement.
+
+For $D_0\le D\le L$ add the real increment
+\begin{equation}\label{eq:inc}
+ \begin{split}
+ w_{D,i}(x,y)&=-\Rea\sum_j\int e^{\ii x\cdot\eta}
+        W_{ij,D}(x,y,\eta)\widehat U_D(\eta)\rd\eta ,\\
+ W_{ij,D}&=
+ \frac{|\eta|\big(1-\chi((j n_\eta-i n_y)/\delta_D)\big)}
+      {\Omega_{ij}(P^D,y,\eta)}
+ B_{ij}(P^D,y,n_\eta;\mathcal J_D)\ell_j(P^D,n_\eta).
+ \end{split}
+\end{equation}
+The quotient is zero near coincidence. Include in $W_{ij,D}$
+a smooth enlarged $D$ cutoff equal to one on the band input.
+States and jets in the integrand are evaluated at $x$.
+The final $d$ is $d^0+\sum_D w_D$. The explicit input in
+\eqref{eq:inc} is $U_D$ in both energy estimates.
+
+\begin{lemma}\label{lem:increment}
+Count spatial Fourier moments and time derivatives together
+as $k$, with at most two time derivatives, and write $j'$ for
+the number of $y$ derivatives. For any fixed finite orders needed
+below the increments have majorant bounds
+\begin{align}
+       &C\eps D^{k-\sig+(1+j')a}
+                   &&\text{on the whole annulus},\label{eq:global}\\
+       &C_c\eps D^{k-\sig+(1/2+j')a}
+                   &&\text{on any ball of radius }c\delta_D
+                      \text{ in }y .\label{eq:local}
+\end{align}
+The second bound has one majorant for the entire indicated ball,
+uniform in its center.
+\end{lemma}
+
+\begin{proof}
+Apart from the jet, on a signed angular shell
+$\theta\gtrsim\delta_D$ the multiplier with $r$ derivatives
+in $y$ is $O(\theta^{-1-r})$ by \eqref{eq:lowphase}
+and \eqref{eq:Bzero}. Indeed each differentiation of the inverse
+phase loses at most one inverse angle relative to its previous
+bound, by the first derivative zero of the phase at coincidence
+and boundedness of higher derivatives after division by $|\eta|$.
+This includes the angular cutoff and all required common
+state derivatives. Apply the parameter expansion of
+Lemma~\ref{lem:coeff} to these coefficients of the jet.
+
+Suppose first that for each previous partial sum the bounds
+for $0\le j'\le3$ through spatial and time order $k$ are
+$C_0 D^k$. By differentiating the smoothing kernel on excess
+derivatives, $r$ additional $y$ derivatives of $\mathcal J_D$
+have bounds $C_r C_0 D^k\delta_D^{-r}$. Consequently
+\eqref{eq:inc} gives \eqref{eq:global} with a constant
+proportional to $C_0$. Use the worst angle, \eqref{eq:sector},
+and the bounds following \eqref{eq:timebounds}. A moment
+on the explicit plane contributes at most $C D$ per order.
+Moments on the other coefficients are distributed over the
+convolution, and the same counting holds for time derivatives.
+
+For \eqref{eq:local}, split the angles dyadically. On the given
+ball all eligible $\eta$ for a fixed sign and shell lie in
+an enlarged sector of width $C_c\theta$ centered at a fixed
+direction. If $r_1+r_2=j'$ derivatives fall on the multiplier
+and jet respectively, one sums
+$\theta^{-1-r_1}\theta^{1/2}\delta_D^{-r_2}$, bounded by
+$C\delta_D^{-1/2-j'}$. The sector is imposed on the explicit
+input before convolution with the other majorants. Thus there
+is no sum of operator bounds over angular centers.
+
+To close the induction, $-\sig+4a<0$. Summing the global
+bounds for $j'\le3$ through $D$ after division by $D^k$
+costs at most $C C_0\eps$ in each of these norms. Take $C_0$
+larger than twice the initial uniform bounds plus one and
+$\eps$ small for the fixed finite set of orders. This closes
+the induction, including mixed derivatives. Higher frequency
+derivatives of the increments use the smoothed jet as above.
+\end{proof}
+
+\subsection{The transport error}
+
+\begin{lemma}\label{lem:diag}
+With the actual time derivative in \eqref{eq:B}, the diagonal
+$e_i^t B(S)e_i$ has bounded majorant mass on every ball of
+radius $cL^{-a}$ in $y$. Globally its spatial moments of
+any needed fixed order $k$ are bounded by $C_k L^{k+3}$.
+\end{lemma}
+
+\begin{proof}
+The substitution of $F^k(P)\der_k P$ for $P_t$ in the frame
+costs $O(\eps^2 L^{-1/2})$ by \eqref{eq:lowres}.
+Split $\nabla P$ in \eqref{eq:diag} as $\sum_{D\le L}\nabla p_D$.
+The finitely many bands below $D_0$ are bounded directly.
+In the other terms replace the state in $\cB_i$ by $P^D$.
+The error is bounded by $C D^{1/4}D^{-\sig}$ by the mean
+value formula and the tail of \eqref{eq:sector}.
+Replacing the jet by $\mathcal J_D$ costs
+\[
+             C D^{1/4}(D^{-\sig+2a}+\delta_D^2).
+\]
+The first term drops the increments at $K\ge D$ by
+\eqref{eq:global}. For the second use evenness and the uniform
+three $y$ derivatives on the earlier weight, applying Taylor's
+formula inside the common majorant. These bounds are summable.
+
+Expand $\Pi(n_\eta)\widehat U_D(\eta)$ in the frame at $P^D(x)$.
+The part with $\chi((j n_\eta-i n_y)/\delta_D)$ has local
+majorant bound
+\begin{equation}\label{eq:lnear}
+               C D^{1/4}\delta_D^{3/2}
+\end{equation}
+by \eqref{eq:Bzero} and the sector bound on the direction ball.
+For its complement apply $\dt-v_i(P,n_y)\cdot\nabla_x$ to
+\eqref{eq:inc}. When it acts on the input and plane, replace
+the velocity by $v_i(P^D,n_y)$ and the time derivative by
+$\ii\Op(A(P^D))U_D$. The velocity replacement is bounded
+by $C D^{-\sig}D^{1/4+a}$ and the input error by
+$C D^{-1/2+a}$ by \eqref{eq:lowres}. Moving $A$ to the same
+point as the row gives $\ell_j A=\om_j\ell_j$, so that the
+factor $\ii\Omega_{ij}$ cancels the denominator. With the
+minus sign the result is exactly the negative of the retained
+part of $\cB_i$ after taking the real part, since
+$\der_k p_D$ has multiplier $\ii|\eta|(n_\eta)_k\Pi(n_\eta)$.
+
+Here are the errors in that operation. For coefficient
+frequency $r$ of $A(P^D,\eta)$ the true argument of $W_{ij,D}$
+is $\eta+r$. The derivative in this input argument is bounded
+globally by $C D^{-1+2a}$ in common majorants by differentiating
+\eqref{eq:inc} including its cutoff. The segment formula, the
+first moment $C D^{1/4}$ of $A/D$ on the input annulus and
+the explicit input give
+\[
+          C D^{-1+2a}D\,D^{1/4}D^{-\sig}=C D^{-1/2+2a}.
+\]
+This allows large $r$ by smooth zero extension. A derivative
+on $P^D$ in the amplitude contributes at most
+$C D^{1/4}D^{-\sig+a}$. A derivative on $\mathcal J_D$
+costs $C D^{1/4+2a}$ by summation of \eqref{eq:global} through
+$D$ with $k=1,j'\le1$. Use the local gain on the explicit input
+as in \eqref{eq:local} to bound this last product by
+\[
+           C D^{1/4+2a}D^{-\sig+a/2}=C D^{-1/2+5a/2}.
+\]
+All estimates sum by \eqref{eq:strict1}. Each ball at scale
+$L^{-a}$ fits the balls used at $D\le L$. For unrestricted
+moments use the uncombined expressions \eqref{eq:B},
+\eqref{eq:global} and the coefficient bounds. At most one
+spacetime and one frequency derivative of $S$ occur, giving
+the stated loose power.
+\end{proof}
+
+The gain in \eqref{eq:lnear} uses both the angular zero and
+the square root of the sector area. It will be used in a
+different integral above $L$.
+
+
+\section{The Weyl energy and the second mode}\label{sec:operators}
+
+The diagonal estimate is local in direction. We explain how to
+use it without paying for the number of sectors, while converting
+the left generator in \eqref{eq:split} to an energy identity.
+For a symbol $D$ write $D^w=\weyl(D)$, with Fourier kernel
+\[
+             \widehat D(\alpha-\beta,(\alpha+\beta)/2).
+\]
+Only the spatial coefficient variable is Fourier transformed.
+The adjoint symbol is $D^*$ exactly. All Fourier integrals with
+constant coefficient parts below include their atoms at zero.
+
+\subsection{Kernel bounds and tails}
+
+We use a real annular multiplier $\tau_N$ equal to one on a
+fixed neighborhood of the supports in \eqref{eq:S} and
+\eqref{eq:inc}, with room for nested enlargements. Set $V=\tau_N X$.
+Generators acting on $V$ can be cut off on a larger annulus
+with smooth rescaled bounds.
+
+\begin{lemma}\label{lem:schur}
+Consider a finite product of the above Fourier kernels, also
+allowing shifted factors in Taylor remainders. Suppose its
+arguments in frequency are the external frequency plus linear
+combinations of the coefficient frequencies with bounded
+multipliers. On
+\begin{equation}\label{eq:short}
+                  \sum_\nu |r_\nu|\le c N L^{-a}
+\end{equation}
+one may bound its $L^2$ operator norm by products of common
+majorant masses on balls of radius $C c L^{-a}$ in normalized
+frequency, including the moments corresponding to powers of
+$|r_\nu|$. For the symbols below, replacing this restriction
+by its complement gives an arbitrarily large fixed inverse
+power of $N$, allowing any of the fixed polynomial factors
+used below.
+\end{lemma}
+\begin{proof}
+Hold first the output frequency fixed. On \eqref{eq:short}
+all normalized arguments are in a ball about this frequency
+divided by $N$. The absolute row integral is bounded by the
+mass of a convolution of the indicated positive measures.
+For a column fix the input frequency instead. Schur's inequality
+gives the claim. This reasoning is uniform along bounded
+Taylor parameters, which can be integrated afterwards.
+Equivalently for atoms one can use translation operators on
+the Fourier side or integrate the kernel as a measure in
+the row and column variables. In our bounds the atoms are
+at zero, independent of the parameters.
+
+On the complement some $|r_\nu|\gtrsim N L^{-a}$.
+For every symbol used here its global majorant at additional
+moment $k$ costs at most $C_k L^{k+C}$ times a fixed power
+of $N$, where $C$ is independent of $k$. This follows for
+$S$ and its derivatives from Lemma~\ref{lem:increment}, for
+the frame and generators from Lemma~\ref{lem:coeff}, and
+for finite products by convolution. Thus the gain per extra
+moment is $O(L^{1+a}/N)$, a negative power by
+\eqref{eq:strict2}. Choose the number of moments once for
+the desired fixed gain, and then the smallness in the
+increment lemma. No bound uniform in the order of a derivative
+is being used.
+\end{proof}
+
+In particular, inserting or removing a cutoff equal to one
+near an energy symbol on either side costs a negligible tail,
+since missing this cutoff requires a shift comparable to $N$.
+In a product with an uncut generator on $X$ the same argument
+allows replacing $X$ there by $V$. In fact if an input frequency
+$\beta$ is outside the enlarged annulus while the energy symbol
+is active, the sum of the absolute coefficient frequencies
+is $\gtrsim N+|\beta|$. For a first order factor use
+$|\beta|\lesssim N+\sum|r_\nu|$ and one extra moment.
+The same inequality absorbs an $H^{-1}$ input in a tail.
+Thus \eqref{eq:tails} and $m_N\lesssim N^5$ allow these
+errors to be bounded, for example, by $C N^{-3}B_N(X)^2$
+in a quadratic pairing. These tail statements apply also
+to time differentiated energy symbols and the correction
+defined below.
+
+\subsection{First-order expansion with the left generator}
+
+We display the bounds of $S$ required for this expansion.
+As in Lemma~\ref{lem:increment}, $k$ denotes the total order
+of spatial moments and time derivatives. Constants in positive
+orders include a factor $\eps$.
+\begin{equation}\label{eq:Stab}
+\begin{array}{ccl}
+ k & j'\ \text{derivatives in }y& \text{majorant bound}\\ \hline
+ 0&0,1,2,3&C\\
+ 1&0,1,2&C\eps L^{1/4+(1+j')a}\\
+ 2&0&C\eps L^{5/4+a/2}\quad\text{on balls of radius }c L^{-a}.
+\end{array}
+\end{equation}
+The first two rows are global. These follow by summing
+\eqref{eq:global}--\eqref{eq:local}, including the frame factors
+from \eqref{eq:S}. The global mass of the difference from
+\eqref{eq:S} at $d^0$ and zero state is $O(\eps)$.
+On the enlarged annulus $A/N$ has bounded mass and positive
+orders $k$ bounded by $C_k\eps L^{k-\sig}$, and $M$ has
+bounds $C_k\eps L^{k+1/4}$ for $k\ge0$. These last estimates
+hold with any needed $y$ derivatives.
+
+Let $\cL=\ii\Op(A(P))+\Op(M)$ on the enlarged annulus.
+At coefficient frequencies $r_1,r_2$, the product of $S^w$
+and a left generator $\Op(G)$ has Fourier integrand with
+midpoint $\xi$
+\begin{equation}\label{eq:product}
+       \widehat S(r_1,\xi+r_2/2)\,
+       \widehat G(r_2,\xi-(r_1+r_2)/2).
+\end{equation}
+Indeed the intermediate frequency is the input plus $r_2$.
+For $G=\ii A$ take Taylor degree one in the two shifts together.
+The degree-zero part and its adjoint give $\ii(SA-A^t S)=0$.
+The linear term before addition of the adjoint is the Weyl
+symbol
+\[
+       \tfrac12(S_{\xi_k}A_{x_k}-S_{x_k}A_{\xi_k}
+                                         -S A_{x_k\xi_k}),
+\]
+since a coefficient frequency inverts to $\der_x/\ii$.
+For $G=M$ keep degree zero. Adding the adjoints and $(S_t)^w$
+gives exactly \eqref{eq:B}.
+
+For clarity, the absolute operator bounds for the remainders
+are shown below. In the first three rows the two frequency
+derivatives act on the indicated symbols of \eqref{eq:product}.
+The common factor $C N^{-1}$ is omitted.
+\[
+\begin{array}{c|l}
+ \text{derivatives}& \text{bound after removing }C N^{-1}\\ \hline
+ A,A & L^{5/4+a/2}+L^{1/4+a}L^{1/4}+L^{5/4}\\
+ S,S & L^{5/4}\\
+ S,A & L^{1/4+2a}L^{1/4}+L^{5/4}\\
+ \text{one on }S\text{ or }M\ (G=M)
+        &L^{5/4}+L^{1/4+a}L^{1/4}
+\end{array}
+\]
+For instance the two shifts on $A$ insert
+$(|r_1|+|r_2|)^2$, so both moments may fall on $S$ with
+no $y$ derivative on it. Two shifts on $S$ insert only
+$|r_2|^2$. In the mixed term a moment on $S_y$ must be paired
+with a moment on $A/N$. This accounts for every term in the
+integral Taylor remainder, at shifted arguments throughout,
+by Lemma~\ref{lem:schur}. All bounds are uniform by
+\eqref{eq:strict1}--\eqref{eq:strict2}. In particular the local
+bound in the last row of \eqref{eq:Stab} suffices for the
+potentially largest term.
+
+\subsection{Eliminating the off-diagonal part}
+
+We include the actual time derivatives in $B(S)$ and define
+$S_1$ by its entries in the real frame,
+\begin{equation}\label{eq:S1}
+ e_i^t S_1 e_i=0,\qquad
+ e_i^t S_1 e_j=\frac{\ii\,e_i^t B(S)e_j}{\om_j-\om_i}
+                       \quad(i\ne j).
+\end{equation}
+As $B(S)$ is real symmetric, $S_1$ is Hermitian. The leading
+term $\ii(S_1 A-A^t S_1)$ cancels the off-diagonal entries.
+The remaining diagonal symbol
+$\sum_i(e_i^t B(S)e_i)\ell_i^t\ell_i$ is bounded on $L^2$
+by Lemmas~\ref{lem:diag} and \ref{lem:schur}.
+
+Globally $S_1$ has a majorant of mass $C\eps N^{-1}L^{1/4+a}$.
+For $\der_y S_1$ the mass bound is $C\eps N^{-1}L^{1/4+2a}$.
+For one spatial moment or one
+time derivative use $C\eps N^{-1}L^{5/4+a/2}$ locally.
+Indeed a second spacetime derivative on $S$ uses the last
+row of \eqref{eq:Stab}. A spacetime derivative on $S_y$
+is multiplied by a derivative of $A/N$ and costs in product
+at most $C L^{1/4+2a} L^{1/4}$. A second derivative on $P$
+costs $C L^{5/4}$. Derivatives on the frame or inverse gap
+use Lemma~\ref{lem:coeff} with the explicit $N^{-1}$ for the
+gap. This accounts in particular for $P_{tt}$ and the two
+time derivatives of \eqref{eq:inc}.
+
+Thus $(S_1)_t^w$ is bounded, as are both products with $M$.
+In \eqref{eq:product} for $S_1$ and $\ii A$ the first omitted
+term is bounded by
+\[
+ C N^{-1}\big(L^{1/4+2a} L^{1/4}
+                         +L^{5/4+a/2}+L^{1/4+a} L^{1/4}\big).
+\]
+These are respectively the shift on $S_1$, and the two shifts
+on $A$. This proves the uniform $L^2$ bound for
+\begin{equation}\label{eq:op}
+   \dt(S+S_1)^w+(S+S_1)^w\cL+\cL^*(S+S_1)^w ,
+\end{equation}
+where $\dt$ acts on the symbol alone. In particular no positive
+spatial order of $V$ is used in this step.
+
+\subsection{The remaining energy derivative}
+
+Write $Q_N=\langle (S+S_1)^w V,V\rangle$ and
+\begin{equation}\label{eq:tri}
+          I_N=2\Rea\int (\Op(S)V)^* T_X\rd x .
+\end{equation}
+For the high levels we have
+\begin{align}
+ |Q_N'-I_N|&\lesssim g_N^2 &&(X=U),\nonumber\\
+ |Q_N'-I_N|&\lesssim \norm{\tau_N Z}_2^2+
+  (N^{-3}+NL^{-2\sig}+LN^{-\sig}+L^{-1/2+2a})G_*^2
+                                                    &&(X=Z).\label{eq:quad}
+\end{align}
+Indeed set $D=S+S_1$. In the differentiated pairing the
+principal and lower generators act as $\tau_N\cL X$.
+The difference from $\cL V$ is harmless after pairing with
+$D^w V$. In the product $D^w(\tau_N\cL-\cL\tau_N)$ the
+two values of $\tau_N$ are both one if the sum of absolute
+coefficient shifts is sufficiently small compared with $N$.
+For the complement use the tail argument after
+Lemma~\ref{lem:schur}, which also allows the larger generator
+cutoff. We can therefore use \eqref{eq:op} with $V$ on both
+sides, and \eqref{eq:err} estimates the projected error. Dropping
+$S_1$ against \eqref{eq:T} gives the factor
+$L^{1/4+a-\sig}$ relative to $B_N(X)^2$. Replacing $S^w$
+by $\Op(S)$ costs $C N^{-1} L^{1/4+2a}$ by the mixed first
+moment on $S_y$ and the midpoint shift. Against \eqref{eq:T}
+this gives $C L^{-1/2+2a}$. In removing the output cutoff
+from $T_X$ use the tail estimate with \eqref{eq:tails}.
+The cutoff on the test in \eqref{eq:tri} equals one on the
+left symbol support.
+
+At the finitely many bottom levels take
+$Q_N=\norm{\psi_N m(D_x)U}_2^2/m_N^2$ or
+$\norm{\psi_N Z}_2^2$, and $I_N=0$. Their derivatives
+in the weighted sum are bounded by $C E^2$ or $C G_*^2$
+by \eqref{eq:tails} at fixed frequencies and the state equation.
+With $\mathfrak m_N=m_N$ for $U$ and $\mathfrak m_N=1$ for $Z$,
+\begin{equation}\label{eq:pos}
+       \sum_N\mathfrak m_N^2 Q_N\asymp
+         \begin{cases} E^2,&X=U,\\ G_*^2,&X=Z.\end{cases}
+\end{equation}
+Indeed at zero state with $d=d^0$ the dual frame is uniformly
+invertible and we have the square partition. The perturbation
+has operator norm $O(\eps)$ at each high level between the
+two $\tau_N$ cutoffs. Finite overlap and comparability of
+weights on fixed enlargements prove \eqref{eq:pos} for small
+$\eps$. Positivity is used only after summing.
+
+
+\section{The trilinear multipliers}\label{sec:tri}
+
+The derivative \eqref{eq:tri} still has one derivative on an
+input above $L$. We first obtain multipliers for which division
+by the time phase away from parallelism is possible. There
+are three actual Fourier arguments, generally forming an open
+triangle. The phase estimates of \secref{sec:modes} apply to
+a closed triangle in the \emph{multiplier}.
+
+\subsection{Block decomposition and a shifted integral estimate}
+
+Use $\xi$ for the conjugate test, $\eta,\zeta$ for the two inputs.
+Write
+\begin{equation}\label{eq:shift}
+       \bxi=\eta+\zeta,\qquad r=\xi-\bxi,\qquad
+             e^{\ii x\cdot(\eta+\zeta-\xi)}
+\end{equation}
+for the closed test argument, the coefficient frequency and
+the plane. We integrate in $x,\xi,\eta,\zeta$, taking real
+parts. Integration in $x$ means evaluation of the spatial
+Fourier transform of the coefficient at $r$, or translation
+by its atom. With the two high passes
+$\rho_L=1-\chi(\cdot/L)$ on the inputs, the integrand
+apart from the plane and these cutoffs is
+\begin{equation}\label{eq:raw}
+   2\widehat X(\xi)^* S(x,\xi)\,
+    \ii d_p A(P,\zeta)[\Pi(n_\eta)\widehat Y(\eta)]
+                                     \widehat W(\zeta).
+\end{equation}
+Here $(Y,W)=(U,U)$ for $X=U$ and we sum over
+$(Y,W)=(U,Z),(Z,U)$ for $X=Z$. The letter $W$ as an input
+now denotes a pair. Formula \eqref{eq:raw} follows directly
+from \eqref{eq:split} and the first row in \eqref{eq:A}.
+
+Choose a smooth radial small-frequency cutoff equal to one
+through $c_0 N/2$ and zero from $c_0 N$, with $c_0$ sufficiently
+small relative to the inner symbol radius and the phase
+constants. Split into one small input in either position and
+two inputs above $c_0 N/2$ using the complementary cutoffs.
+Two small inputs require $|r|\gtrsim N$ and will be discarded.
+Arrange that the small input, when present, is called $\eta$,
+remembering which input carries the derivative. Use the following
+blocks, inserting ordinary smooth dyadic cutoffs on the input
+variables as needed.
+\begin{enumerate}
+\item For one small input put $|\eta|\asymp\mu$, $L\lesssim\mu
+ \lesssim c_0 N$, and $\la=N$. Use identical broad annular
+ cutoffs on $\xi,\zeta$ at $N$, equal to one on the symbol
+ annulus with a margin larger than $2c_0 N$. The high pass
+ and complementary small-frequency cutoff on the large input
+ can be omitted there.
+\item Otherwise the two input frequencies have comparable
+ lengths $\asymp\la\gtrsim N$, with $\mu=N$ and the test at $N$.
+ Here comparability allows fixed constants depending on $c_0$.
+ Use the original cutoffs and, on $\xi$, a broad cutoff one
+ near the symbol annulus.
+\end{enumerate}
+Put $R_*=\max(1,\la/N)$. In the second case there are boundedly
+many dyadic pairs for each $\la$. Cutoffs have first derivatives
+bounded by a constant divided by their band radius.
+
+We justify the discarded terms. Any erroneous cutoff replacement
+above requires $|r|\gtrsim N$, or $|r|$ comparable to the
+largest input if it is much larger than $N$ and the other input.
+After division by the differentiated frequency length the
+coefficient in \eqref{eq:raw} has unrestricted moments
+$O_k(L^{k+C})$. If both inputs are $O(N)$, or if one is much
+larger than both other frequencies, the derivative is bounded
+by $C(N+|r|)$. At fixed $r$ use the background input in
+Fourier $L^1$ and the other two in $L^2$, bounding the latter
+by $G_*$ or $C N^{1/4}f_N$ each. Large moments thus give a
+bound $C N^{-3}B_N(X)^2$ by the tail argument of
+Lemma~\ref{lem:schur}. The case of two comparable inputs far
+above $N$ is retained. In particular the argument makes no
+assumption of bounded variation frequencies.
+
+\begin{lemma}[Integration with a coefficient shift]\label{lem:block}
+On a block let $\cP$ be $\mu$ times the product of the three
+$L^2$ band bounds, with fixed enlargements. A multiplier with
+global common majorant of mass $M_0$ gives an integral bounded
+by $C M_0\cP$. With the additional restrictions
+$|\bxi|\asymp N$ and $\tht\lesssim\theta\le O(1)$ the bound
+is $C M_0\theta^{1/2}\cP$. One input may be replaced by any
+$L^2$ error with the corresponding bound, provided the band
+restriction is in the multiplier.
+\end{lemma}
+\begin{proof}
+At fixed $r$ use Fourier $L^1$ on the smallest band and
+Cauchy on the other two. For the improvement fix a large
+input $\zeta$ in case (i). The possible $\eta$ have area at
+most $C\mu^2\theta$ by the signed angular restriction.
+In case (ii) fix $\eta$. The closed test $\bxi=\xi-r$
+lies in a sector of that area about the appropriate signed
+direction of $\eta$. Translation preserves area for any $r$.
+Apply Cauchy in the two independent variables with the fixed
+large factor and the indicator on one side. This side gives
+$C\mu\theta^{1/2}$ times the large $L^2$ norm. The remaining
+two factors have independent arguments with absolute Jacobian
+one. Finally integrate the majorant in $r$. All uses here
+are with a global majorant with the stated angular indicator
+factored out.
+\end{proof}
+
+Assign the following band bounds in this lemma. For the solution
+use $g_\mu^0$ on the smallest and $C g_\la$ on both large factors.
+For the variation use $G_*$ on each variation and $g_J^0$
+on the background of scale $J$. Thus we can use
+\begin{equation}\label{eq:blockmass}
+\begin{array}{c|c|c}
+ \text{placement}&\cP\ \text{up to a constant}& D_*\\ \hline
+ X=U\ \text{in either case}&\eps\mu^{-\sig} g_\la^2&1\\
+ X=Z,\ \text{small background}&\eps\mu^{-\sig}G_*^2&1\\
+ X=Z,\ \text{small variation input}&\eps\mu N^{-s}G_*^2& N/\mu\\
+ X=Z,\ \text{case (ii)}&\eps N\la^{-s}G_*^2&1
+\end{array}
+\end{equation}
+The last column anticipates the multiplier loss when the
+small variation is an input. In all cases
+\begin{equation}\label{eq:blockratio}
+          D_*\cP\lesssim\eps \mu^{-\sig}R_*^{-s}B_N(X)^2 .
+\end{equation}
+For the first row use \eqref{eq:envelope}, which gives even
+$R_*^{-3}$ on the two large factors. For the third row use
+$\mu N^{-s}(N/\mu)=N^{-\sig}\le C\mu^{-\sig}$.
+
+\subsection{Exchange and the first closure}
+
+In case (i) with a small background, the two high factors
+are copies of $X$. For the order differentiated on the high
+input, conjugate the integral in the real part, exchange
+$\xi,\zeta$, and reverse $\eta$. The low state returns to
+$\Pi(n_\eta)\widehat U(\eta)$ by Fourier reality. The two
+high cutoffs are identical. Averaging the copies replaces
+$2\ii S(x,\xi)d_p A(P,\zeta)[w]$ between the high factors by
+\begin{equation}\label{eq:exchange}
+     \ii\big(S(x,\xi)d_p A(P,\zeta)[w]
+          -d_p A(P,\xi)[w]^t S(x,\zeta)\big),\qquad
+              w=\Pi(n_\eta)\widehat U(\eta).
+\end{equation}
+This is an ordinary transpose after using the reality rule.
+The other order, differentiated on the small input, retains
+the factor two in \eqref{eq:raw} with inputs interchanged.
+For a small variation input there is no exchange, since it
+would change the field on the test. Case (ii) uses
+\eqref{eq:raw} as it stands.
+
+Now replace $\xi$ by $\bxi$ in the symbols in
+\eqref{eq:exchange} and \eqref{eq:raw}, keeping the actual
+$\widehat X(\xi)$, its broad cutoff and the plane. Insert
+a smooth annular cutoff on $\bxi$ equal to one throughout
+the support of the closed expression. For the term with
+$S(x,\zeta)$ this is possible since $|\eta|\le c_0 N$.
+All closed test arguments are thus bounded away from zero
+on the scale $N$. The error per block is bounded by
+\begin{equation}\label{eq:closure}
+                 C R_* L^{1/4+2a}\cP .
+\end{equation}
+Indeed a test-argument derivative of $S$ costs $1/N$ times
+a $y$ derivative against a factor at most $C\la$.
+Its first moment costs the additional $L^{1/4+2a}$ by
+\eqref{eq:Stab}. Integrate the derivative along the segment
+and use $|\xi-\bxi|=|r|$ as a moment on the entire coefficient.
+The unreplaced $d_p A(P,\xi)$ in the difference of
+\eqref{eq:exchange} is Lipschitz in frequency with the same
+property after common state derivatives, including at zero by
+homogeneity. One can divide this difference by $|r|$ before
+the state expansion. Global majorants thus work even if
+the segment depends on $r$. Lemma~\ref{lem:block} without
+angular gain proves \eqref{eq:closure}.
+
+\subsection{Bounds after spectral projection}
+
+Insert the identity $\sum_i e_i\ell_i$ at $(P(x),\bxi)$ on the
+actual test vector, and the corresponding identities at
+$(P(x),\eta)$, $(P(x),\zeta)$ on the inputs. This is a tensor
+identity at each $x$, with no operator composition. Denote by
+$C_{ijl}$ each resulting trilinear tensor, including the
+outside rows, numerical factors, $\ii$ and cutoffs.
+It acts antilinearly on the test. Let an \emph{exceptional}
+block mean one with two sufficiently separated large lengths
+relative to the small length and equal incoming signs on those
+large vectors, as in \secref{sec:modes}. Here the separation
+is between the pair and the remaining length. This includes
+$i\ne l$ in case (i), and in case (ii) means $\la\gg N$ and
+$j=l$. The thresholds can be fixed on whole dyadic blocks,
+treating the transition ratios as comparable.
+
+\begin{lemma}\label{lem:tensor}
+Outside the exceptional blocks the global majorant bound
+on $C_{ijl}$ is $C D_*\mu\tht$. On exceptional blocks it is
+$C\la$, with $|\Phi|\gtrsim\la$.
+One time derivative or spatial moment of the coefficient
+costs at most an additional factor $C L^{1/4+2a}$
+in either bound.
+\end{lemma}
+\begin{proof}
+In case (i) with $i=l$ and a small background, the scalar
+in \eqref{eq:exchange} after projection, apart from outside
+rows and $\ii$, is
+\begin{equation}\label{eq:diff}
+ d_i(\bxi/N)c_i(\bxi)|\zeta|\,Q_i(\zeta)
+       -d_i(\zeta/N)c_i(\zeta)|\bxi|\,Q_i(\bxi),
+\end{equation}
+where $c_i(\zeta)=\ell_i(P,n_\zeta)(1,0)^t$ and
+$Q_i(\zeta)=dq(P)[k_j(n_\eta)](k_i(n_\zeta),k_i(n_\zeta))$.
+This follows from $S e_i=d_i\ell_i^t$ and \eqref{eq:onezero}.
+Each $Q_i$ is $O(\tht)$, and the difference is
+$O((\mu/N)\tht)$ by \eqref{eq:angle1}. Differences of $d_i$
+and $c_i$ cost $C\mu/N$, and the length difference costs
+$C\mu$. This proves the bound $C\mu\tht$. The order
+differentiated on $\eta$ has that bound directly by
+\eqref{eq:onezero}. For a small variation the single high
+derivative instead gives $C N\tht$, covered by $D_*$.
+
+In case (ii) with comparable lengths the single contraction
+gives $C\la\tht\lesssim N\tht$. With $\la\gg N$ and opposite
+input signs, the contraction involves precisely the two
+\emph{input} covectors. Thus \eqref{eq:angle2} gives
+$C\la(N/\la)\tht=C N\tht$. On exceptional blocks simply
+use the raw bound and the large phase.
+
+Take differences of the smooth state factors before their
+Fourier series expansion. The angular estimates persist for
+all required common state derivatives by \secref{sec:modes}.
+For the weight difference integrate $\der_y d_i$ on the
+segment at cost $C\mu/N$ by \eqref{eq:Stab}. Its first
+moment or time derivative has the same gain with extra
+factor $C L^{1/4+2a}$. Apply the product rule for the
+remaining factors. This proves the majorant assertions.
+\end{proof}
+
+The factor $D_*$ depends on the placement and scales alone.
+It will always enter linearly in the estimates on a block.
+
+
+\section{Time correction and summation}\label{sec:sum}
+
+For each nonexceptional block take a smooth angular cutoff to
+$\tht\lesssim\delta_\mu$ equal to one for $\tht\le c\delta_\mu$.
+Use a smooth function of the sum of the three squared chord
+lengths divided by $\delta_\mu^2$. Set the near cutoff zero
+on exceptional blocks. Write $\beta$ for the complementary
+cutoff. By Lemmas~\ref{lem:block} and \ref{lem:tensor}, the
+near contribution on a block is bounded by
+\begin{equation}\label{eq:near}
+                   C D_*\mu\delta_\mu^{3/2}\cP .
+\end{equation}
+For the rest introduce a correction to $Q_N$ by summing
+the real parts of the trilinear integrals with plane
+\eqref{eq:shift}, the three original Fourier factors and tensors
+\begin{equation}\label{eq:K}
+                 K_{ijl}=-\frac{\beta C_{ijl}}{\ii\Phi}.
+\end{equation}
+The quotient is zero near the excluded set. Explicitly, with
+$\widehat K$ denoting transformation in $x$ alone, we use
+\begin{equation}\label{eq:timeform}
+ C_N^{\rm time}=\Rea\sum\int
+ \widehat K_{ijl}(\xi-\eta-\zeta;\xi,\eta,\zeta)
+       [\widehat X(\xi),\widehat Y(\eta),\widehat W(\zeta)]
+                  \rd\xi\rd\eta\rd\zeta .
+\end{equation}
+The sum is over blocks, input placements (after relabeling)
+and signs. In particular an atom at zero in the first argument
+imposes $\xi=\eta+\zeta$ only for that part of the coefficient.
+The reason for the sign is that the three generators acting at
+their projected arguments give $\ii\Phi$, as verified below.
+
+\subsection{Size and frequency derivatives of the quotient}
+
+On shells $\tht\asymp\theta\gtrsim\delta_\mu$ the following
+are global majorant bounds. An exceptional block counts as
+a single shell of order one.
+\begin{align}
+ |K_{ijl}|&\lesssim D_*/\theta,\nonumber\\
+ \text{one spatial moment or time derivative}
+            &\lesssim D_* L^{1/4+2a}/\theta,\label{eq:Kbounds}\\
+ \text{one argument derivative in a band of size }J
+            &\lesssim D_* R_* \mu^{2a}/J\quad\text{globally}.
+                                                      \nonumber
+\end{align}
+Here absolute values in a majorant bound refer to mass, with
+angular indicators retained where specified. The first two
+lines follow from Lemma~\ref{lem:tensor}, \eqref{eq:phasebound}
+and the common state derivative bounds on the phase. In
+particular differentiating the denominator in the state does
+not introduce inverse angles beyond those of the quotient.
+
+We verify the third line before evaluating at any shifted
+arguments. It suffices to show $C D_*R_*/(J\theta^2)$
+on the shells.
+\begin{enumerate}
+\item For a small background and $i=l$ the derivatives in
+$\eta,\zeta$ of the numerator in \eqref{eq:diff} cost $C$
+and $C\mu/N$, respectively. For the former, derivatives on
+the small direction can cost $1/\mu$, but they act either
+on an outside row times a bound $C\mu\tht$, on one $Q_i$
+times an $O(\mu)$ factor, or on the difference of $Q_i$'s.
+For the difference, differentiating the common small direction
+costs $C(\mu/N)/\mu$ before the factor $N$, by taking the
+large-direction difference of the differentiated smooth
+function. Derivatives through $\bxi$ cost $1/N$ on normalized
+arguments. For $\der_\zeta$, differentiate the large-argument
+differences before estimating. A difference of first derivatives
+of a weight or smooth order-zero factor is $O(\mu/N^2)$
+by the two bounded rescaled derivatives. A differentiated
+length difference is $O(\mu/N)$. Single derivatives elsewhere
+have the natural cost $1/N$ relative to the undifferentiated
+scale, allowing loss of the angular zero. This gives $C\mu/N$
+in total. The term differentiated on the small input satisfies
+the same bounds directly. Use \eqref{eq:angle1} for the
+$\zeta$ derivative of the phase and $O(\tht)$ for its $\eta$
+derivative. This proves the claim for both arguments.
+\item For a small variation there is no difference formula.
+The derivative of the numerator costs $C N/J$ for $J=\mu,N$.
+The same phase bounds now give the additional $D_*=N/\mu$.
+In either placement the opposite high branches have phase
+of size $N$ with bounded first derivatives. The elementary
+quotient rule suffices there.
+\item In case (ii) with opposite incoming signs at
+$\la\gg N$, differentiating the contraction costs $C/\la$
+before the factor $\la$, since it uses only the input
+directions. A derivative through the closed test argument
+costs $1/N$ against the improved bound $C N\tht$.
+Thus the numerator derivative is $O(1)$. Since
+$|\der\Phi|\lesssim\tht$, division gives $C/(N\theta^2)$.
+This is $O(R_*/(J\theta^2))$ for an input of size $J\asymp\la$.
+For equal incoming signs on these large inputs the numerator
+can cost $\la$ but the denominator has size $\la$ and the
+quotient derivative is $O(1/N)$. For comparable lengths the
+same estimate with $\theta^{-2}$ follows directly.
+\end{enumerate}
+The actual test argument $\xi$ occurs only in its broad
+cutoff. Derivatives of ordinary band cutoffs cost $C/J$,
+including the high passes where their derivatives are active.
+On the angular transition a derivative costs
+$C R_*/(J\delta_\mu)$ by the chain rule, including through
+$\bxi$. These proofs use \eqref{eq:Stab} globally and the
+parameter argument of Lemma~\ref{lem:coeff}. They give the
+last line of \eqref{eq:Kbounds} on the full frequency space
+by smooth zero extension of the block symbol. Shells are
+used to estimate the integrals, with no nonsmooth shell cutoff
+in \eqref{eq:K}.
+
+By Lemma~\ref{lem:block}, the first line of \eqref{eq:Kbounds}
+bounds the correction on one block by
+\begin{equation}\label{eq:Ksize}
+      C D_*\cP\sum_{\theta\gtrsim\delta_\mu}\theta^{-1/2}
+                      \lesssim D_* \mu^{a/2}\cP .
+\end{equation}
+The positive power $\mu^{a/2}$ accounts for the full angular
+summation.
+
+\subsection{Differentiating the correction}
+
+We separate four operations, since the weights are functions
+of space and of the evolving state.
+
+\paragraph{Time derivative of the coefficient.}
+The second line of \eqref{eq:Kbounds} gives \eqref{eq:Ksize}
+times $C L^{1/4+2a}$ including derivatives on every projector
+and on the time phase.
+
+\paragraph{Replacement of the inputs.}
+Insert on each actual input a smooth auxiliary band cutoff
+$\Delta_J$ equal to one on the corresponding support of the
+multiplier. All three scales are at least comparable to $L$.
+Use \eqref{eq:res} for the derivative of each localized
+input. Its residual multiplies \eqref{eq:Ksize} by at most
+$C\la L^{-\sig}$, since the bound in \eqref{eq:res} uses
+precisely the relevant band size in \eqref{eq:blockmass}.
+In particular use $g_J^0$ on the smallest solution input
+or the single background in the variation estimate.
+The sector bound is valid on the residual by
+Lemma~\ref{lem:block}. No positivity of a band norm is needed.
+
+\paragraph{Moving each generator coefficient to $x$.}
+For an ordinary input of frequency $\eta$ after the replacement,
+a coefficient frequency $u$ of $A(P,\eta)$ changes the tensor
+in \eqref{eq:timeform} to
+$\widehat K_{ijl}(r-u;\xi,\eta+u,\zeta)$, with
+$r=\xi-\eta-\zeta$. On the conjugate test the generator enters
+adjointed and the tensor becomes
+$\widehat K_{ijl}(r+u;\xi+u,\eta,\zeta)$.
+In each expression keep the first argument and drop the shift
+in the field slot. The error is bounded by
+\begin{equation}\label{eq:comm}
+                 C D_* R_* \mu^{2a} L^{1/4}\cP .
+\end{equation}
+Indeed integrate one argument derivative of the tensor along
+the full segment of the shift. The factor $J$ from the
+generator cancels $1/J$ in \eqref{eq:Kbounds}, and the first
+moment of the normalized generator costs $C L^{1/4}$.
+At fixed $u$ and coefficient frequency of the tensor the
+three actual inputs still obey a translated triangle relation.
+Apply the unrestricted bound of Lemma~\ref{lem:block} with
+the auxiliary bands, whose unshifted inputs stay at scale $J$.
+The global derivative estimate is valid wherever a point of
+the segment lands, including when the shifted argument is
+outside the support. Thus neither a small shift nor a sector
+gain has been used in \eqref{eq:comm}. The remaining plane
+factor now evaluates the principal coefficient at the common
+point $x$.
+
+\paragraph{Second closure and cancellation.}
+On the test replace the resulting $A(P,\xi)$ by $A(P,\bxi)$.
+The cost is \eqref{eq:Ksize} times $C L^{1/4+2a}$.
+Indeed
+\[
+             \frac{A(P,\xi)-A(P,\bxi)}{|\xi-\bxi|}
+\]
+is uniformly bounded with common state derivatives for
+$\xi\ne\bxi$ by Lipschitz continuity of the homogeneous
+symbol. Treat it as a parameterized coefficient, taking
+the difference first. The remaining $|r|$ is a moment
+on the Fourier transform of the \emph{whole} product, which
+includes this new factor. Use \eqref{eq:Kbounds} and the
+first moment $C L^{1/4}$ on that factor. The sector estimate
+still applies at fixed total $r$.
+
+All three generators are now evaluated at their own projected
+arguments in the coefficient. The projected input rows give
+$\ii\om_j,\ii\om_l$ and the conjugate test gives $-\ii\om_i$.
+The auxiliary cutoffs are one where needed. Thus the sum
+of the principal terms is $\ii\Phi K_{ijl}=-\beta C_{ijl}$,
+which cancels the complementary part of \eqref{eq:tri} after
+the first closure. In particular the complex factor in
+\eqref{eq:K} has been fixed before taking real parts.
+
+\subsection{All scale sums}\label{sec:sumend}
+
+For clarity we list the resulting estimates. Each entry in the
+middle column is multiplied by $C D_*\cP$ per block. In the
+last column we have divided by $C\eps B_N(X)^2$ and summed
+all blocks for fixed $N$.
+\begin{equation}\label{eq:sumtable}
+\begin{array}{l|c|c}
+ &\text{block factor}&\text{sum bound}\\ \hline
+ \text{first closure} & R_* L^{1/4+2a} & L^{-1/2+2a}\\
+ \text{near region}&\mu^{1-3a/2}& L^{1/4-3a/2}\\
+ \text{correction}&\mu^{a/2}&L^{-\sig+a/2}\\
+ \text{coefficient and second closure}&
+       L^{1/4+2a}\mu^{a/2}&L^{-1/2+5a/2}\\
+ \text{input errors}&\la L^{-\sig}\mu^{a/2}& N L^{-3/2+a/2}\\
+ \text{commutations}& R_* L^{1/4}\mu^{2a}& L^{-1/2+2a}
+\end{array}
+\end{equation}
+To check the sums use \eqref{eq:blockratio}. With a small
+input $R_*=1$ and each power of $\mu$ after multiplication
+by $\mu^{-\sig}$ is strictly negative. The dyadic sums from
+$L$ through $C N$ are controlled by their lower end.
+Otherwise $\mu=N$ and the worst large ratio power is
+$1-s=-3/4$. The factor $\la$ in the input error was bounded by
+$N R_*$. Thus even the blocks with arbitrarily large inputs
+contributing to a much smaller test are summable. The final
+column decreases by strict powers of $N$ by
+\eqref{eq:strict1}--\eqref{eq:strict2}. In particular
+$1-\bn(3/2-a/2)=-0.0152$. Replacing the sector estimate in
+\eqref{eq:Ksize} by an unrestricted bound would lose this
+strict inequality.
+
+\begin{proof}[Conclusion of Proposition~\ref{prop:energy}]
+With zero trilinear correction at the bottom, take
+\[
+     \cE=\sum_N\mathfrak m_N^2 (Q_N+C_N^{\rm time})
+\]
+in the two respective cases. For $U$ use
+$\sum m_N^2 g_N^2\lesssim E^2$, and for $Z$ use the strict
+summability against $G_*^2$ in \eqref{eq:sumtable}.
+The correction is a perturbation of size $C\eps$ relative
+to the norms squared. Thus \eqref{eq:pos} gives equivalence.
+For the derivative use the cancellation just proved and
+\eqref{eq:quad}. Its first variation term uses
+$\sum\norm{\tau_N Z}_2^2\lesssim G_*^2$. Every other
+variation error against the global square is summable,
+including $NL^{-2\sig}$ and $LN^{-\sig}$.
+This gives \eqref{eq:energy} and \eqref{eq:variation}.
+
+All differentiations can be made on smooth solutions with
+finite high Sobolev norms on a closed time interval. For fixed
+$N$ the only unbounded block scale in the time correction
+is $\la$ in case (ii). Before cancellation the coefficients
+and their first derivatives have at most polynomial growth
+in $\la$ by the cutoffs and the displayed bounds. The two
+inputs at $\la$ and their time derivatives then have arbitrary
+fixed inverse powers by smoothness. Thus finite block sums may
+be differentiated and the cutoff sent to infinity for fixed
+$N$. Next integrate the estimates for a finite sum of $N$'s
+and pass to the limit using \eqref{eq:quad} and
+\eqref{eq:sumtable}. The bounds after cancellation have no
+dependence on the high norms or the truncations. This argument
+does not require differentiating an infinite endpoint energy
+on a rough solution. Gronwall and equivalence give the asserted
+variation bound.
+\end{proof}
+
+In particular the two estimates are available on any interval
+satisfying \eqref{eq:boot}, with the same constants for a compact
+family of translated symbols.
+
+
+\section{Construction and stability of the small flow}\label{sec:flow}
+
+\subsection{Classical solutions on the constraint}
+
+We give the first-order completion and continuation argument.
+For $p=(u,\alpha)$ use
+\begin{equation}\label{eq:completed}
+  u_t=2b^h\der_h u+q^{hk}\der_h\alpha_k,\qquad
+  (\alpha_j)_t=\der_j u+b^h(\der_h\alpha_j-\der_j\alpha_h).
+\end{equation}
+Taking the spatial exterior derivative gives
+$(d_x\alpha)_t=\mathcal L_b(d_x\alpha)$, since the added term
+is contraction of $d_x\alpha$ with $b$ and $d_x^2=0$.
+This is a homogeneous transport equation with zeroth-order
+terms, so zero curl persists. On this constraint the equations
+are $p_t=\cF(p)$.
+
+Freeze the coefficients, put $T=\dt-b\cdot\nabla$ and for a
+state increment $(v,\beta)$ put $w=v-b\cdot\beta$.
+The frozen system has principal part
+\[
+            T w=H^{hk}\der_h\beta_k,\qquad T\beta_j=\der_j w .
+\]
+In fact the first equation follows by subtracting $b^j$
+times the other equations in their $T$ form. Hence the positive
+form
+\begin{equation}\label{eq:sym}
+                 |v-b\cdot\beta|^2+H[\beta,\beta]
+\end{equation}
+symmetrizes the system in the original slicing. The normal
+speeds are $-b\cdot n$ and $-b\cdot n\pm\sqrt{H[n,n]}$.
+In particular they are bounded in absolute value by $V_0$
+of \eqref{eq:speed}. For a difference of smooth solutions,
+or a linearization, the frozen principal matrices are those
+of one smooth background and the additional terms are of
+order zero with bounded coefficients on compact regions.
+For differences this follows by a mean value integral in
+the admissible ball. Integrate the symmetrized energy on
+balls shrinking at speed $V>V_0$. The outward quadratic
+flux is bounded below by $(V-V_0)$ times the energy density,
+by diagonalizing the symmetrized normal matrix. The interior
+terms involve at most bounded coefficient derivatives and
+lower terms for that smooth problem. Gronwall gives agreement
+on the shrinking balls for equal initial data. No uniform
+bound on these derivatives is needed for equality.
+
+\subsection{Smooth existence and continuation}
+
+For completeness we give the smooth construction in the
+classical symmetric hyperbolic theory (cf.~\cite{Kato}).
+Write \eqref{eq:completed} as $p_t=B^h(p)\der_h p$ and let
+$A_0(p)$ denote the symmetrizer in \eqref{eq:sym}.
+Extend $b,H$ smoothly from a compact state neighborhood,
+interpolating with $0,\mathrm{Id}$ and defining the spatial
+block of $q$ as $H-b b^t$. The matrices $A_0,B^h$ are now
+bounded with bounded derivatives, $A_0$ is uniformly positive
+and $A_0B^h$ is symmetric.
+
+Let $M_1(D_x)$ be a smooth radial multiplier for $k\ge4$,
+either $\av{\xi}^k$ or
+this multiplier times a slowly increasing factor as in
+\eqref{eq:slow} below. For a smooth coefficient $B(p)$ and
+$\norm p_{H^4}\le C_0$ one has
+\begin{align}
+ \norm{M_1(D_x)(B(p)-B(0))}_2
+     &\lesssim_{C_0,k}\norm{M_1(D_x)p}_2,\nonumber\\
+ \norm{[M_1(D_x),B(p)]\der_h p}_2
+     &\lesssim_{C_0,k}\norm{M_1(D_x)p}_2 .\label{eq:classical}
+\end{align}
+Indeed in the proof of Lemma~\ref{lem:coeff} sum the increments
+against $M_1(D)/M_1(K)$ by sequence convolution with
+$d>k+2$ in the high output tail. The ratio grows at most as
+$(D/K)^{k+1}$ for $D\ge K$, and decays as $(D/K)^k$ below.
+This proves the first bound. For the second use
+\[
+ |M_1(\eta+r)-M_1(\eta)|\,|\eta|
+  \lesssim_k |r| M_1(\eta)+M_1(r)|\eta|.
+\]
+Use the mean value theorem for $|r|\le|\eta|/2$ and the
+ratio bounds otherwise. The Fourier $L^1$ first moments of
+$p$ and $B(p)$ are bounded by their order-four norms after
+constant subtraction. Convolution gives \eqref{eq:classical}.
+
+Let $J_\delta$ have symbol $\chi(\delta\xi)$ for $0<\delta<1$
+and solve
+\begin{equation}\label{eq:fried}
+            p_t=J_\delta\big(B^h(p)\der_h J_\delta p\big)
+\end{equation}
+with the same smooth initial state. For fixed $\delta$ this is
+a locally Lipschitz ordinary differential equation on $H^4$
+by the algebra and composition bounds. The solution has every
+smooth order since the time derivative has bounded frequency
+support. For $w=M_1(D_x)p$ the derivative of
+$\int w^*A_0(p)w\rd x$ is bounded by $C(C_0,k)\norm w_2^2$
+as long as $\norm p_{H^4}\le C_0$, uniformly in $\delta$.
+Indeed $p_t$ is bounded in $H^3$ there. The proof of
+\eqref{eq:classical} applies unchanged with $J_\delta p$
+as differentiated factor. In the principal term move the
+outer cutoff onto $A_0w$ and write
+\[
+        J_\delta(A_0w)=A_0 J_\delta w+[J_\delta,A_0]w.
+\]
+The first part allows integration by parts by symmetry.
+The second has norm $\lesssim\delta\norm{\nabla A_0}_\infty
+\norm w_2$ by the first absolute kernel moment, cancelling the
+$\delta^{-1}$ for $\nabla J_\delta w$. The estimate holds for
+the original smooth equation as well, simply omitting the cutoffs.
+
+Take $C_0$ a sufficiently large fixed multiple of one plus the
+initial $H^4$ norm using the two bounds on $A_0$. The order-four
+estimate gives a common interval by continuity and Gronwall.
+The $H^3$ bound for $p_t$ keeps the state inside the chosen
+neighborhood after shortening the interval according to the
+initial margin. All higher norms are bounded there by the
+same energy argument at their own orders. The residual of
+\eqref{eq:fried} in the original system has $L^2$ norm
+$O_{C_0}(\delta)$ by
+$\norm{(1-J_\delta)f}_2\lesssim\delta\norm{\nabla f}_2$.
+The symmetrized $L^2$ difference estimate with the two residuals
+as forcing gives a Cauchy family in $C_t L^2$, since background
+first derivatives are uniformly bounded. Interpolating with
+the higher norms gives convergence in every fixed order, and
+the equation passes to the limit. Curl is preserved in this
+limit by \eqref{eq:completed}. Restarting proves smooth
+continuation given the order-four bound and range margin.
+
+For arbitrary smooth curl-free states, even without a specified
+$L^2$ potential, the pair in \secref{sec:modes} is obtained
+by the inverse spatial multiplier and obeys \eqref{eq:A}.
+For initial spatial component $\nabla F$ the potential is
+recovered by
+\begin{equation}\label{eq:recover}
+                 \phi(t)=F+\int_0^t u(r)\rd r .
+\end{equation}
+The curl equation gives $\nabla\phi=\alpha$ and the top
+equation then gives \eqref{eq:solved}.
+
+\subsection{Uniform time and differentiated flow}
+
+Take $m=\av{\xi}^s$ in Proposition~\ref{prop:energy}.
+On a time interval of length at most one with \eqref{eq:boot}
+we get
+\begin{equation}\label{eq:small}
+            \sup_t \norm{p(t)}_{H^s}\le C\norm{p(0)}_{H^s}.
+\end{equation}
+Choose a radius $r_0$ of the initial state ball so that this
+right side is at most $\eps/2$, and take $\eps$ so small that
+all states and all their low passes remain in a fixed interior
+ball of nullity. By continuity the bootstrap improves.
+With $m=\av{\xi}^4$ the same proposition bounds $H^4$ for
+each smooth datum separately, so classical continuation gives
+the common interval $[0,1]$. No smooth norm of order above
+$s$ enters the choice of $r_0$. Denote the smooth flow on this
+ball of curl-free states by $\mathcal S_t$.
+
+We justify passage from \eqref{eq:variation} to an estimate for
+differences. On a compact smooth path of initial states in
+this ball, all integer norms are bounded along the evolutions
+by the preceding argument, uniformly on that path. Differences
+solve \eqref{eq:completed} with one set of principal coefficients
+and the other state's derivatives in the zeroth-order term.
+Differentiation at any fixed integer order and the symmetrizer
+give a Lipschitz estimate at that order with constants allowed
+to depend on higher smooth norms of the path. For example,
+after the principal terms cancel, the spatial derivatives of
+the coefficients and of the other state's first derivatives
+through the commuted order can all be bounded in supremum
+by these norms. This gives differences $O(|h|)$ for parameter
+step $h$ on a path $C^1$ in every integer norm.
+Indeed the divided difference $v_h$ of the states satisfies
+\[
+ (v_h)_t=B^j(p)\der_j v_h+dB^j(p)[v_h]\der_j p+o(1)
+\]
+in every fixed integer order, with $p$ the unshifted solution.
+Taylor's formula bounds the error in $L^2$ by $O(|h|)$
+using the undivided difference in supremum and $v_h$ in
+$H^1$. The same holds after differentiation by first raising
+the smooth bounds. Since the initial quotients converge,
+the linear energy estimate on differences of quotients
+gives a limit solving the linearization. Convergence is
+uniform on compact parameter intervals by the same argument,
+giving continuous differentiation along the path. Compatibility
+passes to the derivative, so the derivative solves
+\eqref{eq:var} in pair variables.
+
+Now the bound uniform in high norms is supplied by
+\eqref{eq:variation}. Integration along segments in the
+initial state ball gives
+\begin{equation}\label{eq:stability}
+ \norm{D\mathcal S_t(p_0)z_0}_2\le C\norm{z_0}_2,\qquad
+ \norm{\mathcal S_t p_0-\mathcal S_t\widetilde p_0}_2
+                        \le C\norm{p_0-\widetilde p_0}_2 .
+\end{equation}
+The first estimate holds for every smooth curl-free direction,
+without a smallness condition on the direction. The second
+estimate uses only smooth endpoints here.
+
+\subsection{Strong tails and the potential}
+
+Let a sequence of smooth states in the small ball converge in
+$H^s$ to curl-free data. The solutions are Cauchy in $C_t L^2$
+by \eqref{eq:stability}. To upgrade convergence, for a precompact
+family of initial states in $H^k$, $k=s$ for now, choose dyadic
+$D_j$ increasing at least fourfold such that the $H^k$ tail
+above $D_j$ is at most $2^{-j}$ uniformly. This follows from a
+finite net at each accuracy. For a smooth nondecreasing function
+$\nu$ zero through 1 and one from 2 on, take
+\begin{equation}\label{eq:slow}
+          m(\xi)=\av{\xi}^k\left(1+\sum_{j\ge1}\nu(|\xi|/D_j)\right).
+\end{equation}
+The weighted initial norms are bounded by the triangle inequality.
+The extra factor is nondecreasing, its ratio across two radii
+$K\ge D\ge1$ is at most $C(1+\log(K/D))$, and its transition
+annuli are disjoint. Thus \eqref{eq:weight} holds with uniform
+constants for all $s\le k\le4$. For $k=s$,
+\eqref{eq:energy} propagates the weighted bound, hence gives
+uniformly small $H^s$ tails of the solutions since the extra
+factor tends to infinity. Fixed bounded frequencies converge
+by \eqref{eq:stability}, so the solutions converge in $C_t H^s$.
+The weight depends on the family. No fixed logarithmic gain
+is required of the datum.
+
+Every small curl-free state admits such approximations by
+smooth cutoffs, and interleaving two sequences gives the same
+limit. This defines $\mathcal S_t$ on the small $H^s$ ball,
+with \eqref{eq:stability} for differences by passage to the
+limit. For continuous dependence take a converging sequence
+of rough data and approximate each by a smooth state so that
+the data errors in $H^s$ and solution errors in $C_t H^s$
+are at most $1/j$. The preceding convergence applies to
+this single smooth sequence. This proves continuity without
+a support condition.
+
+For a higher regularity datum use smooth cutoffs converging in
+$H^k$ at that order. Apply the same tail argument at order
+$k$ by \eqref{eq:energy} through four, and by \eqref{eq:classical}
+above four with the propagated order-four bound. Thus the
+same state lies in $C_t H^k$ at every given higher order of
+the data. The equation passes to the limit in $C_t H^\sig$
+for the time derivative by Lemma~\ref{lem:coeff} and the
+multiplier estimate. In particular $p\in C^1_t H^\sig$.
+For potential data, \eqref{eq:recover} gives convergence
+of the potential in $C_t L^2$ including low frequencies,
+and its spatial gradient converges in $C_t H^s$. Since
+\[
+             \norm f_{H^{k+1}}\asymp
+                    \norm f_2+\norm{\nabla f}_{H^k},
+\]
+this proves convergence in $\XX_T^{s+1}$ and the analogous
+persistence statement. Both Cauchy traces are fixed by
+\eqref{eq:recover} and the state trace. The result solves the
+original reduced equation by \eqref{eq:solved}.
+
+
+\section{Comparison with continuous solutions}\label{sec:residual}
+
+The estimate for the differentiated flow has a second use.
+It gives a comparison test that only needs an equation in a
+spatial ball. No differentiability of the endpoint solution
+map will be needed.
+
+\begin{lemma}\label{lem:local}
+Fix $0<T_1\le1$, $V>V_0$, $B=B(y,D)$ and
+$B_1=B(y,D_1)$ with $D_1+VT_1<D$. For the small flow one has
+\begin{equation}\label{eq:localflow}
+ \sup_{t\le T_1}
+ \norm{\mathcal S_t p_0-\mathcal S_t\widetilde p_0}_{L^2(B_1)}
+    \le C_{D,D_1,V,T_1}\norm{p_0-\widetilde p_0}_{L^2(B)} .
+\end{equation}
+Let $P$ be a curl-free state path in the open initial ball
+of the small flow, in $C_tH^s\cap C_t^1H^\sig$ on $[0,T_1]$.
+If $P_t=\cF(P)$ in $B$, then on $[0,T_1]\times B_1$
+\begin{equation}\label{eq:id}
+                          P(t)=\mathcal S_t P(0).
+\end{equation}
+The assertion also holds with both balls replaced by the plane.
+\end{lemma}
+
+\begin{proof}
+First localize the derivative bound in \eqref{eq:stability}.
+For a smooth background and a smooth initial direction $z$,
+write $z=(v,\nabla f)$ on $B$, possible by zero curl. Choose
+$\chi$ supported in $B$ and equal to one on a neighborhood of
+$\overline{B(y,D_1+VT_1)}$. Replace $z$ by
+\[
+                  (\chi v,\nabla[\chi(f-f_B)]) ,
+\]
+extended by zero, where $f_B$ is the mean over $B$.
+Poincar\'e bounds its $L^2$ norm by $C_{D,D_1,V,T_1}\norm z_{L^2(B)}$.
+The two smooth linearized evolutions agree in $B_1$ up to $T_1$
+by \eqref{eq:sym} and finite propagation. Therefore
+\begin{equation}\label{eq:localder}
+ \norm{D\mathcal S_t(p_0)z}_{L^2(B_1)}
+             \le C_{D,D_1,V,T_1}\norm z_{L^2(B)} .
+\end{equation}
+This constant is independent of the smooth norms of $p_0,z$.
+Integrating on the initial segment and passing to smooth
+approximation proves \eqref{eq:localflow}.
+
+For a path $P^\nu$ in the ball, $C^1$ in all spatial Sobolev
+norms and with zero spatial curl, the smooth chain rule gives
+\begin{equation}\label{eq:duhamel}
+ \frac{d}{dr}\mathcal S_{t-r}(P^\nu(r))=
+    D\mathcal S_{t-r}(P^\nu(r))
+             [P^\nu_r(r)-\cF(P^\nu(r))],\qquad 0\le r\le t.
+\end{equation}
+Indeed the time derivative of the smooth solution solves its
+linearized equation with initial value the generator. The
+spatial part of $\cF(P^\nu)$ is a gradient, so the bracket
+is an allowed direction in \eqref{eq:localder}. Integrate
+\eqref{eq:duhamel} to bound the $L^2(B_1)$ distance between
+$P^\nu(t)$ and $\mathcal S_t(P^\nu(0))$ by
+\[
+       C_{D,D_1,V,T_1}\int_0^t
+            \norm{P^\nu_r-\cF(P^\nu)}_{L^2(B)}\rd r .
+\]
+Now take $P^\nu$ to be the spatial mollification of $P$.
+It converges in both stated norms by compactness of the
+continuous time images, and stays in the ball for small
+$\nu$. The residual converges in $C_tH^\sig$ on the plane
+to $P_t-\cF(P)$ by the product and composition estimates.
+Its limit vanishes on $B$, regardless of the extension outside.
+This proves \eqref{eq:id} by continuity of the small flow.
+For the whole plane simply use \eqref{eq:stability} throughout.
+\end{proof}
+
+For data small enough that \eqref{eq:small} gives a state of
+size at most $r_0/2$, this already proves uniqueness. In fact
+any continuous solution in the sense of \eqref{eq:solved}
+has a state path of the required regularity. It must agree
+until a first exit from the ball, which is then impossible by
+continuity. Once states agree, \eqref{eq:recover} fixes the
+potential. We next use the local assertion without assuming
+global smallness of either path.
+
+\section{Localization at an arbitrary admissible range}\label{sec:large}
+
+\subsection{Uniform affine subtraction}
+
+Fix $(F,G)$ as in Theorem~\ref{thm:main}. Take a closed
+$d$-neighborhood of $K$ contained in $\mathcal O$, with $d>0$.
+All estimates of the small theory can be used uniformly for
+\[
+                  q_{p_*}(w)=q(p_*+w),\qquad p_*\in K,
+\]
+on a smaller ball about zero. Indeed the hyperbolicity constants
+and smooth bounds are uniform there, and \eqN\ holds for the
+translated symbols. Take the small radius so that the evolved
+states in these charts are within $d/2$ of their origins.
+Fix a speed $V>V_0$ for the construction.
+
+At a center $y$ set $p_*=(G(y),\nabla F(y))$. Write
+$t=R\tau$, $x=y+RX$, $0<R\le1$. Let $\chi_0$ be a smooth
+cutoff equal to one through $|X|\le4$, supported in $|X|<5$.
+Use perturbation data
+\begin{equation}\label{eq:patch}
+  \chi_0(X)\frac{F(y+RX)-F(y)-R\nabla F(y)\cdot X}{R},
+             \qquad \chi_0(X)(G(y+RX)-G(y)).
+\end{equation}
+They satisfy the uniform bound
+\begin{equation}\label{eq:scaled}
+     \norm{\text{pair in \eqref{eq:patch}}}_{\HH^{s+1}}
+               \le C R^{s-1}\norm{p_{\rm in}}_{\dot H^s}.
+\end{equation}
+To see this, $w(X)=p_{\rm in}(y+RX)$ has homogeneous norm
+$R^{s-1}\norm{p_{\rm in}}_{\dot H^s}$. Its high part above
+unit frequency has $H^s$ and pointwise bounds by this norm.
+For the low part use
+\[
+ \int_{|\xi|\le2}|\xi|\,|\widehat w(\xi)|\rd\xi
+       \le C_s\norm w_{\dot H^s},
+\]
+by Cauchy--Schwarz since $s<2$. Thus after subtraction of
+the value at zero, the low part and its derivatives of any
+fixed order are controlled on fixed balls. This proves the
+localized $H^s$ estimate for $w-w(0)$. The gradient of the
+uncut first trace consists of the spatial components of this
+difference, and that trace vanishes at zero. Integrating along
+radii bounds its local $L^2$ norm by the local supremum of
+the gradient. It has controlled local $H^2$ norm by the
+gradient bound. With a cutoff equal to one on the support of
+$\chi_0$, this controls the term where a derivative falls on
+$\chi_0$ in $H^s$, since $s<2$. This gives \eqref{eq:scaled}.
+
+Choose one $R$ giving strict smallness with room to spare,
+and $0<T_0\le1$ with $VT_0<1/2$. For nearby data replace
+only $F(y+RX),G(y+RX)$ in \eqref{eq:patch}, keeping the
+same subtracted terms and symbol. The change in the scaled
+norm is bounded by $C_R$ times the original data distance,
+uniformly in $y$, by translation, dilation and multiplication
+by a fixed cutoff. Solving on $[0,T_0]$ gives a perturbation
+potential $\psi$. The potential
+\begin{equation}\label{eq:undo}
+ F(y)+\nabla F(y)\cdot(x-y)+G(y)t
+             +R\psi(t/R,(x-y)/R)
+\end{equation}
+solves \eqG\ through $T=RT_0$. Its gradient is $p_*+\der\psi$,
+and its Hessian has the common factor $R^{-1}$.
+This uses the absence of lower-order terms in the equation.
+The traces agree with the given nearby data on $B(y,4R)$.
+
+
+\subsection{Full-space data, convergence and regularity}
+
+For a finite construction, include a chart at zero covering
+the exterior. Take a smooth cutoff zero on $|x|\le A$, one
+on $|x|\ge2A$, by dilation of a fixed function, and multiply
+both original traces by it. The resulting data are small in
+$\HH^{s+1}$ for $A$ large by density of compactly supported
+smooth functions and uniform boundedness of these multipliers
+for $A\ge1$ (by the integer product rule and interpolation).
+For fixed $A$ they remain small throughout a sufficiently
+small open neighborhood of the original data. Use this solution
+in $|x|>2A+R$. Cover $|x|\le2A+3R$ by finitely many open
+balls $B(y,R)$ of the preceding construction.
+
+For smooth Sobolev data in the neighborhood the smooth solutions
+agree on overlaps. At any such point the backward ball of radius
+$Vt$ lies with a margin inside both regions of original data
+agreement. Smooth comparison by \eqref{eq:sym} applies in the
+original variables. The states agree throughout the vertical
+segment, and hence so do the potentials. This gives a smooth
+solution with the prescribed traces on the plane. Its state
+stays in the fixed compact neighborhood of $K$.
+
+Take a fixed smooth partition of unity subordinate to the cover,
+with the exterior function one sufficiently far out. On each
+bounded patch strong convergence, continuity and persistence
+hold after multiplication by the partition function by the
+small theory and \eqref{eq:undo}. The affine terms here are
+fixed. The exterior patch has the same properties by the
+global small theory. Passing to the limit from smooth data
+gives agreement on overlaps also for rough data. Summing the
+finite partition gives a solution and a continuous map into
+$\XX_T^{s+1}$ with the claimed higher regularity. In particular
+the equation passes to the limit by \eqref{eq:solved}. This
+works for all smooth approximations, regardless of support.
+In \eqref{eq:moll} the convolution is performed on each original
+trace before any localization. Thus the glued smooth solutions
+are for the exact mollifications. The neighborhood and time
+are fixed before taking the approximation limit.
+
+To prove \eqref{eq:weaklip}, for smooth data use the chart at
+every center of a square lattice of mesh $R$, with the same
+subtractions for both solutions. Smooth finite propagation
+identifies each global solution on $B(y,R)$ with its chart
+solution there. Apply \eqref{eq:localflow} with scaled radii 1
+and 3. Restoring original coordinates cancels the same $L^2$
+scaling factor on both sides. We get
+\[
+ \sup_{t\le T}\norm{p^1(t)-p^2(t)}_{L^2(B(y,R))}
+       \le C\norm{p^1_{\rm in}-p^2_{\rm in}}_{L^2(B(y,3R))}.
+\]
+Square and sum, using bounded overlap of the enlarged balls.
+Pass to the limit for both data. This argument avoids a
+potential term in the initial distance from the patch cutoffs.
+
+\subsection{Uniqueness and propagation}
+
+Suppose an admissible continuous endpoint solution agrees with
+the constructed one up to some time $t_0$ in their common
+interval, possibly just the initial time. The new common state
+range has compact closure in $\mathcal O$. Repeat the choice
+of charts at that time using the common data, possibly reducing
+$R$. For either solution subtract the spacetime affine function
+of \eqref{eq:undo} based at $t_0$, divide by $R$ and dilate
+around $(t_0,y)$. Denote the resulting local potential by $f$.
+Form a path of global states
+\[
+                     P=(\chi_0 f_\tau,\nabla_X(\chi_0 f)).
+\]
+At $\tau=0$ the two paths coincide and are uniformly inside
+the small ball by \eqref{eq:scaled}. Each stays there for a
+short positive time independent of $y$. Indeed the change
+from time zero is bounded by $C_R$ times the global change in
+the two traces in $\HH^{s+1}$ plus $C\tau |p_*|$ from the
+subtracted affine term. Both global paths are continuous
+there, and \eqref{eq:solved} gives $P\in C^1_\tau H^\sig$.
+The states solve the translated system on $|X|<4$.
+Lemma~\ref{lem:local} with radii 1 and 3 identifies both on
+$|X|<1$ with the same small flow. The uniform time and all
+centers give agreement on the plane, also for the potentials
+by integration from $t_0$. Applying this at a last time of
+agreement proves uniqueness throughout the common interval.
+In particular there is no requirement that a competing solution
+come with an approximating sequence.
+
+Finally, for data agreeing on a ball, convolve each pair with
+the same compact kernel. Agreement holds on every strictly
+smaller ball for all sufficiently small parameters. Use smooth
+propagation with any speed strictly above the bound in
+\eqref{eq:speed}, pass to the limit and exhaust the interior.
+This works for solutions constructed in different neighborhoods
+on their common interval. Comparison with the zero solution
+off the initial support gives the support assertion.
+Together with the uniform small theory of \secref{sec:flow}
+and Lemma~\ref{lem:local}, this completes the proof of
+Theorem~\ref{thm:main}.
+
+\clearpage
+\bibliographystyle{plain}
+\bibliography{paper-III}
+\end{document}

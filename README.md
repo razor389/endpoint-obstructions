@@ -1,6 +1,6 @@
 # Endpoint obstructions
 
-[Paper I (3+1, PDF)](docs/endpoint-obstructions.pdf) · [Paper II (2+1, PDF)](2plus1/paper-II.pdf)
+[Paper I (3+1, PDF)](docs/endpoint-obstructions.pdf) · [Paper II (2+1, PDF)](2plus1/paper-II.pdf) · [Paper III (2+1, PDF)](2plus1/paper-III.pdf)
 
 [Paper I source](papers/endpoint-obstructions.tex) · [Build Paper I](#work-on-the-paper) · [Questions for specialists](SPECIALIST.md) · [Review queue](STATUS.md)
 
@@ -14,9 +14,13 @@ Sections 19–20 illustrate the limits of the gradient criterion.
 Appendices A–C contain the algebra, variational structure and curvature
 estimates.
 
-Paper II, *Fractional endpoint obstructions for quasilinear waves in two
-space dimensions*, has its own [project instructions](2plus1/START.md)
-and builds separately from Paper I.
+Papers II and III belong to the [2+1 project](2plus1/START.md) and build
+separately from Paper I.
+
+- **Paper II** · *Fractional endpoint obstructions for quasilinear waves
+  in two space dimensions*
+- **Paper III** · *Nonlinear nullity and endpoint well-posedness for
+  quasilinear waves in two space dimensions*
 
 ## Start a review
 

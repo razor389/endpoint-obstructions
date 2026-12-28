@@ -1,0 +1,68 @@
+\begin{thebibliography}{10}
+
+\bibitem{AIT}
+Albert Ai, Mihaela Ifrim, and Daniel Tataru.
+\newblock The time-like minimal surface equation in {Minkowski} space: low
+  regularity solutions.
+\newblock {\em Invent. Math.}, 235:745--891, 2024.
+\newblock
+  \href{https://doi.org/10.1007/s00222-023-01231-3}{doi:10.1007/s00222-023-01231-3}.
+
+\bibitem{Ett}
+Boris Ettinger.
+\newblock {\em Well-posedness of the three-form field equation and the minimal
+  surface equation in {Minkowski} space}.
+\newblock PhD thesis, University of California, Berkeley, 2013.
+\newblock \href{https://escholarship.org/uc/item/8ft305r7}{eScholarship,
+  8ft305r7}.
+
+\bibitem{FM}
+E.~V. Ferapontov and J.~Moss.
+\newblock Linearly degenerate partial differential equations and quadratic line
+  complexes.
+\newblock {\em Comm. Anal. Geom.}, 23:91--127, 2015.
+\newblock Citations refer to
+  \href{https://arxiv.org/abs/1204.2777v1}{arXiv:1204.2777v1}.
+
+\bibitem{II}
+Fractional endpoint obstructions for quasilinear waves in two space dimensions.
+\newblock Companion manuscript, anonymous review version, Theorems 1.3 and 1.4.
+
+\bibitem{HITW}
+John~K. Hunter, Mihaela Ifrim, Daniel Tataru, and Tak~Kwong Wong.
+\newblock Long time solutions for a {Burgers--Hilbert} equation via a modified
+  energy method, 2013.
+\newblock \href{https://arxiv.org/abs/1301.1947v1}{arXiv:1301.1947v1}.
+
+\bibitem{IT}
+Mihaela Ifrim and Daniel Tataru.
+\newblock Local well-posedness for quasilinear problems: a primer, 2022.
+\newblock \href{https://arxiv.org/abs/2008.05684v2}{arXiv:2008.05684v2}.
+
+\bibitem{Kato}
+Tosio Kato.
+\newblock The {Cauchy} problem for quasi-linear symmetric hyperbolic systems.
+\newblock {\em Arch. Rational Mech. Anal.}, 58:181--205, 1975.
+\newblock \href{https://doi.org/10.1007/BF00280740}{doi:10.1007/BF00280740}.
+
+\bibitem{MR}
+Georgios Moschidis and Igor Rodnianski.
+\newblock On well-posedness for the timelike minimal surface equation, 2025.
+\newblock \href{https://arxiv.org/abs/2504.01244v1}{arXiv:2504.01244v1}.
+
+\bibitem{ST}
+Hart~F. Smith and Daniel Tataru.
+\newblock Sharp local well-posedness results for the nonlinear wave equation.
+\newblock {\em Ann. of Math. (2)}, 162:291--366, 2005.
+\newblock
+  \href{https://doi.org/10.4007/annals.2005.162.291}{doi:10.4007/annals.2005.162.291}.
+
+\bibitem{T}
+Daniel Tataru.
+\newblock Nonlinear wave equations.
+\newblock In {\em Proc. International Congress of Mathematicians, Beijing},
+  volume~3, pages 209--220, 2002.
+\newblock Numbering as in
+  \href{https://arxiv.org/abs/math/0304397v1}{arXiv:math/0304397v1}.
+
+\end{thebibliography}
