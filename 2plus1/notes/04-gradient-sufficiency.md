@@ -15,6 +15,13 @@ localization. Section 14 recounts the strict exponents. This is
 an author proof attempt with self-checks, awaiting independent
 scrutiny. No priority assertion is intended.
 
+**Later calculation.** The [directional estimates](05-directional-estimates.md)
+check both bounds and go past the limitation in Sections 14–15
+of this note. The new argument changes the cutoff powers and
+retains a second operator correction. At the lower orders it
+uses a time-integrated estimate, (AG) there. The individual
+fixed-time failure below is preserved.
+
 Use \(x\in\mathbb R^2\), \(p=(\phi_t,\nabla\phi)\), and a smooth
 symmetric Lorentz contravariant matrix \(q(p)\) of signature
 \((-++)\) with \(q^{00}<0\) on a neighborhood of the closed
@@ -1712,7 +1719,7 @@ varied high covectors. The estimates (18),(26),(31) and the
 test-argument replacement following (33) address different
 occurrences of these two issues.
 
-**What remains.** The first lower order left open by this proof
+**Limit of the original powers.** The first lower order left open by this proof
 is \(r=30/11\). At that order the implication from (1) to
 ordinary continuous solvability is unresolved here. At
 \(\sigma=8/11\) the bound (19) requires \(a>2/11\) for the
@@ -1848,7 +1855,7 @@ which sums even at \(\sigma=8/11\). In particular the
 instantaneous example does not by itself obstruct a time
 estimate.
 
-The unresolved transition at this lower order is to a comparable
+The missing transition in this first approach is to a comparable
 summable estimate along **variable** characteristics together
 with the errors from the transported weight. In the proof above,
 differentiating that weight feeds back the lower jets in (20),
@@ -1858,3 +1865,10 @@ term. A next test would freeze on short intervals and estimate
 the phase error and the commutator in (16) on the same angular
 shell before summing in \(D\). No such replacement is needed
 for the ordinary endpoint \(r=11/4\).
+
+The [continuation](05-directional-estimates.md) obtains the
+needed summable estimate at \(30/11\) by a different route in
+Sections 1–7, then uses short intervals to go further. The
+[packet calculation](06-packets-and-flux.md) continues its
+Sections 12–13. See (60a) and the equality test there for
+the updated range and first unresolved implication.

@@ -18,6 +18,11 @@ of the cubic null identity on a neighborhood of zero for universal
 small-data solvability. The [gradient continuation](04-gradient-sufficiency.md)
 gives a separate derivation of sufficiency, including an all-data
 version with the identity throughout the admissible ball.
+The [directional estimates](05-directional-estimates.md) and
+[packet calculation](06-packets-and-flux.md) check the energy
+argument and pursue lower orders. The combined range for the
+gradient problem is (60a) in the latter note, with a strict
+lower boundary. These are author derivations.
 Section 8 spells out the quantifiers.
 The strongest smooth lifespan bound for the original data is (47).
 
@@ -1744,8 +1749,14 @@ a general symbol and derives a corrected energy bound (35).
 Section 10 there treats the original traces and selection, Sections
 11–13 treat variations, uniqueness and localization, and Section 14
 records the strict range obtained by varying the powers. These
-are author calculations and self-checks. The first open lower
-order in that argument is \(30/11\) for the potential.
+are author calculations and self-checks. The obstruction in the
+first energy count at \(30/11\) is addressed in the
+[fifth note](05-directional-estimates.md). The
+[sixth note](06-packets-and-flux.md) continues the test of
+separated frequencies in its Section 4 and derives the
+energy estimate independently of that product bound.
+Section 13 there states the resulting range, hypotheses
+and first missing implication.
 
 All conclusions concern the stated equations and solution classes.
 The arguments give upper lifespan bounds for the exact data
