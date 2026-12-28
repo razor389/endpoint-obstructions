@@ -8,9 +8,12 @@ is the sum of the inhomogeneous full-space \(H^r,H^{r-1}\) norms. Use
 on the coefficients and the solution class are those of the
 [overview](../README.md).
 
-**Main result.** In the proper class the scalar criterion is
-conformality, with the same local or all-data quantifier as in
-the question. For the homogeneous gradient problem the cubic null
+**Main result, including the continuation.** In both the proper
+class and the continuous endpoint class without selection the scalar
+criterion is conformality, with the same local or all-data quantifier
+as in the question. The proof without selection uses
+[the continuation, Sections 8–12](03-scalar-comparison.md).
+For the homogeneous gradient problem the cubic null
 identity on a neighborhood of zero is necessary for universal
 small-data solvability. Section 8 spells out both conclusions.
 The strongest smooth lifespan bound for the original data is (47).
@@ -20,7 +23,7 @@ The strongest smooth lifespan bound for the original data is (47).
 | Smooth common-slab approximation with interior smooth convergence of the data | Forced endpoint growth on the prescribed \(D_t\), with each positive slice smooth there | Sections 1–4, 6 |
 | The same approximation on further moving disks | No locally square-integrable top integer derivative across the fold on a positive time interval | Section 14 |
 | Exact mollifications | Smooth lifespans tend to zero for a single ordinary datum, so there is no selected distribution | Section 13 for the original profile, Section 5 for (16) |
-| Continuous endpoint solution with traces, without selection | Nonexistence for general defective gradient symbols and for the scalar subclass (36) | Sections 9–10 |
+| Continuous endpoint solution with traces, without selection | Nonexistence for general defective gradient symbols and general defective scalar metrics | Section 9 and [the scalar comparison](03-scalar-comparison.md) |
 
 The first two comparisons are conditional on a common slab. The
 third row proves its failure for the prescribed approximations by a
@@ -946,6 +949,106 @@ bootstrap. The bounds in (34) then hold almost everywhere. After (22)
 all these local regularities follow by the spatial linear maps,
 translations and the constant chain rule for time derivatives.
 
+### Further self-check at state order \(3/2\)
+
+In fact (34) reaches the ordinary order \(3/2\) on the gradient
+state. Suppose \(p=\partial\phi\) is continuous up to the base,
+admissible with the prescribed state trace and locally in
+\(L^2_t H^{3/2}_x\) up to the base. Use the same solved equation,
+now with products of bounded coefficients and locally
+\(L^2_tL^4_x\) derivatives. The spatial derivatives of \(p\) have
+this integrability by \(H^{1/2}(\mathbb R^2)\hookrightarrow L^4\).
+For a direct check on the full space, decompose \(f\) into dyadic
+pieces \(f_N\) including the low ball. Then
+\[
+ \|f^2\|_2\lesssim
+     \sum_{M\le N} M\|f_M\|_2\|f_N\|_2
+   = \sum_{M\le N}(M/N)^{1/2}
+           (M^{1/2}\|f_M\|_2)(N^{1/2}\|f_N\|_2)
+   \lesssim\|f\|_{H^{1/2}}^2 .
+\]
+The first bound uses the spatial Fourier support of \(f_M\)
+and the last uses the summable dyadic kernel. The gradient
+identities and solved equation then give the same time-space
+integrability for \(\partial_t p\). These properties persist under
+the time-preserving linear frame change.
+
+On each fixed strict disk interpolate at \(1/3\) between \(L^2\)
+and \(H^{3/2}\) using Section 2's extension with fractional part
+\(1/2\). This gives
+\[
+          \|h\|_4^3\lesssim\|h\|_2^2\|h\|_{H^{3/2}} .
+\]
+Consequently the coefficient of \(\|h\|_2^2\) in the integrated
+version of (33) is bounded by
+\(C_U(1+\|\partial h\|_4\|h\|_{H^{3/2}})\), integrable in time.
+The continuous current now has local \(W^{1,2}\) regularity,
+sufficient for integration, and continuity of the state gives
+the same smallness bootstrap. Gronwall gives exact comparison.
+In particular \(p\in L^\infty_t H^{3/2}_x\) with the admissible
+range and state trace suffices for this conclusion without a
+separate continuity assumption. In that case
+\(\partial_t p\in L^\infty_tL^4_x\) locally, so interpolation
+of local \(L^2\) continuity with the uniform \(H^{3/2}\) bound
+gives continuity in \(H^s\) for \(1<s<3/2\), hence in space and
+time. The symbol is smooth even on a neighborhood of the closed
+ball, as assumed.
+
+The lower bound (15) alone would be insufficient at this weaker
+regularity. Instead apply the comparison to the strict interiors
+in Section 14. Their center velocities are constant, so translation
+by the center velocity reduces each to a fixed-center disk with
+strict margin by (49). Equality of gradients on the countable union
+forces (51) for \(\phi_{ss}\) on almost every small positive slice,
+which is incompatible even with local \(L^2\) integrability there.
+Thus the same ordinary \(H^{11/4}\times H^{7/4}\) data exclude
+solutions in this larger state class. For (16) the continuous
+state contradiction of Section 12 suffices.
+
+There is even a dyadic variant of this check. Retain the continuous
+state and the traces, but assume only local \(L^2_t B^{3/2}_{2,\infty}\)
+up to the base. Here the spatial norm takes the supremum of the
+dyadic \(L^2\) norms times frequency to the power \(3/2\), including
+the low ball. Assume the local bound on a neighborhood of the
+closed disk, using spatial cutoffs. The solved equation gives
+\[
+       |\partial_t h|\le C_U(|\nabla_x h|+|h|)
+\]
+almost everywhere by subtraction and smoothness on the state ball.
+Thus the current still has locally integrable weak derivatives.
+At each time extend the restriction of \(h\) on the disk by the
+reflection of Section 2 using matching through order two. This
+extension composed with restriction is uniformly bounded on
+full \(L^2\) and \(H^2\). Hence it is bounded on the stated Besov
+space. Indeed at frequency \(N\), input frequencies \(J\le N\)
+cost \(C N^{-2}\sum_{J\le N}J^{2-3/2}\) per unit Besov norm, and
+the rest cost \(C\sum_{J>N}J^{-3/2}\). Both sums are dyadic.
+Write \(E=\|h\|_{L^2(D)}\) on the disk and choose \(M\ge E\)
+bounding the extended Besov norm with \(M\in L^2_t\). The extended
+\(L^2\) norm is at most \(C E\). For \(E>0\) split the extension
+at a dyadic \(K\asymp(M/E)^{2/3}\). Bernstein and geometric sums give
+\[
+  \|h\|_\infty\lesssim K E+K^{-1/2}M\lesssim M^{2/3}E^{1/3},
+ \quad
+  \|\nabla h_{\le K}\|_\infty\lesssim K^{1/2}M,\quad
+  \|\nabla h_{>K}\|_2\lesssim K^{-1/2}M .
+\]
+Consequently
+\[
+ \int_D |h|^3|\nabla h|
+  \lesssim E^2\|h\|_\infty K^{1/2}M
+          + E\|h\|_\infty^2 K^{-1/2}M
+  \lesssim M^2 E^2 .
+\]
+At \(E=0\) the integral vanishes. The extra \(|h|^4\) from
+the time derivative is controlled by boundedness of the state.
+This gives the same Gronwall argument with an integrable
+coefficient, including the lateral sign by continuity. If the
+state norm is essentially bounded in time, continuity follows
+from local \(L^2\) time continuity and interpolation into spatial
+\(H^s\), \(1<s<3/2\), just as above. These improvements concern
+the possible solution class. They use the original ordinary data.
+
 ## 10. Unselected scalar comparison in a special class
 
 For the scalar model let \(w=\int_0^u V(v)^{-1}dv\).
@@ -1538,14 +1641,15 @@ positive time. Its left endpoint \(t\) is strictly to the right of
 different comparison, and uses only the smooth side of the fold.
 It does not continue any solution through it.
 
-## 15. First unresolved implications
+## 15. Remaining implications and the original scalar gap
 
 The two requested **proper** necessity statements and the scalar
-converse close under the stated hypotheses. Two further questions
-are logically separate.
+converse close under the stated hypotheses. The continuation below
+also removes selection from both endpoint obstructions. Gradient
+sufficiency remains separate.
 
-**Removing selection for every scalar metric.** The first missing
-step is comparison of an arbitrary continuous endpoint weak solution
+**Original scalar gap, now addressed.** The first missing
+step in the argument above was comparison of a continuous endpoint weak solution
 with a smooth interior plane for a scalar density outside (36).
 Sections 3 and 13 compare smooth solutions. The general gradient
 argument uses the extra spatial derivative of its state. A concrete
@@ -1575,8 +1679,8 @@ The endpoint norms stay bounded, the energy is comparable to
 \(N^{-5/4}\). This disproves that direct energy estimate. It
 gives no example of nonuniqueness.
 
-The most useful next calculation is a comparison estimate for this
-sign-changing example. Write \(D_\pm=\partial_s\pm\partial_z\).
+The initial attempt at comparison for this sign-changing example
+went as follows. Write \(D_\pm=\partial_s\pm\partial_z\).
 The equation is
 \(\Box_{\rm flat}u+\tfrac12 D_+D_-(u^2)=0\).
 On a flat interior cone for two fields with matching traces, the
@@ -1586,10 +1690,14 @@ constant-coefficient argument of Section 10. The current (38) now
 differentiates in the wrong direction for the cancellation.
 The available bound on the other first derivatives of \(v\) from
 Duhamel is \(H^{3/4}\), short of Section 9's state estimate.
-A useful target is a coercive local energy for these mixed directions
-whose integrated remainder is bounded by the energy times an
-integrable coefficient. One must also verify the cone for comparison
-with a nonzero reference. No such estimate is established here.
+The [continuation](03-scalar-comparison.md) keeps this failed
+estimate visible, proves a comparison for this example by a
+second potential, then handles arbitrary scalar curves in Sections
+8–12 by a separate frequency estimate. In particular the scalar
+equivalences in Section 8 of the present note hold also for
+admissible weak solutions with the indicated traces in the
+continuous endpoint class, omitting the selection requirement.
+The conformal construction already supplies such solutions.
 
 **Gradient sufficiency.** If the cubic vanishes at every nearby
 state on its null cone, applying (24) along (23) gives constant
@@ -1597,6 +1705,33 @@ speed on each such simple curve. The inverse-speed construction
 then stops. Proving existence for general data from this degeneracy
 would require a separate argument. Neither the failure of the plane
 construction nor the comparison in Section 9 supplies existence.
+
+For a first test of what remains, put \(m=\operatorname{diag}(-1,1,1)\),
+let \(e=(1,0,0)\), and take \(J^{12}=1,\ J^{21}=-1\) with all
+other entries zero. The symmetric reduced symbol
+\[
+       q^{ab}(p)=m^{ab}+e^a J^{bc}p_c+e^b J^{ac}p_c
+\]
+has \(q^{00}=-1\) and positive spatial Schur complement. Its cubic
+vanishes for every covector by skew symmetry of \(J\), while its
+mixed coefficients vary with \(p\). The equation reads
+\[
+ \Box_{\rm flat}\phi+
+       2(\phi_2\phi_{t1}-\phi_1\phi_{t2})=0 .
+\]
+On writing \(p_j=\partial_j\phi\), differentiation produces both
+the original principal interaction on \(p_j\) and
+\(2((\partial_2 p_j)\phi_{t1}-(\partial_1 p_j)\phi_{t2})\).
+The latter is a spatial null form. A useful next calculation is
+to estimate the high-frequency energy of \(p_j\) on a common
+short interval for the exact smooth mollifications, exploiting the
+angular cancellation in this term **and** the mixed principal
+coefficients. In particular a product of collinear plane waves
+tests none of the interaction between distinct directions.
+The zero-difference argument in Section 9 of the scalar continuation
+cannot give this estimate with nonzero rough data. Even a uniform
+bound would still require a passage to continuous endpoint
+solutions with traces and selection.
 
 All conclusions concern the stated equations and solution classes.
 The arguments give upper lifespan bounds for the exact data

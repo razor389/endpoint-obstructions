@@ -1,6 +1,6 @@
 # Endpoint obstructions
 
-[Draft source](papers/endpoint-obstructions.tex) · [Build the PDF](#work-on-the-paper) · [Questions for specialists](SPECIALIST.md) · [Review queue](STATUS.md)
+[Read the draft (PDF)](docs/endpoint-obstructions.pdf) · [Draft source](papers/endpoint-obstructions.tex) · [Build the PDF](#work-on-the-paper) · [Questions for specialists](SPECIALIST.md) · [Review queue](STATUS.md)
 
 The main project is *Endpoint obstructions and nonlinear null
 structure for scalar quasilinear waves*. The draft asks which coefficients
@@ -59,6 +59,9 @@ with the packages listed in the manuscript preamble.
 | `python scripts/dev.py pdf` | Compile `build/endpoint-obstructions.pdf` and check the final TeX and Biber logs |
 | `python scripts/dev.py bundle` | Rebuild and create `build/specialist-review.zip` with the PDF and reader questions only |
 | `python scripts/review.py summary` | Look up claim IDs, statuses, assignments and TeX labels |
+
+To refresh the linked draft after rebuilding, copy
+`build/endpoint-obstructions.pdf` to `docs/endpoint-obstructions.pdf`.
 
 Make targets `audit`, `check`, `pdf` and `bundle` are equivalent where Make
 is available. You can build and test the current draft offline without
