@@ -1,0 +1,63 @@
+                 Fractional endpoint obstructions                          Quasilinear waves in two space dimensions
+                 On the plane Plancherel on differences, followed by scaling and rotation of the translation
+                 variable, gives the multiplier C |ξ|2σ in the squared seminorm. Consequently the intrinsic norm
+                                                 σ
+                 is bounded by a constant times the norm of every full-space extension, hence by a constant
+                 times the restriction norm (the infimum). This direction needs no regularity or size hypothesis
+                 on D.
+                 Lemma 2.1. For disks of radii in a fixed compact subinterval of (0,∞) one can choose a
+                 single rule E    of compact spatial extension bounded uniformly from intrinsic to full-space
+                               D
+                 norms of orders k + σ for 0 ≤ k ≤ 2, at each fixed 0 < σ < 1. It also acts boundedly in
+                 L2,H1,H2,W3,∞. The transpose with respect to Lebesgue measure maps H1(R2) to H1(D),
+                                                 3,1  2                                                        0
+                 and its zero extension maps W     (R ) boundedly into itself. Consequently E    extends restrictions
+                 of H−1(R2) distributions with a bound by the restriction norm.                D
+                 Proof. Translate and scale a construction for the unit disk. Use a smooth partition, interior
+                 patches and smooth boundary charts flattening the disk to y2 > 0, with all cutoffs supported
+                 away from extraneous faces. On the half-plane set the extension for y < 0 equal to
+                                                                                           2
+                                        7                       7
+                                       ∑︂c w(y ,−jy ),         ∑︂c (−j)l = 1     (−3 ≤ l ≤ 3).                  (2.2)
+                                            j   1      2            j
+                                       j=1                     j=1
+                 Rescaling columns gives an invertible Vandermonde system. Localize before reflection and
+                 multiply by a smooth chart cutoff afterwards, equal to one where needed on the original side.
+                 Matching through order two gives the weak derivatives through order three without surface
+                 terms, by the one-dimensional trace on normal lines. For l normal derivatives the reflected
+                 coefÏcients still sum to one. Each cross-boundary difference is therefore a sum of differences
+                 on the original side. The distance from an interior point to (y ,−jy ) is at most j times its
+                                                                                     1     2
+                 distance to the exterior point y. Substitution in (2.1) gives the required upper bound. For two
+                 reflected points substitute both variables in each summand. The integer estimates follow by
+                 change of variables.
+                    In a chart the top differences use the two Jacobians and bi-Lipschitz distance comparison.
+                 Multiplication by a smooth cutoff uses a difference bounded by Cmin(1,|x − y|). Lower
+                 derivatives have their order-σ differences controlled by H1 on the disk or half-box. Indeed for a
+                 displacement h integrate the gradient on segments, then use translation to bound the integrated
+                                           2      2
+                 squared difference by |h| ∥∇w∥ on a convex set. Zero extension at a face separated from the
+                                                  2  2
+                 support costs only an additional L bound for each derivative. These facts justify the patching,
+                                           2
+                 including the separate L bound.
+                    In flat coordinates the uncut transpose on y > 0 is
+                                                                   2
+                                                           ∑︂
+                                                    a(y)+     (c /j)a(y ,−y /j).
+                                                                j       1    2
+                                                            j
+                 Its normal jets of orders l = 0,1,2 vanish at the face since 1 + ∑︁ (c /j)(−1/j)l = 0. Output
+                                                                                       j  j
+                 cutoffs and Jacobians multiply a before transposition, input factors multiply the result afterwards.
+                 The vanishing persists. Thus zero extension of the transpose preserves the W3,1 bound, and
+                 the order one Hilbert space assertion follows by the same argument and density. Pairing with
+                 this transpose defines the extension at order −1. Two full-space representatives agreeing in D
+                 give the same answer by approximation of the transposed test by compact interior tests in H1.
+                 For functions this agrees with the original construction.
+                    Wechoose these operators by translating and dilating fixed charts, with support in a fixed
+                 enlargement of each disk. Write PN, N = 1,2,4,..., for a smooth inhomogeneous spatial dyadic
+                 partition (the bottom piece is a ball). Put ∥v∥ a      =sup Na∥P v∥ . Time bounds on such
+                                                                   B           N       N 2
+                                                                    2,∞
+                                                                  5

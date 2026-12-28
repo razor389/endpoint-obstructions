@@ -1,0 +1,56 @@
+                Fractional endpoint obstructions                         Quasilinear waves in two space dimensions
+                norms are understood for measurable distribution-valued fields using the countable supremum.
+                An operator bounded on full L2 and Hk, k = 1 or 2, is bounded on Ba            for 0 < a < k. In
+                                                                            k              2,∞   2
+                fact its output at N on input at M costs C min(1,(M/N) ) times the input L norm, and the
+                two geometric sums converge. This applies to restriction followed by E . Local dyadic bounds
+                below are on full-space fields after smooth spatial cutoffs.             D
+                2.2    Products, ranges and the conformal case
+                Fourier Cauchy–Schwarz gives Ha ⊂ C0 for a > 1, and Hausdorff–Young gives Hσ ⊂ L4 for
+                σ >1/2. For 1/2 < σ < 1,
+                                             ∥mw∥ σ ≲ (∥m∥ +∥∇m∥ )∥w∥ σ.                                     (2.3)
+                                                   H     σ      ∞          4     H
+                In the translation formula for (2.1), the difference falling on m costs |h|∥∇m∥ ∥w∥ in L2 for
+                                                                                                  4    4
+                |h| ≤ 1, and 2∥m∥ ∥w∥ otherwise. The difference falling on w is immediate. Thus smooth
+                                    ∞     2
+                functions of an H1+σ state in a compact chart are continuous multipliers as in (2.3). Subtracting
+                the constant part they depend continuously in H1+σ, by differentiating once and using (2.3).
+                Time differentiation into Hσ follows from the integral mean value formula, when the state is
+                CH1+σ∩C1Hσ. Use smooth extensions of the coefÏcient functions off compact state ranges.
+                In the continuous classes compact margins follow locally in time by continuity into C0. In
+                particular the flux of (S) is continuous in H3/4, and (1.1) gives ϕ   ∈CH3/4.
+                                                                                    tt
+                    For a symmetric form B vanishing on the null cone of q, reduce q algebraically to diag(−1,1,1)
+                and test B on (1,±n) for all unit n. Its mixed entries vanish and the spatial form is constant
+                on the circle, equal to −B00. Hence B is proportional to q. If (S) has no defect on an interval
+                                      ′                          00 ′  00
+                through zero, then q = γq there, where γ = (q ) /q . Integration gives g(z) = θ(z)g(0) with
+                θ > 0.
+                    Conversely, on such an interval the three-dimensional determinant gives
+                                 detg = θ3detg(0),       A=√                        ∫︂ z √︂
+                                                                θA(0),      Ψ(z) =        θ(v)dv.            (2.4)
+                                                                                     0
+                                                  ab
+                The weak equation becomes q(0) ∂abw = 0 for w = Ψ(u), in both directions by the chain rules.
+                For any of our symbols set
+                                     i    0i  00        ij   i j    ij  00                 00
+                                    c =q /q ,        H =cc −q /q ,              Q=q/(−q ).                   (2.5)
+                                                                                        2
+                The Schur complement H is positive and Q[(τ,ξ),(τ,ξ)] = −(τ +c·ξ) +H[ξ,ξ], where square
+                brackets denote contraction. In coordinates x = c(0)t + X the constant wave has Fourier
+                multipliers cos(tµ),sin(tµ)/µ, µ2 = H(0)[ξ,ξ], with quotient t at zero. Add c(0) · ∇w(0) to the
+                initial velocity in this frame. The multipliers give continuous evolution in H7/4 on bounded
+                intervals and uniqueness by the frequency-localized ODE.
+                                                  ′
+                    Use the linear data (Ψ(F),Ψ (F)G) and the same formula applied to the two convolutions
+                in (1.2). The latter data converge in H7/4 by (2.3). The linear solutions stay in a common
+                compact subinterval of the image chart on some common time interval, by the initial margin and
+                continuity into the uniform norm. Inverting Ψ gives exactly the required smooth approximations
+                and convergence in X7/4. This argument works on a neighborhood of the datum and proves
+                                       T
+                local uniqueness and continuous dependence. In particular another continuous solution cannot
+                exit the chart earlier while the constructed one stays in a compact subinterval, by equality up
+                to any proposed first exit. It sufÏces to make the norm small when the conformal interval is
+                only a neighborhood of zero.
+                                                                6

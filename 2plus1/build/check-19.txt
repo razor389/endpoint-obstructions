@@ -1,0 +1,68 @@
+                 Fractional endpoint obstructions                          Quasilinear waves in two space dimensions
+                        00            0i          00
+                 uses Q w +2∂ (Q w) and Q w against ψ and −ψ for the difference, valid by a time cutoff
+                            t     i                                      t
+                 and the indicated local continuity. This proves equality and also equality of first derivatives as
+                 distributions on open sections by continuity. In particular any boundary distribution introduced
+                 by extension of the source is immaterial. The transpose property of Lemma 2.1 identifies their
+                 extended derivatives even when the full-space derivative is only in H−1.
+                    Wewill prove for homogeneous full-space waves from data (w ,w ) the estimates
+                                                                                      0   1
+                                                                       ⎧
+                                                                       ⎨∥w ∥ +∥w ∥ −1,            s = 0,
+                      ∥P E Z w∥              ≲Nm+3/4−sD ,       D =         0 2      1 H                        (8.3)
+                         N t m       4   ∞                  s     s
+                                   L (J;L )                            ⎩∥w ∥ 7/4 +∥w ∥ 3/4, s = 7/4.
+                                                                            0 B         1 B
+                                                                               2,∞          2,∞
+                 Then (8.2) follows by Minkowski, applying the first bound to each impulse on its remaining
+                 interval and the second to the initial part. All extensions on negative-order inputs are slice
+                 operators with no time derivatives. Their strong measurability follows by smooth approximation
+                 and the uniform operator bounds, using the translated and dilated construction.
+                 8.2    One annulus of data
+                 Let the spatial input be supported in Fourier space at |ξ| ≍ Λ, dyadic Λ > 1. Put D               =
+                 ∥w ∥ +Λ−1∥w ∥ for this input. Use the two real phases with                                      Λ
+                    0 2          1 2
+                                     φ(s ,x,ξ) = x·ξ,        φ =−c·∇ φ ±√︂H[∇ φ,∇ φ].                           (8.4)
+                                         0                     t         x             x     x
+                 Wedetail the uniform construction because both frequency tails after spatial extension matter.
+                 Denote the right side evaluated at momentum p by a (t,x,p). For initial (y,ω) on an enlarged
+                                                                         ±
+                 unit annulus in momentum, integrate x˙ = −∂ a , p˙ = ∂ a . For short uniform time the
+                                                                    p ±         x ±
+                 momentum stays bounded above and away from zero and the spatial projection as a function
+                 of y is the identity plus a perturbation with Lipschitz constant less than 1/2. This follows by
+                 integrating the equations and their first variations. Invert by contraction. Along the curve
+                 put φ = y · ω. Indeed homogeneity gives d(p · ∂ x)/dt = 0, hence ∇ φ = p and (8.4) follows.
+                                                                     y                     x
+                 Further variations of the smooth ODE give φ−x·ω = O(|t−s0|) with any fixed number of
+                 spatial and ω derivatives, and bounded positive-order time derivatives on this annulus. Extend
+                 homogeneously of degree one. All bounds are uniform in starting time.
+                                                                                                             −1
+                    A finite approximate solution is a sum for each sign and each input f = w ,Λ               w of
+                                                                                                         0       1
+                 operators                                ∫︂
+                                                              iφ(t,x,ξ)          ˆ︁
+                                             T(t)f(x) =      e       a(t,x,ξ/Λ)f(ξ)dξ,                          (8.5)
+                 absorbing Fourier constants. The amplitudes are supported in the enlarged annulus in ω = ξ/Λ,
+                                                                                     ∑︁
+                                                                                       20    −ν
+                 uniformly smooth in t,x,ω. To specify the accuracy, take a =              Λ a . Applying L and
+                                                                                       ν=0       ν
+                 factoring out the exponential leaves iΛT a + La by (8.4), with phase evaluated at ω and
+                                                            φ
+                                                      bc            bc            bc
+                                            T a = 2Q φ ∂ a+(Q φ +2(∂ Q )φ )a.
+                                             φ           b c           bc      b      c
+                 Its transport time coefÏcient stays separated from zero by the root separation. Solve T a = 0,
+                                                                                                             φ 0
+                 iT a     =−La successively by transport along smooth curves. At s prescribe the sum over
+                   φ ν+1         ν                                                         0
+                 signs of the leading amplitudes and their sum weighted by iφ        to be respectively (1,0) for the
+                                                                                 ±,t
+                 displacement input and (0,1) for the normalized velocity input, times a cutoff one on the input
+                 annulus. At each higher order prescribe zero sum and weighted sum equal to minus the sum of
+                 the preceding time derivatives. The matrices are uniformly invertible by root separation. Thus
+                 the displacement is exact, and the velocity error and the residual have amplitudes O(Λ−20)
+                 with the same derivative bounds after rescaling.
+                                                                  19

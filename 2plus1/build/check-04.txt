@@ -1,0 +1,54 @@
+                      Fractional endpoint obstructions                                            Quasilinear waves in two space dimensions
+                      ∑︁        −js         j  1                                                                                                  k
+                         j≥12        cos(2 x ) at either of these positive orders. In each dyadic annulus of radius 2 the
+                                                    2                  −ks                                                      ˆ︁
+                      unweighted Fourier L norm is O(2                     ), since the nonadjacent translates of ζ have rapid decay
+                                                                                    k
+                      there. On disjoint fixed small balls about 2 e the term at k gives a matching lower bound
+                                                                                       1
+                      for large k, again by rapid decay of the other terms. Thus the logarithmic weight gives a
+                      convergent squared sum for β > 1/2 whereas the ordinary sum diverges. The theorem excludes
+                      what it calls proper solutions continuous in the indicated pair of weighted spaces, and also
+                      such solutions at homogeneous orders 11/4−δ,7/4−δ for small δ > 0. The latter conclusion
+                      keeps the same data hypothesis. The discussion preceding Theorem 1.4 raises precisely the
+                      domain-of-dependence issue for ordinary data. See also the transverse cutoff (45), Theorem
+                      8.1 and Appendix A there. Here we extend across the boundary of a circular cap and vary the
+                      comparison domains after the extension has been fixed. The sequel [7, Theorem 1.3] recalls
+                      the weighted result. Its Theorem 4.2 concerns the modified problem (64) with a source and a
+                      family of regularized profiles, with breakdown times tending to zero in (69)–(70). We do not
+                      identify the solution terminology in these works with Definition 1.1.
+                          Thereis an ordinary-order precedent for a scalar equation. An, Chen and Yin [2, Theorem 1.1]
+                      construct a family of smooth compact data for their elastic system under (1.10) with vanishing
+                      homogeneous 11/4,7/4 norms, shrinking smooth lifespans and local H2 breakdown at shock
+                                                                                                                                                      2
+                      formation. Their Remark 1.1 explicitly points out the scalar application ϕ −∆ϕ = ∂ ((∂ ϕ) ).
+                                                                                                                            tt              1     1
+                      Afamily of this kind alone does not prescribe the two convolutions of one datum or decide
+                      existence without selection. We focus on these questions for arbitrary defects (1.4). In Section 10
+                      we give a zero-displacement application to (1.6).
+                      1.4      Proof strategy
+                      The characteristic geometry is common to the two equations. We place a background velocity
+                      ellipsoid in a disk internally tangent at one point. Compression then changes the support
+                      function in the favorable direction near tangency. In Section 4 we estimate the initial disk norm
+                      and an evolved pair integral. The integration in transverse differences sees a much smaller
+                      length than the transverse section. In Section 5 a family of translating disks reaches a whole
+                      one-sided strip adjoining the fold at every small positive time. For the exact mollifications,
+                      Section 6 follows a disk moved by the actual smooth solution. Two transported variables control
+                      its side even though convolution disrupts the plane’s simple-wave relation.
+                          For unselected solutions the main issue is local agreement with a smooth reference. In
+                      Section 7 a cubic correction to the gradient energy exploits symmetry of the Hessian. For the
+                      field problem we use two forms of the difference equation. One gives an energy error cubic in
+                      first derivatives. The other puts a spatial divergence on the right of a smooth linear equation.
+                      Sections 8–9 combine the two to control the cubic integral without summing a critical derivative
+                      estimate over all frequencies.
+                      2      Slice estimates and the conformal case
+                      2.1      Spatial extension with a transpose condition
+                      For an open disk D use the intrinsic squared norm at order k+σ, k ≥ 0 integral and 0 < σ < 1,
+                                                                        2
+                      given by the sum of the squared L norms of derivatives through order k and, for W each
+                      derivative of order k, the quantities
+                                                                  2       ∫︂  ∫︂   |W(x)−W(y)|2
+                                                            [W]        =                                   dxdy.                                   (2.1)
+                                                                  σ,D                  |x −y|2+2σ
+                                                                            D D
+                                                                                       4

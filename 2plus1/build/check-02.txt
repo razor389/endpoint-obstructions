@@ -1,0 +1,51 @@
+                 Fractional endpoint obstructions                          Quasilinear waves in two space dimensions
+                                                                                 r           2 r/2       r
+                 We use the sum norm for pairs and the Fourier weight ⟨ξ⟩ = (1 + |ξ| )             for H . We take
+                 compactly supported data (F,G) ∈ Hr, with r = 7/4 for (S) and r = 11/4 for (G). They are
+                 admissible if the range of F lies compactly in I, respectively if (G,∇F) takes values in B (0).
+                                                                                                                 ρ
+                 Acontinuous solution belongs to Xr, has those two traces, obeys the indicated range constraint
+                                                      T
+                 and solves the indicated equation. The products are justified in Section 2. Local solvability
+                 allows T > 0 to depend on the datum.
+                 Definition 1.1 (Selection). Fix any nonnegative η ∈ C∞(R2) of integral one and put η (x) =
+                  −2                                         2              c                                 ε
+                 ε   η(x/ε). A distribution U on (0,T)×R has PA (F,G) if for each 0 < τ < T there are ε ↓ 0
+                                                                 2    r                                         j
+                 and smooth admissible solutions on [0,τ]×R with data
+                                                          (η   ∗F,η ∗G)                                         (1.2)
+                                                             εj      εj
+                                        ′           2
+                 converging to U in D ((0,τ)×R ). The sequence can depend on τ. There is no bound on the
+                 approximants. A proper solution is a continuous solution with this property.
+                 1.2    Statements
+                 Theorem 1.2 (Field-dependent metric). For (S) the following are equivalent at r = 7/4.
+                    (i) Every sufÏciently small admissible datum has a continuous local solution.
+                   (ii) Every sufÏciently small admissible datum has a proper local solution.
+                  (iii) There is an open interval about zero on which g(z) = θ(z)g(0) with θ > 0.
+                 The equivalence also holds with all admissible data in (i) and (ii) and the entire interval I in
+                 (iii). On a conformal interval containing zero, for initial range compactly inside it, one has
+                 local uniqueness in the continuous class, continuous dependence and convergence in X7/4 of the
+                 smooth solutions for all sufÏciently fine convolutions on a common interval.              T
+                 Theorem 1.3 (Gradient-dependent symbol). For (G) at r = 11/4, if every sufÏciently small
+                 admissible datum has a continuous local solution, then on some neighborhood of zero
+                                  dq(p)[ξ](ξ,ξ) = ∂ qab(p)ξ ξ ξ = 0       whenever qab(p)ξ ξ = 0.               (1.3)
+                                                    p         a b c                         a b
+                                                     c
+                 Solvability for every admissible datum requires (1.3) throughout B (0). The latter identity
+                                                                                          ρ
+                 extends to the sphere by continuity, keeping the spatial covector fixed and following either simple
+                 characteristic root. Both implications hold also with proper solutions. We make no sufÏciency
+                 assertion for (G).
+                    Smallness always means a bound by a fixed positive constant on the Hr norm, without fixing
+                 the support. A state is defective if for a nonzero characteristic covector ξ at that state,
+                                       q′(z)(ξ,ξ) ̸= 0  in (S),     dq(p)[ξ](ξ,ξ) ̸= 0  in (G),                 (1.4)
+                 respectively. In (S) one can equivalently test A′. For a fixed datum write T            (ε) for the
+                                                                                                       sm
+                 supremum of times of smooth admissible full-space existence with its two traces convolved at
+                 scale ε.
+                 Theorem1.4(Onedatumatadefectivestate). Fix a defective admissible state and a witnessing
+                 covector. For each 0 < α < 1/2 and all sufÏciently small λ > 0 there is an admissible datum at
+                 the ordinary order above with the following properties.
+                    (i) There is no continuous solution on any positive interval, even without selection.
+                                                                  2

@@ -1,0 +1,54 @@
+                Fractional endpoint obstructions                       Quasilinear waves in two space dimensions
+                4    Ordinary fractional norms on a tangent disk
+                Put D = B((1,0),1−t), 0 ≤ t ≤ 1/2. Write x = s−t in this section only. For R = 1 − t
+                       t                                    √︁
+                the transverse section at x has half-width    x(2R−x). Let W =W(x) be locally absolutely
+                continuous on (0,2R).
+                Lemma 4.1. For 1/2 < σ < 1 one has
+                                                 2       ∫︂ 2R 5/2−2σ    ′   2
+                                              [W]     ≲       v       |W (v)| dv.
+                                                 σ,Dt   σ 0
+                For 0 < x < x0 sufÏciently small and 2x < u < 3x the kernel after integration in both transverse
+                                                √ −1−2σ
+                variables is bounded below by c   xx       .
+                                               σ
+                Proof. For u > x put d = u−x. Integrate the transverse difference over the whole line and the
+                                                                                            √ −1−2σ
+                first transverse coordinate over its section. This gives a kernel at most Cσ  xd       . In the
+                                                   √     ′
+                indicated lower bound use |z| < c x, |z − z| < cx with c small. Both points lie inside their
+                sections and their distance is comparable to x.
+                   For d < x use |W(u)−W(x)|2 ≤ d∫︁x+d|W′|2. At fixed differentiation point v one has x ∼ v
+                                                       x                                        √ ∫︁v 1−2σ
+                and the possible x at fixed d occupy length at most d. This gives the weight C    v 0 d     dd.
+                For u ≥ 2x use instead                               ∫︂
+                                         |W(u)−W(x)|2 ≤log(u/x) uv|W′(v)|2dv.
+                                                                       x
+                At v the weight is bounded by
+                                          ∫︂ v √ ∫︂ ∞ −1−2σ                      5/2−2σ
+                                       Cv       x     u      log(u/x)dudx ≲ v          .
+                                            0      v                          σ
+                This second integration retains cancellation between scales.
+                4.1    The initial traces
+                Take a nonincreasing smooth cutoff χ equal to one through 1/4 and zero from 1/2 on, K > 4,
+                and α > 0. On y > 0 set
+                                                      α           ∫︂ y
+                   ℓ(y) = log(K/y),    b(y) = χ(y)ℓ(y) ,   h(y) = 0 b(v)dv,       V(f(y)) = 1−λh(y),      (4.1)
+                interpreting b as zero off the cutoff support. For λ > 0 small this specifies f uniquely on the
+                segment chosen in Section 3, and f(0) = 0 by continuity. The highest spatial derivatives needed
+                in the two pairs (3.8), in the order displacement, velocity, are
+                                        W=λP(f)b,         P =−1/V′ or P =V/V′,
+                where for (S) the velocity itself is used. Both P(0) are nonzero. All lower terms and the
+                           2
+                weighted L norm of W cost O(λ), with constants allowed to depend on the defect. Near zero
+                                                ′              α−1         2 2α
+                                              W =−λαP(f)ℓ         /y +O(λ ℓ ).
+                Thus for σ = 3/4 the only borderline upper integral in Lemma 4.1 is λ2∫︁1/4ℓ2α−2dy/y. For the
+                                                                                        0
+                reverse estimate the leading derivative has fixed sign and dominates uniformly on [x,3x] for x
+                                                                                     α−1
+                small. Use the lower kernel in the lemma and |W(u)−W(x)| ≳ λℓ(x)         there for 2x < u < 3x.
+                This gives the same integral near zero. Hence for positive α the intrinsic ordinary endpoint
+                norms of the traces are finite exactly when α < 1/2, and then are O(λ). Throughout the rest of
+                the paper 0 < α < 1/2.
+                                                               9

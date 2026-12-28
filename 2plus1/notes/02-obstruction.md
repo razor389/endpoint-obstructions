@@ -20,9 +20,11 @@ gives a separate derivation of sufficiency, including an all-data
 version with the identity throughout the admissible ball.
 The [directional estimates](05-directional-estimates.md) and
 [packet calculation](06-packets-and-flux.md) check the energy
-argument and pursue lower orders. The combined range for the
-gradient problem is (60a) in the latter note, with a strict
-lower boundary. These are author derivations.
+argument and pursue lower orders. The [physical estimates](07-physical-estimates.md)
+and [displacement estimates](08-displaced-packets.md)
+continue that argument. Section 15 of the eighth note gives
+the combined gradient range (48c), with a strict lower boundary.
+These are author derivations.
 Section 8 spells out the quantifiers.
 The strongest smooth lifespan bound for the original data is (47).
 
@@ -1755,8 +1757,13 @@ first energy count at \(30/11\) is addressed in the
 [sixth note](06-packets-and-flux.md) continues the test of
 separated frequencies in its Section 4 and derives the
 energy estimate independently of that product bound.
-Section 13 there states the resulting range, hypotheses
-and first missing implication.
+Section 13 there states the resulting range and hypotheses.
+The [seventh note](07-physical-estimates.md) takes up (61a),
+retains the failed parameter choices and gives a further
+range. Its Section 12 specifies the solution implications and
+Section 19 gives a spatial test. The [eighth note](08-displaced-packets.md)
+continues this test, applies the transverse current to the
+background and records the next limiting estimate in (44c)–(47c).
 
 All conclusions concern the stated equations and solution classes.
 The arguments give upper lifespan bounds for the exact data

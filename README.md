@@ -1,6 +1,8 @@
 # Endpoint obstructions
 
-[Read the draft (PDF)](docs/endpoint-obstructions.pdf) · [Draft source](papers/endpoint-obstructions.tex) · [Build the PDF](#work-on-the-paper) · [Questions for specialists](SPECIALIST.md) · [Review queue](STATUS.md)
+[Paper I (3+1, PDF)](docs/endpoint-obstructions.pdf) · [Paper II (2+1, PDF)](2plus1/paper-II.pdf)
+
+[Paper I source](papers/endpoint-obstructions.tex) · [Build Paper I](#work-on-the-paper) · [Questions for specialists](SPECIALIST.md) · [Review queue](STATUS.md)
 
 The main project is *Endpoint obstructions and nonlinear null
 structure for scalar quasilinear waves*. The draft asks which coefficients
@@ -10,8 +12,11 @@ analytic arguments await independent review.
 For the two obstructions and the scalar converse, read §§1–18.
 Sections 19–20 illustrate the limits of the gradient criterion.
 Appendices A–C contain the algebra, variational structure and curvature
-estimates. The [separate 2+1 project](2plus1/START.md) has its own
-instructions and skills and is outside the paper and its build.
+estimates.
+
+Paper II, *Fractional endpoint obstructions for quasilinear waves in two
+space dimensions*, has its own [project instructions](2plus1/START.md)
+and builds separately from Paper I.
 
 ## Start a review
 
@@ -60,7 +65,7 @@ with the packages listed in the manuscript preamble.
 | `python scripts/dev.py bundle` | Rebuild and create `build/specialist-review.zip` with the PDF and reader questions only |
 | `python scripts/review.py summary` | Look up claim IDs, statuses, assignments and TeX labels |
 
-To refresh the linked draft after rebuilding, copy
+To refresh the linked PDF of Paper I after rebuilding, copy
 `build/endpoint-obstructions.pdf` to `docs/endpoint-obstructions.pdf`.
 
 Make targets `audit`, `check`, `pdf` and `bundle` are equivalent where Make

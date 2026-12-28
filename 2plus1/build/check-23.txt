@@ -1,0 +1,68 @@
+                                 Fractional endpoint obstructions                                                                                  Quasilinear waves in two space dimensions
+                                       For (9.5) use
+                                                                      a           a ˜︁                             2                        ˜︁ab
+                                                                   J =T (Q[∂h,∂h]+h )/2−(Th)Q ∂bh,                                                                   T =(1,c(R)).
+                                 As long as |h| is small the reference signs persist by strictness and compactness. The time
+                                                                             2               2
+                                 component controls h +|∂h| and the side flux is nonnegative. In the divergence the Hessians
+                                 cancel except inside (9.5) multiplied by −Th. Its source is bounded by C(|h| + |∂h|) and
+                                      ˜︁
+                                 |∂Q| ≲ 1+|∂h|. Integration from the zero data to any intermediate time gives
+                                                                                                     2            2       ∫︂     ∫︂                 3
+                                                                                                   e ≲ℓe + I0 D(t)|∂h| dxdt.                                                                                               (9.7)
+                                       Here is a justification without assuming a weak energy inequality. On interior patches
+                                                                                                       ˜︁                                        1,4                   4
+                                 smooth h in spacetime, keeping Q fixed. For m ∈ W                                                                    , v ∈ L , the commutator ∂ [m(η ∗
+                                                                                                                                                            1               2                                      a           δ
+                                 v1) −η ∗(mv1)] for a spacetime mollifier tends to zero locally in L . Indeed its two terms use
+                                               δ
+                                (∂am)(η ∗v1) and the differentiated kernel against (m(x)−m(x−y))v1(x−y) in spacetime
+                                                 δ
+                                 variables. Both are bounded by C∥∂m∥ ∥v ∥ on slightly larger patches by translations and
+                                 ∫︁                                                                                  4      1 4
+                                    |y||∂ηδ(y)|dy = O(1). Approximation by smooth functions gives the cancellation in the limit.
+                                                                             ˜︁ab
+                                 This applies to m = Q , v1 = ∂bh by Section 2. Therefore the smoothed divergence converges
+                                 in L2 to the source, and the other current terms converge in distributions by Hölder.
+                                       Integrate the resulting distributional identity using inner layers of the disks and time cutoffs.
+                                 In fact ∂h is continuous in time in local Hσ, σ > 1/2, with continuous L2 traces on varying
+                                 circles of positive radii. For a line the uniform trace bound follows by Fourier Cauchy in the
+                                                                                  ∫︁             2 −σ
+                                 normal frequency using                              (1 +ξ )               dξ < ∞. Use flattening as in Section 2 and smooth density
+                                 for circles and continuity under the variations. The coefÏcients are continuous. Thus layer
+                                 averages converge to the quadratic lateral flux, and time endpoints follow by slice continuity.
+                                 This proves (9.7).
+                                 9.3          Closing the cubic estimate
+                                 Apply Proposition 8.1 to (9.4). On I0 the traces on the initial disk vanish. Thus by (9.6), for
+                                 m=0,1,
+                                                                                             ∥P E Z h∥ 4                           ∞ ≲Nm+3/4eA .                                                                           (9.8)
+                                                                                                   N t m L (I0;L )                                                  0
+                                 For a second bound, separately for each N, partition I0 into consecutive intervals J with
+                                 N7/4∫︁ ∥f(t)∥ 2                             dt ≤ 1, filling to equality except possibly on the last interval. By absolute
+                                              J              L (D(t))
+                                 continuity and (9.6) there are at most 1 + CN7/4eA0 intervals. At every new left endpoint
+                                 use the cutoff traces of h,h , uniformly bounded in the two dyadic norms by the time trace
+                                                                                           t                                                                          m−1
+                                 argument. On each piece the right side of (8.2) is at most CN                                                                                . Summing fourth powers
+                                 gives
+                                                                                                                                       m−1                   7/4             1/4
+                                                                                 ∥P E Z h∥ 4                           ∞ ≲N                    (1+N eA ) .                                                                 (9.9)
+                                                                                       N t m L (I0;L )                                                                   0
+                                                                                                                                       −4/3                          −4/3                  3/4
+                                       Suppose 0 < e ≤ 1 and take dyadic K with e                                                                ≤K<2e                        , so K             e ≍ 1. Sum (9.8)
+                                 for m = 0 through K and (9.9) above it. Since the extension recovers h on the disk, Hölder in
+                                 time gives                                                                        (︁                                                 )︁
+                                                                                                              3/4                    −1                         1/4
+                                                                                            A ≤Cℓ                    A +K (1+KA )                                       .
+                                                                                               0                         0                                  0
+                                 Indeed on N > K use 1+N7/4eA ≲ (N/K)7/4(1+KA ), giving a tail of power −1+7/16 =
+                                                                                                       0                                              0
+                                 −9/16. Multiplication by K gives KA ≤ 1 for small ℓ independently of e, since otherwise the
+                                                                                                                0         ′  3/4
+                                 right side after multiplication is at most C ℓ                                                    KA0.
+                                                                                                                                                                                  7/4                             4 ∞
+                                       For m = 1 the entire low projection in (9.8) now costs at most CK                                                                               eA0 ≲ 1 in L L . Its
+                                    ∞ 2                                                                                                           2                                                               t     x
+                                 L L norm is at most Ce by the simultaneous local L extension and bounded low projection.
+                                    t      x
+                                                                                                                                23

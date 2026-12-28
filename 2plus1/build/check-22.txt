@@ -1,0 +1,60 @@
+                          Fractional endpoint obstructions                                                           Quasilinear waves in two space dimensions
+                          and the annular factor has the same derivative cost in L2. The first low pass is bounded directly.
+                          At output N use N−2 times the second bound for Λ ≤ N and the first bound for Λ > N. Both
+                          sums are O(N−s). The telescoping limit follows by L2 convergence. Local versions follow with
+                          nested cutoffs.
+                               Set v = Φ(u) and define in distributions
+                                                                        p = v −2∂ A0i(v),                       p =∂ Aij(v).                                                   (9.3)
+                                                                                 t         i                      t       ij
+                          For a fixed spatial cutoff χ write V = χ v, P = χ p, B = 2χ ∂ A0i(v) and C = χ ∂ Aij(v).
+                                                                       0                       0               0                  0 i                                0 ij
+                          Work on a small time cylinder where the cutoff is allowed. Then Vt = P +B, Pt = C. Denoting
+                          a dyadic piece by a subscript, composition and the spatial product rule give uniformly
+                                                        ∥V ∥2 ≲ N−7/4,                     ∥B ∥2 ≲N−3/4,                       ∥C ∥2 ≲N1/4.
+                                                            N                                   N                                   N
+                                                                                                    2
+                          The time integration constant for P                             is in L , by testing P                 =(V )t−B against a smooth
+                                                                                     N              x                        N          N            N
+                          interior time average of mass one and integrating (PN)t = CN from that average. Thus PN is
+                          Lipschitz in L2 and V                  absolutely continuous, up to either endpoint. Average over a forward or
+                                                             N                     −1
+                          backward interval of length δ = N                             at the specified time to obtain
+                                                   ∥PN(t)∥2 ≤ 2δ−1sup∥VN∥2 +sup∥BN∥2 +δsup∥CN∥2 ≲ N−3/4,
+                          using a fixed smaller length for the finitely many low bands.
+                                                              ∞ 3/4
+                               This proves local L B                        control of v . By continuity of each band and uniform summability
+                                                              t     2,∞x                      t
+                          with a small loss, v,p are locally continuous in time in H1+σ,Hσ for 1/2 < σ < 3/4. Equation
+                          (9.3) and (2.3) give the same Hσ continuity for vt, and the inverse chart recovers u and ut. In
+                                                                                                                                ′
+                          particular the two traces in (9.1) for data (F,G) are Φ(F),Φ (F)G. The weakened continuity
+                          orders sufÏce for traces and products. The original dyadic powers hold at every time by
+                          continuity of the individual frequency pieces. A finite cover gives uniform bounds along the
+                          closed disks, with spatial cutoffs equal to one on each disk in a short time interval. These
+                          arguments apply in the comparison frame since fixed linear spatial changes have bounded
+                          annular overlap, translations preserve norms, and the shear adds a fixed multiple of spatial
+                          derivatives to the velocity.
+                          9.2        Two difference equations and an energy inequality
+                          Put R = Φ(U), h = v − R, and R = A(R + h) − A(R) − Q(R)h. Then R00 = 0 exactly.
+                          Subtraction gives
+                                                Lh=∂ (Qab(R)h)=∂f,                                  f =−2∂R0i−∂ Rij,                                                           (9.4)
+                                                            ab                         i  i           i            t             j
+                                                                   ˜︁ab                        ˜︁ab         ab                          ˜︁
+                                                             ∂a(Q ∂ h) = −∂a((Q −Q (R))∂ R),                                           Q=Q(R+h).                               (9.5)
+                                                                           b                                            b
+                          The first has smooth principal coefÏcients and a spatial divergence. The second has an ordinary
+                          first-order right side. Both follow from distributional differentiation and the preceding chain
+                          rules.
+                               Take a short interval I = [t ,t +ℓ], ℓ ≤ 1, starting with equality of the two traces on D(t ).
+                                                                    0        0   0                                                                                                 0
+                          Define                                                                                       ∫︂
+                                                        e = sup∥(h,∂h)(t)∥ 2                        ,        A =            ∥h(t)∥ ∞                dt.
+                                                                                        L (D(t))                0                     L (D(t))
+                                                               t∈I0                                                      I0
+                          Constants below may depend on the fixed truncation, compact ranges, smooth reference and
+                          the uniform slice bounds just proved. They are independent of e,ℓ and frequency. In (9.4)
+                                                                                                                             2
+                          derivatives of the remainder are bounded by C(|h||∂h|+|h| ), so
+                                                                             ∥f(t)∥ 2                ≲e∥h(t)∥ ∞                   .                                            (9.6)
+                                                                                        L (D(t))                     L (D(t))
+                                                                                                      22

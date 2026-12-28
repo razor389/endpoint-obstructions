@@ -1,0 +1,59 @@
+                 Fractional endpoint obstructions                          Quasilinear waves in two space dimensions
+                 Proof of Theorem 7.1. Set P = ∂U, h = p−P, T = (1,c(P)). Start with
+                                                a   1  a                           ab
+                                              J = T Q(P)[h,h]−(T ·h)Q(P) h .
+                                               2    2                                 b
+                 Its symmetric h-gradient is −(T·h)Q(P). Use Lemma 7.2 with Q(P) and target −(T·h)dQ(P)[h].
+                 The inverse depends smoothly on P. Thus J = J +J has
+                                                                     2     3
+                                          sym∇ J =(−T ·h+m2)Q(P +h)+O(|h|3).                                    (7.1)
+                                                 h
+                                                                           2
+                 For small |h| the time component is comparable to |h| and the strict margin of (3.2) absorbs
+                 the cubic correction on the side.
+                                                                        2
+                    Spatial derivatives of h are locally in spacetime L by dyadic summation. Compatibility and
+                 (1.1) give almost everywhere
+                                                                   ab                         ab
+                                |∂ h| ≤ C (|∇h|+|h|),         Q(p) ∂ h =−(Q(p)−Q(P)) ∂ P ,
+                                  t       U                           a b                         a b
+                 where ∇ denotes spatial derivatives. The weak derivatives ∂ah are symmetric, so by the Sobolev
+                 chain rule and (7.1),                                           b
+                                                    |∂ Ja| ≤ C (|h|2 +|h|3|∇h|).
+                                                     a         U
+                 Terms from explicit P dependence are O (|h|2).
+                                                            U                                      2
+                    At each time let E = ∥h∥ 2         and use the extension in Lemma 2.1. Its L norm is at most
+                                              L (D(t))
+                                3/2                                                 2
+                 CE,andits B        norm is bounded by some M ≥ E with M ∈ L by the dyadic operator bound
+                                2,∞                                                 t   2/3
+                 in Section 2. For E > 0 split the extension at dyadic K ≍ (M/E)          . Bernstein’s inequalities
+                 (convolution with rescaled smooth frequency cutoffs) and geometric sums give
+                                               ∥h∥∞ ≲KE+K−1/2M ≲M2/3E1/3,
+                                         ∥∇h     ∥   ≲K1/2M,         ∥∇h     ∥ ≲K−1/2M.
+                                              ≤K ∞                        >K 2
+                 Consequently
+                                   ∫︂      3          2        1/2           2    −1/2         2  2
+                                        |h| |∇h| ≲ E ∥h∥∞K        M+E∥h∥ K            M≲ME.
+                                    D(t)                                     ∞
+                 This is immediate also for E = 0. The current is continuous with integrable weak derivatives.
+                 Integration on the moving disks is justified by smoothing on neighborhoods and taking traces
+                 by continuity, starting just above the base and then passing to it. Gronwall with coefÏcient
+                 C (1+M2)proves equality as long as |h| stays small. This starts at the base and continues by
+                   U
+                 compactness and continuity. The potential constant is fixed by the displacement trace.
+                    In the locally L∞B3/2      version, continuity of the state follows already from the solved
+                                      t   2,∞x
+                 equation and the distributional state trace on compact admissible ranges. Indeed the time
+                                                      2          2
+                 derivative is locally bounded in L , giving L continuity after cutoff. Interpolation with the
+                                                      x          x                      ′
+                 uniform Hs bounds for all s < 3/2 gives continuity in some Hs , 1 < s′ < s, hence joint
+                 continuity. Theorem 7.1 and (5.4) prove Theorem 1.4(i) for (G), since the assumed state
+                 regularity includes local square integrability of ϕ .
+                                                                     ss
+                 8    Alocalized linear wave estimate
+                 Wenext prove the linear input to scalar comparison. Consider disks D(t) with afÏne center and
+                 radius bounded above and below by positive constants on a compact time interval. Let Q be
+                                                                  17

@@ -1,0 +1,67 @@
+                     Fractional endpoint obstructions                                       Quasilinear waves in two space dimensions
+                     6.2     Base estimates
+                                                            β
+                     Fix 0 < β < 1 and set a = ε . Start with a disk of radius r = 1/4 and left tip (a ,0). Its
+                                                     ε                                               0                             ε
+                     distance from the complement of D is a . The transformed kernel has radius at most Cε
+                                                                    0       ε
+                     and the convolved data have exact transverse symmetry on a neighborhood of this closed disk,
+                     allowing the fixed afÏne term. Uniformly on the base diameter one has
+                                           (R,L) = (1−λh,0)+o(1),                    (R ,L ) = (−λb,0)+o(1).                             (6.4)
+                                                                                         s   s
+                     In fact at sampled labels s ≥ a /2 the simple state and its derivative are bounded by C(1 +
+                              M                               ε             −1                M
+                     | log ε|)   and the second derivative by Ca               (1+|logε|) , by (4.1). For (S) the velocity and
+                                                                            ε
+                     its derivative have the corresponding first and second derivative bounds. The mean value
+                                                    1−β                 M
+                     theorem gives errors O(ε            (1 +|logε|) ) for the state and its first spatial derivative, and for
+                     the scalar velocity. The smooth changes of variables cost only further logarithmic powers. For
+                    (S) match the primitive constant at the left tip to the ideal value and integrate the error in
+                    (B0)s over the bounded diameter. This proves (6.4). In particular the slope at the tip satisfies
+                     Y(0) = −(1+o(1))λb(aε).
+                     6.3     Continuation of the plane region
+                     For an assumed smooth solution let Z denote its actual state. For a surplus 0 < γ < 1 solve for
+                     a moving left tip b by
+                                             0
+                                                      ˙
+                                                      b =g (Z(t,b ))+γe ,                 b (0) = (a ,0).
+                                                       0     +          0         1         0           ε
+                     Use radius r = r −C t and center b +r e up to T = min(1,r /(2C )), increasing C once
+                                    d      0      2                  0      d 1           0               0      2                    2
+                     as needed. At the side x = b +r (e −n) the margin in (3.2) is, with Z = Z(t,b ),
+                                                          0     d   1                                              b           0
+                                                    C (1−n )+n·g (Z )+γn −S(Z(t,x),n).                                                   (6.5)
+                                                      2        1           + b           1
+                     Onaplane region with (6.3),
+                                                            S(Z ,n)−n·g (Z )≤C (1−n ),
+                                                                  b             + b          3         1
+                                                         S(Z(t,x),n)−S(Zb,n) ≤ C4(1−n1).
+                    The first is tangency. For the second near e , integrate S R +S L ≤ C over the longitudinal
+                                                                            1                R s        L s
+                     distance r (1−n ), using the sign of S . Elsewhere boundedness sufÏces. With C ≥ C +C +1
+                                 d        1                          R                                                      2      3     4
+                     the margin is at least 1 − n +γn ≥ γ.
+                                                        1        1
+                        To justify the assumption of planarity, require initially that the states stay in a small open
+                     neighborhood of the ideal segment with compact closure inside the chart, and that the margin
+                     exceed γ/2. These hold on the base by (6.4) and the two inequalities just proved there. While
+                     they hold, ∂ u or ∂ ϕ − p¯ satisfies a homogeneous linear equation with the actual principal
+                                     z        z       2
+                     part, smooth lower coefÏcients and zero Cauchy data. This follows by differentiation, using
+                     independence of (G) from ϕ itself. Integration of (3.1) gives zero by Gronwall. Thus the
+                     equations reduce on the entire projected strip b1 ≤ s ≤ b1 + 2r to the plane systems above,
+                                                                                    0           0       d
+                     subtracting p¯ z from the potential before restricting. At its left edge the speed of the edge
+                                      2
+                     exceeds v, at the right it is less than w, by the margin for ±e . Both backward families reach
+                                                                                                     1
+                     the base.
+                        Transport keeps L = o(1) and R in the ideal interval up to o(1), so the states stay strictly
+                     inside the chosen neighborhood. For the scalar one may first transport the unreparametrized
+                     primitive variables to justify the rectangle. Now (6.2) gives (6.3) up to the sides by smoothness,
+                     improving (6.5) to at least γ. Continuity closes the argument through every closed interval of
+                     assumed smooth existence up to T . The tip ODE continues as well since its velocity stays
+                                                                   0
+                     bounded. The constants in the side estimates preceded the choice of γ.
+                                                                                15

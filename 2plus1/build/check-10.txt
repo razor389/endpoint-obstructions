@@ -1,0 +1,54 @@
+                 Fractional endpoint obstructions                          Quasilinear waves in two space dimensions
+                 Remark 4.2 (Cost of a direct transverse cutoff). To see the role of extension, consider near
+                 y = 0 the function h(y)ψ(z/w(y)) with w(y) = √yℓ(y)−d, d ≥ 0, and ψ smooth compactly
+                 supported, equal to one near zero. Its ordinary squared H7/4 norm is bounded below by
+                                                           ∫︂ y
+                                                              0     2α−d dy
+                                                         c      ℓ(y)        .
+                                                            0             y
+                 Indeed take z/w(y) in a fixed short positive interval in the plateau. Choose fixed θ > 0 small,
+                              ′              ′                       ′           √
+                 take θy < y < 2θy and |z −z| < cy. Since w(y )/w(y) ≤             2θ and y/w(y) → 0, the second
+                 point lies outside the support in the transverse variable. The longitudinal derivatives differ by
+                 ℓ(y)α. The measure in z,y′,z′ is comparable to w(y)y2, and the kernel is comparable to y−7/2.
+                 This proves the bound. Even with d = 0 and a plateau wide enough to cover the disk near
+                 the tip, this particular continuation fails. The intrinsic norm allows the derivative to continue
+                 across the boundary.
+                 4.2    Compact data in the original coordinates
+                 Apply Lemma 2.1 on D separately to the two perturbations in (3.8), obtaining E ,E . In the
+                                          0                                                             0   1
+                 original frame take perturbations
+                                           E (B−1x),        (E −(B−1W)·∇E )(B−1x)                               (4.2)
+                                             0                1                  0
+                 with W now the frame velocity. They are O(λ) in Hr by linear change of variables. Add the
+                 background data
+                                               ζ(x)(z ,0)    or  ζ(x)((p ) ·x,(p ) )
+                                                      ∗                  ∗ x       ∗ 0
+                 with 0 ≤ ζ ≤ 1 compact smooth, identically one in a ball strictly containing the perturbation
+                 supports and BD0. For (S) the segment from zero to z∗ is compact in I. For (G) the extra
+                 spatial gradient of the afÏne cutoff has size at most |p |sup|x||∇ζ(x)|. This supremum can
+                                                                   −1       ∗
+                 be made arbitrarily small by cutting off in D        log(|x|/R0) between 0 and 1 with D large.
+                 Thus the background stays strictly inside the ball even for states close to its boundary. The
+                 embeddings in Section 2 give admissibility after decreasing λ.
+                    For states near zero the frame matrices and their inverses stay bounded uniformly in the
+                 witnessing directions. A single fixed cutoff sufÏces, with background norm bounded by C|z | or
+                                                                                                                ∗
+                 C|p |. After fixing each state choose λ so that the perturbation is as small as desired. There is
+                     ∗                            ′
+                 no lower bound required on |V (0)| along a sequence of defects. This order of choices handles
+                 arbitrarily flat failures. In particular all these supports can be kept in one ball.
+                    In the comparison frame the exact convolutions of both traces are convolutions by
+                 | detB|ηε(B·), by the chain rule including the time shear. On a base whose kernel neighborhood
+                 lies in D this gives plane data, up to the afÏne part in (G). Convolving the latter may add a
+                          0
+                 spatially constant displacement, irrelevant to the gradient.
+                 4.3    Growth inside the first disk
+                 Put m(y) = h(y)/y. It decreases strictly from infinity to zero, since m(y) > b(y). For t > 0 let
+                 ϱ = ϱ(t) solve m(ϱ) = 1/(λt). Then in (3.6)
+                                    x=X(t,y)−t=y(︃1−m(y))︃,                 J =Xy =1− b(y) .
+                                                               m(ϱ)                         m(ϱ)
+                 The branch y > ϱ fills s > t and J > 0 up to its left endpoint. In particular D is covered.
+                                                                                                        t
+                 The corresponding top derivative of the field on a slice (one s derivative in (S), two in (G)) is
+                                                                  10

@@ -1,0 +1,59 @@
+                 Fractional endpoint obstructions                          Quasilinear waves in two space dimensions
+                 6.4    Upper constant
+                                                             −H+
+                 Fix 0 < ν < 1/3. For sufÏciently small ε, e     vR ≥ 1−ν everywhere in these disks by transport
+                 and vR(R,0) = 1, and Y(0) ≤ −(1−ν)λb(aε). Suppose there is smooth existence through
+                                                 t =             1            <T .
+                                                  ε    (1−2ν)(1−ν)λb(a )          0
+                                                                           ε
+                 For this one solution, |Y | ≤ M < ∞ uniformly in γ. Indeed all the disks stay in a common
+                                           s      ε
+                 compact set, the chart values are confined and the primitive derivatives in the scalar case are
+                                                                                                  2 2      2
+                 given by the flux and its derivative. Choose γ so small that γM < ν(1−ν) λ b(a ) . Along
+                 the tip,                                                            ε                   ε
+                                               ′      −H+      2                       2
+                                             Y =−e         v Y +γY ≤−(1−2ν)Y
+                                                            R         s
+                 as long as Y ≤ −(1 − ν)λb(a ), which therefore persists. Integrating the inequality for 1/Y
+                                                ε
+                 contradicts finite negative Y by t . Consequently T       (ε) ≤ t even if its supremum is never
+                                                     ε                   sm        ε
+                 attained. The limit superior in (1.5) is bounded by β−α/((1 − 2ν)(1 − ν)). Send ν ↓ 0 and
+                 then β ↑ 1. This proves part (ii) for each fixed kernel and rules out even the existence of the
+                 common-slab sequences in Definition 1.1.
+                 7    Unselected comparison for the gradient equation
+                 Fix a strict truncation as in Section 5, with slices D(t), and a smooth reference U on a
+                 neighborhood of its closure with the strict flux margin. All local norms at the base of a
+                 truncation include times down to the base.
+                 Theorem 7.1. Suppose a potential satisfies (1.1) on a neighborhood of this region at positive
+                 times. Suppose its gradient p is continuous up to the base, in the admissible chart, and locally in
+                 L2B3/2    there. If both potential traces agree with U on the base, with the state trace (U ,∇U),
+                  t  2,∞x                                                                                    t
+                 then the potentials agree on the truncation. This applies in particular to continuous solutions of
+                 (G).
+                    Aquadratic relative energy alone would give an error with a derivative on the rough state
+                 multiplying the energy density. We gain one more power of the difference by the following
+                 identity.
+                 Lemma 7.2. For a nondegenerate symmetric 3 by 3 matrix Q, the map
+                                              (J ,m ) ↦−→ 1(∂ Ja +∂ Jb)−m Qab
+                                                3   2          h  3     h  3       2
+                                                            2   b        a
+                 from vector homogeneous cubics and scalar homogeneous quadratics in h = (h ,h ,h ) to
+                                                                                                        0  1   2
+                 symmetric matrices of homogeneous quadratics is invertible.
+                                                                   ab         ab
+                 Proof. Both dimensions are 36. In the kernel E       =mQ isasymmetricgradient, hence by
+                                                                           2
+                 commuting derivatives in h,
+                                                   Eab +Ecd −Ead−Ecb =0.
+                                                     ,cd    ,ab    ,cb    ,ad
+                 WithMcd =∂ ∂ m ,contractionona,bbyQ−1 givesM+Qtr(Q−1M)=0. Takingthetrace
+                                h  h   2
+                                 c  d
+                 again gives M = 0, hence m = 0. Differentiating the remaining symmetric gradient, adding
+                                               2
+                 two permutations and subtracting the third gives all second derivatives of J zero. Homogeneity
+                                                                                               3
+                 finishes the proof.
+                                                                 16

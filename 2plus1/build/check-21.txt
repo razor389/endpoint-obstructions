@@ -1,0 +1,58 @@
+                 Fractional endpoint obstructions                          Quasilinear waves in two space dimensions
+                 For the first use vanishing moments of the projection kernel and Taylor’s formula. For the
+                 second, including N = 1, move the derivatives onto the zero-extended transpose of a translated
+                 projection kernel. Its W3,1 norm is O(N3) and the three vanishing jets prevent boundary terms.
+                                                       m
+                    Apply Zm to (8.5), absorbing Λ       and leaving symbols of the same class. For N > Λ use
+                                                                                                                2
+                 (8.8) and (8.7) through three more spatial derivatives. For N ≤ Λ put b = a∇ φ/(i|∇ φ| ) at
+                 unit frequency. The exact identity                                                 x        x
+                                                iΛφ      −1(︁       iΛφ      iΛφ       )︁
+                                               e   a = Λ     divx(e    b) −e     divxb
+                 iterated three times on the inner oscillatory factors expresses the output in the form of (8.9),
+                            −3
+                 gaining Λ    . The new amplitudes have the same bounds because the phase gradient stays
+                 away from zero. Use (8.7) on each. The energy error satisfies both bounds by (8.8) and the
+                 supremum bound of the extension. We conclude for the exact annular solution that
+                                                                         3        3   m+3/4
+                                      ∥P E Z w ∥ 4 ∞ ≲min{(N/Λ) ,(Λ/N) }Λ                   D .                (8.10)
+                                         N t m Λ L L                                          Λ
+                                                      t x
+                 For the input ball Λ = 1 use high order smooth energy and (8.8) directly.
+                           s
+                    Now Λ D ≲D oneach piece. Both tails sum geometrically since |m+3/4−s| < 3. The
+                              Λ      s                     2   −1
+                 input partial sums converge at least in L ,H     , so the energy estimate, negative-order extension
+                 and fixed output projection identify the sum with the asserted output. This proves (8.3) and
+                 Proposition 8.1 without a critical summation of the full first derivative.
+                 9    Unselected comparison for the scalar equation
+                 Use the increasing state coordinate Φ and matrix primitive
+                     ′          00                              ′          ′
+                   Φ(u)=−A (u),            Q(Φ(u)) = A(u)/Φ(u),          A =Q,         Φ(0) = 0,    A(0) = 0. (9.1)
+                         00          00
+                 Thus Q =−1, A (v)=−v. Consider the equation
+                                                          ∂ Aab(Φ(u)) = 0                                       (9.2)
+                                                           ab
+                 in distributions. By the first derivative chain rule this is (S) whenever u has locally integrable
+                 weak first derivatives and compact local range in the interval.
+                 Theorem 9.1. Let U be a smooth scalar solution on a neighborhood of a closed disk region
+                 satisfying (8.1) for its coefÏcients. Suppose u satisfies (9.2) at positive times on such a neighbor-
+                 hood, takes values in a compact subinterval of the chart there and is locally bounded in L∞B7/4
+                                                                                                             t  2,∞x
+                 up to the base. Suppose the two distributional base traces of Φ(u),∂ Φ(u) agree there on the
+                                                                                           t
+                 open initial disk with Φ(U),∂ Φ(U). Then u = U on the region. The traces have the continuous
+                                               t
+                 representatives described below. In particular the theorem applies to continuous solutions of (S)
+                 with equal Cauchy data.
+                 9.1    Time traces from the displacement
+                 We give the details so that the only a priori dyadic slice bound in the theorem is on the
+                 displacement. For 0 < s < 2 smooth composition preserves Bs              for bounded inputs with
+                                                                                      2,∞
+                 compact range, subtracting the constant part. Extend the function smoothly with bounded
+                 derivatives outside the range and telescope its values at successive smooth low passes of the
+                 input. Each increment is an annular piece times an averaged derivative. For bounded input
+                                                    −s      2         2−s     2
+                 normtheincrement at Λ costs CΛ        in L and CΛ        in H . Indeed differentiating the averaged
+                 factor once or twice costs the corresponding power of Λ in supremum by the low pass kernel,
+                                                                  21

@@ -1,0 +1,54 @@
+                        Fractional endpoint obstructions                                                 Quasilinear waves in two space dimensions
+                          (ii) For every kernel in Definition 1.1 the same datum satisfies
+                                                                           limsupλ(log(1/ε))αT                (ε) ≤ 1.                                       (1.5)
+                                                                              ε↓0                          sm
+                                In particular no distribution has PAr(F,G).
+                         (iii) Consider more generally any sequence of smooth admissible solutions on a common slab
+                                              2                                                           ∞
+                                 [0,τ] × R , τ > 0, whose two traces converge in C                           (D ) to the constructed traces, where
+                                                                                                          loc     0
+                                 D =B((1,0),1) in the comparison frame (3.3). Any distributional limit on the open
+                                   0
+                                slab fails to belong even to L1                 H⌊r⌋ there. On each sufÏciently small positive slice the
+                                   2                                       loc,t   loc,x
+                                 L norms on a fixed ball of the longitudinal spatial derivative of order ⌊r⌋ of the smooth
+                                solutions tend to infinity. There is also a fractional lower bound (4.4) on a smaller region,
+                                independent of the fold argument.
+                       For defective states tending to zero one can take data tending to zero in Hr with support in a
+                       common ball. The parameter λ is the amplitude of the speed defect in (4.1). No lower lifespan
+                       estimate is asserted.
+                            Part (iii) is conditional. By interior smooth convergence of convolutions it alone excludes
+                                                                     ∞ r
+                        a selected limit bounded in L H , without any uniform control of the approximants. Part
+                                                                     t     x
+                       (ii) independently prevents the required common slab for (1.2). We also exclude some larger
+                        unselected classes, specified in Theorems 7.1 and 9.1. All local regularity up to a base in those
+                        statements includes a neighborhood in space of the closed regions being compared.
+                        Corollary 1.5. For either data quantifier, replace proper solvability by the existence for each
+                       datum of some distribution with PA , even without prescribing a bound or requiring the equation
+                                                                           r
+                        for the limit. The equivalence with conformality in Theorem 1.2 and the necessity in Theorem 1.3
+                       still hold.
+                        1.3      Relation to previous work
+                        Lindblad’s counterexamples [4, 5] motivate the use of localized one-dimensional solutions. In
+                        particular, [4, Definition 0.1, Theorem 0.2 and Remark 0.3] uses weak limits with mollified data
+                        in three space dimensions and discusses a separate smooth sequence. Definition 1.1 specifies the
+                        kernel, intervals and topology here. Smith and Tataru [8, Definition 1.1 and Theorem 1.2] prove
+                        local well-posedness in two space dimensions for s > 7/4 for their field-dependent equation
+                       with a quadratic derivative source, under their normalization and coefÏcient hypotheses. Their
+                        definition includes spacetime derivative control. For (G), condition (1.3) is the gradient-only
+                        case of the nonlinear null condition in [1, Definition 1.2, (1.18)].
+                            Aclose model is Ohlmann’s equation
+                                                               (∂2 −∆)ϕ=(Dϕ)D2ϕ,                         D=∂ −∂.                                             (1.6)
+                                                                  t                                               1       t
+                       Werefer to the version of [6] specified in the bibliography. Equations (12)–(13) and (21)–(25)
+                        there give the model and the planar transport of Dϕ. Theorem 1.4 concerns compact arbitrarily
+                        small data for the potential and velocity at homogeneous orders 11/4,7/4 with logarithmic
+                        modification β > 1/2. In the notation of (31) there the weight on the Fourier transform at
+                        order s is
+                                                                               |ξ|s(1 + |log|ξ||)−β.
+                                         s                                                                                    1
+                        Ordinary H controls this norm. In the other direction, for compact L data the low frequencies
+                        are harmless and the weight gives Hs−δ for every small δ > 0. The weight alone gives no
+                        ordinary Hs bound. For example take a smooth compact bump ζ of nonzero integral times
+                                                                                             3

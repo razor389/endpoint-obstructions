@@ -1,0 +1,64 @@
+                Fractional endpoint obstructions                      Quasilinear waves in two space dimensions
+                                  2   2          2
+                Indeed (1−r −a) +z <(1−r ) at the base. The left tip has longitudinal coordinate X(t,a)
+                            0         0         0
+                and on y ≥ a we have J ≥ 1−λtb(a) > 0. On each closed truncation the reference is smooth
+                up to the disk and on a neighborhood, by the inverse function theorem. All overlaps use the
+                same increasing branch, since J is nondecreasing in y.
+                   For every state Z of the reference on this disk and every unit n, a single sufÏciently large C2
+                gives
+                                               C (1−n )+n·g ≥S(Z,n).                                    (5.2)
+                                                 2      1        a
+                In fact S(Z ,n)−n·g = O(|n−e |2) by tangency and smoothness. Near e use the monotonicity
+                          a         a           1                                      1
+                after (3.5) and V (f(y)) ≤ V (f(a)). Away from e use boundedness. This proves the assertion
+                                                                1
+                including the case of nonzero transverse supporting velocity. Now keep C(t) unchanged and
+                again reduce the radius by d+κt. The margin is at least κ for all directions throughout, and
+                the reduced radii can be kept above r /4. Both constructions have afÏne center and radius.
+                                                     0
+                5.2   Smooth stability on a fixed truncation
+                Wegive the argument for either strictly reduced disk. Suppose smooth solutions Uj are defined
+                there and both traces converge in C∞ on a neighborhood of its closed base to those of the
+                reference U. Then U → U with all derivatives on this truncation. No uniform estimate as the
+                                    j
+                margin tends to zero is needed.
+                                                              ab
+                   Indeed, write the smooth equations as Q(Z ) ∂ U = F(U ,∂U ), with Z = U or ∂U , and
+                                                            j    ab j       j    j        j     j      j
+                with F smooth quadratic in first derivatives or zero, respectively. The equation for w = Uj −U
+                has the same principal part and right side
+                                                      ab
+                                      (Q(Z)−Q(Zj)) ∂abU +F(Uj,∂Uj)−F(U,∂U).
+                Sum the slice integrals of (3.1)’s time component with coefÏcients of U for all spacetime
+                                                                                         j
+                derivatives ∂γw, |γ| ≤ m, m ≥ 4. Denote the sum by Em. While the lower jets are close and
+                E ≤1, it controls all jets through m + 1 in squared L2, hence through m − 1 in squared
+                 m              2
+                supremum by H extension. First coefÏcient derivatives are bounded, and the margin persists
+                by continuity.
+                   For the commutators (∂βQ(Z ))∂γ−β∂2w, 0 < |β| ≤ |γ|, each jet has order at most m+1.
+                                                j
+                Counting only orders above one, the total is at most m + 1, including gradient dependence.
+                Two jets of order at least m would cost 2(m−1) > m+1. The same count applies to the right
+                side after writing coefÏcient differences by the mean value formula, treating all reference jets
+                through m+2 as fixed. Every product contains a difference jet. Use L2 on the possible high jet,
+                or on a difference factor if all are low, and L∞ on the rest, expanding Uj = U + w as needed.
+                                                    1/2      2
+                Thus the commuted sources are O(E      ) in L .
+                                                    m
+                   At the base the two traces give all jets with at most one time derivative. The equation solved
+                for the second time derivative and differentiated gives each time order j′ ≥ 2 using at most j′−1
+                time derivatives on the right, including those in the gradient coefÏcients. Thus E (0) → 0.
+                                                                                                   m
+                                                                    Ct
+                Integration of (3.1) with (3.2) gives E (t) ≤ E (0)e  , closing the smallness assumptions by
+                                                      m       m
+                continuity. This proves the claimed convergence for each m.
+                5.3   What is forced on a common slab
+                Take first the interior exhaustion of Dt. Any distributional limit in Theorem 1.4(iii) agrees
+                there with the smooth reference. For a locally integrable representative this gives simultaneous
+                agreement almost everywhere on the sections for almost every t, by Fubini. In particular (4.4)
+                holds at such times for a representative with local Hr slices. For the smooth sequence itself, at
+                each fixed t take the two pair sets in (4.3) first, inside a strict truncation (or exhaust them from
+                                                             12

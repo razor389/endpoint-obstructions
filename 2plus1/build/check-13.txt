@@ -1,0 +1,58 @@
+                        Fractional endpoint obstructions                                                 Quasilinear waves in two space dimensions
+                       within). Smooth convergence gives the same lower bound on the limit inferior. The dependence
+                        of the truncation on t is harmless.
+                            There is a stronger obstruction at a fixed positive time. For small t > 0 let λtb(a ) = 1 in
+                        the uncut part and put                                                                                                         c
+                                                   s =X(t,a )=t+a −h(a )/b(a )<t,                                     z =t(g ) .
+                                                     c             c              c         c        c                  c         a 2
+                                                                                                                                   c
+                       Thus D misses the fold, as illustrated in Figure 1. Take the open union of the second family
+                                   t
+                        over rational a,z and a countable exhaustion by strict reductions and closed time truncations,
+                                                0
+                        using their interiors. Its section at t contains
+                                                               s <s<s +r /4,                      |z −z | < √a /4.                                           (5.3)
+                                                                 c            c      0                     c          c
+                        In fact take rational a > a so close that the longitudinal excess over the tip is positive and less
+                                                              c
+                        than the radius, and z−t(g ) belongs strictly to the allowed translation interval. Approximate
+                                                                a 2
+                        this number by a rational to within the positive half-width of the section. This also leaves room
+                        for a strict reduction.
+                                s                                                                     z
+                                                 s = X(t,y)
+                                                                                                                                                 Dt
+                              t                                                                    z
+                                                                                                    c
+                             s
+                              c
+                                              a                         ϱ                 y                        s                                         s
+                                                c                                                                    c             t
+                        Figure 1: Schematic sections at a fixed positive time with zero transverse drift and the
+                        longitudinal gap t − s magnified. Left, the increasing branch starts at the fold and reaches the
+                        boundary of the firstcdisk at label ϱ. Right, the gray arc bounds that disk on the left. The
+                        marked tips of (5.1) can approach s over an interval of heights. The shading indicates part of
+                                                                             c
+                        the strip covered by the whole family.
+                            Here J(t,a ) = 0 and J (t,a ) = −λtb′(a ) > 0, so s−s ≍ (y −a )2 and f′(a ) ̸= 0. The
+                                            c                  y       c                 c                      c    t          c                 c
+                        derivative Us in (S) or Uss in (G) equals f′(y)/J on the smooth side. The squared integral in s
+                        diverges since                                      ∫︂             ′     2
+                                                                               ac+δ
+                                                                                     0 |f (y)| dy = ∞                                                        (5.4)
+                                                                              a         J(t,y)
+                                                                               c
+                        for every small δ > 0. The transverse width in (5.3) is positive at this time. This is why
+                                                 0
+                        translations of the disks are important.
+                            On the open union the sequence converges locally smoothly. On a fixed ball containing
+                        the strips, Fatou at each such t proves divergence of the indicated norms, even without a
+                        distributional limit. If there is a distributional limit, its indicated derivative equals the classical
+                        one on the union. An L1                 H⌊r⌋ representative would give this equality for almost every slice
+                                                           loc,t   loc,x
+                        simultaneously there, contradicting (5.4) on any compact interval of sufÏciently small positive
+                        times. The same excludes a locally spacetime L2 representative of the derivative. The shear
+                        in (3.3) preserves these spatial conclusions on enlarging the ball. This proves part (iii). Any
+                        comparison theorem forcing agreement on the same strict disks gives the same contradiction
+                        directly for a single solution.
+                                                                                            13

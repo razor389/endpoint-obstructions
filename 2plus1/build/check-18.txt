@@ -1,0 +1,59 @@
+                          Fractional endpoint obstructions                                                           Quasilinear waves in two space dimensions
+                          smooth with Q00 = −1, H > 0 as in (2.5), on a neighborhood of their closure. Assume that for
+                          some κ > 0 throughout each closed disk
+                                                                                               ˙
+                                                                      S(t,x,n)−n·C ≤−r˙ −κ                                 (|n| = 1).                                          (8.1)
+                                                                                                           d
+                          This holds on the strict truncations in Section 5. Write E = E                                               acting on spatial restrictions
+                          and Z w = w, Z w = ∂ w, component by component. t                                                     D(t)
+                                    0                1           t,x
+                          Proposition 8.1. On every sufÏciently short subinterval J starting at s , suppose w satisfies
+                                                                                                                                                   0
+                                                                                     Lw=∂ (Qabw)=∂f
+                                                                                                 ab                    i  i
+                          in the open disk region with f ∈ L1L2(D(t)) and w,w continuous locally in L2,H−1 up to the
+                                                                                  t                                t                 2
+                          initial section. For the estimate suppose also that Z w have L restrictions on the sections,
+                                                                                                                  m
+                          measurable in time. Let D be the sum of the B7/4,B3/4 norms of any full-space extensions of
+                                                                     ∗                                  2,∞       2,∞
+                          the two initial traces on the open disk. Then for m = 0,1,
+                                                                                          (︃    m−1                 m+3/4∫︂                                 )︃
+                                                ∥P E Z w∥ 4                   ∞ ≤C N                   D +N                       ∥f(t)∥ 2               dt .                  (8.2)
+                                                    N t m           L (J;L )                              ∗                     J           L (D(t))
+                          If the initial traces vanish on the disk take D∗ = 0. The constants and the length restriction can
+                          be fixed throughout the original family. The extension is applied after differentiation.
+                          8.1        Linear energy and localization
+                          Extend Q smoothly to full space, constant off a compact set, by interpolating c,H as in Section 3.
+                          All derivatives are bounded and H is uniformly positive. We use smooth homogeneous evolution
+                          from any starting time. For clarity, the ordinary energy bound at orders k ≥ 1 integral controls
+                          the Hk,Hk−1 pair by its initial norm and the L1Hk−1 norm of the source. This follows by
+                          the system in Section 3 with smooth linear lower terms and spatial differentiation through
+                          k−1. Commutators have at most k −1 derivatives on the system variables. Integration of the
+                                                                                                                                                                            2     −1
+                          symmetrized equation and Gronwall give the estimate in either time direction. The L ,H
+                          pair has the same estimate with source in L1H−1. Indeed the normalized first-order system
+                                    i                                                                                     i t
+                          ∂t+A∂i+Bhasbackwardadjointwithspatialmatrices(A ) after reversing the overall sign and
+                          smooth lower terms. The inverse symmetrizer symmetrizes these transposes. Duality against
+                          its H1 evolution gives the H−1 estimate for the system variables. Compatibility persists by
+                          smooth approximation, and control of displacement and its spatial derivatives in H−1 controls
+                                                         2
+                          displacement in L . These constructions by completion give strong time continuity in the
+                          indicated norms.
+                               Use full-space extensions of the traces and extend f by zero in L2 at each time. Solve by
+                          homogeneous evolution and Duhamel with velocity impulses −∂ f in H−1, since Q00 = −1.
+                                                                                                                                       i  i
+                          These impulses have zero displacement, so time differentiation introduces no upper-end term in
+                          the first derivative. The full-space solution agrees with w on the open region. To see this, solve
+                                                 ∗           ab
+                          the adjoint L ψ = Q ∂abψ backwards with a smooth compact interior source and zero final
+                          data. Its support stays uniformly inside the earlier disks. Indeed reduce the radius by a small
+                          constant so that the source remains inside. In reversed time the center velocity and the velocity
+                          set both change sign, and the reduced ball expands faster than every relative speed on its
+                          boundary by (8.1). Apply (3.1) to the exterior in reversed time, using the outward conormal of
+                          the exterior, and Gronwall. Equivalently the inward spatial normal for this exterior points away
+                          from the center. The unbounded exterior causes no boundary term by finite energy and cutoff
+                          at infinity. Thus the backward test can be used against the difference. Integration by parts at
+                          the base uses only its two zero traces there. More explicitly, the temporal boundary pairing
+                                                                                                      18

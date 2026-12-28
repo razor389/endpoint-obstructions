@@ -1,0 +1,65 @@
+                Fractional endpoint obstructions                       Quasilinear waves in two space dimensions
+                6    Smooth lifespan for the two exact convolutions
+                Here we follow a disk determined by a hypothetical smooth solution. The initial data are plane
+                on the base, but convolution need not preserve the relation between their two traces in (3.8).
+                The following two-variable calculation controls the resulting error.
+                6.1    Plane systems
+                Write v = v , w = v , D = ∂ +v∂ , D = ∂ +w∂ . In a plane region we will use variables
+                            +        −   +     t     s    −    t      s
+                R,L such that the state is a smooth function of (R,L) and
+                               D R=D L=0,             R=V, L=0 ontheideal simple wave.                    (6.1)
+                                 +       −
+                   For (S) on a simply connected plane strip define a primitive B by
+                                                                                  0
+                                               00      01                    01       11
+                                     (B ) =A u +A u ,            (B ) =−A u −A u .
+                                       0 s        t        s        0 t         t        s
+                                                                            ′               √︁   01 2    00  11
+                The equation is exactly compatibility. Set P (z ) = 0, P (u) = D(u) =         (A ) −A A .
+                Then                                           0  ∗         0
+                                     1               00                  1              00
+                               (∂ +c ∂ )P =(D/A )∂ B ,            (∂ +c ∂ )B =(D/A )∂ P .
+                                 t      s  0             s 0        t      s   0            s 0
+                                                                     00                         01      00
+                Thus(P +B )/2,(P −B )/2havespeedsv,wsinceA              <0. OntheidealbaseA −VA =D,
+                        0    0      0    0
+                so choose B = P there. Recover u by inverting P .
+                            0     0                                0
+                                                                                                        t
+                   For (G) keep the transverse component of the gradient fixed at p¯ . The pair (ϕ ,ϕ ) solves
+                                                                                    2              s  t
+                a first-order system with spatial matrix
+                                                     (︄  0        −1 )︄.
+                                                      q11/q00  2q01/q00
+                                                    t        t
+                Its two right eigenvectors are (1,−v) ,(1,−w) . Take first integrals of the second and first vector
+                fields, respectively, for example by following each to a fixed line of constant first coordinate
+                and recording the second coordinate. These functions have independent differentials, which are
+                left eigenvectors of speeds v,w respectively. The second integral can be set to zero on the ideal
+                curve, tangent to the first vector field.
+                   In both cases the first transported coordinate varies regularly on the ideal curve.
+                Reparametrize it by the speed there using (3.4).       We obtain (6.1) on a small rectangle
+                around (1,0) with v − w and v       bounded below by positive constants, v(R,0) = R, and
+                                                 R
+                S (R,L,n) ≥ 0 near e since S(R,L,e ) = v(R,L). Decrease λ so the whole ideal segment is
+                  R                    1               1
+                in the interior.
+                   Choose smooth weights by integration in one variable,
+                              (H ) =v /(v−w),           H (R,0)=0,         (H ) =w /(w−v).
+                                 + L    L                 +                   − R      R
+                          H+                H−
+                For Y = e    R and Y =e L , differentiation gives
+                               s      −          s
+                                                  −H+      2                  −H−      2
+                                       D Y =−e        v Y ,      D Y =−e          w Y .                   (6.2)
+                                         +             R           − −             L −
+                Indeed D L = (v −w)L and D R = (w−v)R cancel the mixed terms. On a strip where
+                          +              s        −               s
+                both backward families reach the base, small initial (R )   and |L | yield, for t ≤ 1,
+                                                                        s +       s
+                                                   R ≤C ,        |L | ≤ C .                               (6.3)
+                                                     s     1        s     1
+                The first weighted slope is nonincreasing, and the second is bounded in absolute value by its
+                initial size divided by one minus Ct times that size. No estimate of (−R )   is used here.
+                                                                                         s +
+                                                              14

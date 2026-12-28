@@ -1,0 +1,63 @@
+                 Fractional endpoint obstructions                          Quasilinear waves in two space dimensions
+                 W=λP(f)b/J with P =−1/V′. The other choice of P gives the corresponding derivative of
+                 the time trace.
+                    Write L = ℓ(ϱ), δ = ϱ/L. Substitution gives
+                                       m(ϱ) = ∫︂ ∞e−v(L+v)αdv = Lα(1+α/L+O(L−2))
+                                                0
+                 for small t, by Taylor’s formula with integrated remainder. For y = q ϱ, 2 ≤ q ≤ 3, uniformly,
+                                                                                          0         0
+                           x/δ = αq0logq0 +O(L−1),                         LJ =α(1+logq0)+O(L−1),               (4.3)
+                          W =         P(0)      +O(L−1+λϱLα).
+                        λLα+1     α(1+logq )
+                                              0
+                 Take one label ratio in [2,9/4] and one in [11/4,3]. The images are intervals of lengths
+                 comparable to δ, separated by a comparable distance, both at distances comparable to δ from
+                                                                 α+1                                              √
+                 the left edge. The values differ by at least cλL    . Both transverse sections contain |z| < 2c    δ
+                                                           √                                                     0
+                 for fixed small c . Restrict to |z| < c      δ and |z′ − z| < c δ. The resulting pair volume is
+                                   0                      0                      0
+                 comparable to δ7/2, precisely cancelling the kernel power 2+2(3/4). In particular any full-space
+                 field U agreeing with the reference on D satisfies
+                        1                                    t
+                                                 r                    α+1     −1/α −1−1/α
+                                           ∥U1∥H ≳[W]           ≳λL       ≍λ       t       .                    (4.4)
+                                                          3/4,Dt
+                 The first bound also holds with restriction to a fixed larger ball in place of full space. A fixed
+                 frame change only changes the constants. All comparisons hereafter use the actual images in
+                 (4.3).
+                    For completeness the intrinsic seminorm has the same upper order. Since 0 < x ≤ yJ, the
+                                                                           ∫︁ ∞      2                ′    ′   2
+                 upper bound squared in Lemma 4.1 is controlled by             y|W | dy. Now (b/J) = b /J . On
+                                                                            ϱ      y
+                 ℓ ≥ L/2 in this integral, J ≳ (1+L−ℓ)/L by the expansion of m and the mean value theorem.
+                                                      ′
+                 Elsewhere J ≳ 1 for small t. The b term thus costs at most
+                                                  2 (︄     2α−2 4∫︂ L/2        −4    )︄
+                                              Cλ 1+L           L        (1+v) dv .
+                                                                    0
+                                                                     4 2∫︁   4
+                 The term from differentiating P(f) is at most Cλ L        yb dy. This also explains why using the
+                 initial logarithm alone in the evolved seminorm would miss a power of L.
+                 5    Comparison domains and the positive-time fold
+                 5.1    Two families of disks
+                 On every closed time truncation up to 1/2, shrink D by reducing the radius by d+κt with
+                                                                          t
+                 d,κ > 0 small. Its base is compactly inside D , and its closure stays inside the smooth region
+                                                                  0
+                 of (3.6), down to t = 0. By (3.5) and (3.2) it has margin at least κ. More precisely, throughout
+                 the smaller disk the velocity set relative to its center is contained in the ball of radius −r˙ − κ.
+                 Weneed this interior version of the side inequality later.                                    d
+                    For a second construction write a for an initial label, 0 < a < 1/8, and set
+                                                                            √︂ 11
+                             Z =Z(f(a)),         g (Z) = c(Z)+H(Z)e / H (Z),                g =g (Z ).
+                              a                   +                      1                   a     + a
+                                                                                                               √
+                 This is the supporting velocity at e , with first component V (f(a)). For r = 1/4, |z | <       a/2
+                                                      1                                        0          0
+                 take
+                                        r (t) = r −C t,        C(t) = (a,z )+tg +r (t)e ,
+                                         d       0     2                   0      a     d    1                  (5.1)
+                                        0 ≤ t < min{r /(2C ),1/(λb(a))}.
+                                                       0     2
+                                                                  11

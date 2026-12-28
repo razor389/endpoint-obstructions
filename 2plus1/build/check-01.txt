@@ -1,0 +1,47 @@
+                                                                Fractional endpoint obstructions for
+                                                     quasilinear waves in two space dimensions
+                                                                                                                          Abstract
+                                                   We study two scalar Cauchy problems on R1+2 in ordinary inhomogeneous Sobolev
+                                             spaces. For the covariant wave equation with metric depending on the field, local solvability
+                                             for every sufÏciently small H7/4 ×H3/4 datum is equivalent to conformality of the metric
+                                             family near zero. For the homogeneous coordinate Hessian equation with symbol depending
+                                             on the gradient, solvability for every sufÏciently small H11/4 × H7/4 datum requires the
+                                             nonlinear null identity on a neighborhood of zero. Both assertions hold in the continuous
+                                             solution class without a selection rule. We give their all-data versions. At a defective state a
+                                             single compact datum forces the smooth lifespans of its exact spatial mollifications to tend
+                                             to zero. Independently, on the smooth side of a characteristic fold, comparison forces failure
+                                             of local square integrability of an integer derivative. The scalar comparison uses a localized
+                                             linear wave estimate for a spatial divergence source and a frequency decomposition of the
+                                             cubic energy error.
+                                 1         Introduction and results
+                                 Aplane wave with a logarithmically unbounded compressive slope can have finite endpoint
+                                 norm on a disk tangent to its singular line. There are two difÏculties in using this observation
+                                 for a Cauchy problem. Extending the data across the edge of the disk can destroy fractional
+                                 regularity. Also, a longitudinal characteristic crossing need not be reachable by comparison with
+                                 the plane. In our construction the first fold at each positive time is strictly outside the most
+                                 immediate domain of comparison. We use the interior of that domain to measure fractional
+                                 growth, and a second family of disks to approach the fold.
+                                 1.1          Two equations and the solution conventions
+                                                 0                             1      2              2
+                                 Write x = t, x = (x ,x ) ∈ R , with spacetime indices a,b,c = 0,1,2 and spatial indices
+                                 i, j = 1,2. Repeated indices are summed. All Lorentz forms have signature (−++) and the
+                                 time slices are spacelike. The time vector can be spacelike as well. All changes of frame below
+                                 keep t fixed.
+                                 √︁ For a smooth family of metrics g(z) on an open interval I ∋ 0, set q = g−1 and Aab =
+                                     | detg|qab. Assume q00 < 0. Our first equation, interpreted in distributions, is
+                                                                                                         (︁   ab               )︁
+                                                                                                    ∂ A (u)∂ u =0,                                    u∈I.                                                                     (S)
+                                                                                                      a                    b
+                                 For the second, qab(p) is a smooth symmetric Lorentz symbol on a neighborhood of the closed
+                                 Euclidean covector ball B (0), with q00 < 0 there. We consider
+                                                                                       ρ
+                                                                                qab(∂ϕ)∂ ϕ = 0,                              p = ∂ϕ = (ϕ ,∇ϕ) ∈ B (0).                                                                        (G)
+                                                                                                  ab                                                   t                     ρ
+                                 Here ∂ab is the coordinate Hessian. The weak convention is
+                                                                                                     00          −1         0i                     ij                              ′
+                                                                                 ϕtt = −(q (p))                       (2q (p)ϕti +q (p)ϕij)                              in D .                                             (1.1)
+                                 There is no volume form in (1.1).
+                                       Write Hr = Hr(R2)×Hr−1(R2) and
+                                                                                  Xr =C([0,T];Hr(R2))∩C1([0,T];Hr−1(R2)).
+                                                                                      T
+                                                                                                                                  1

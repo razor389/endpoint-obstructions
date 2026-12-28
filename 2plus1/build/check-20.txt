@@ -1,0 +1,61 @@
+                 Fractional endpoint obstructions                          Quasilinear waves in two space dimensions
+                                                                ∗                     2               −k
+                    For each fixed time the kernel of T(t)T(t) is bounded by CkΛ (1+Λ|x−y|)             . Indeed the
+                 ω gradient of the phase difference on the unit annulus has length at least |x−y|/2 and all higher
+                 ω derivatives are O(|x − y|). Integrate by parts along the normalized phase gradient, using the
+                 trivial volume bound for small separations. Schur’s estimate gives the uniform L2 bound for
+                 (8.5), with each derivative costing O(Λ). Thus the residual and velocity error have H6 norms
+                                  −14
+                 bounded by CΛ        D . The order seven energy and spatial Sobolev embedding control the
+                                        Λ
+                                    ∞ 3,∞
+                 error in Z w in L W         by the same quantity for m = 0,1.
+                           m        t    x
+                 8.3    Time integration
+                 For each sign separately we claim
+                                                       ∗             2               −1/2
+                                            ∥T(t)T(s) ∥ 1      ∞ ≲Λ (1+Λ|t−s|)           .                      (8.6)
+                                                         L →L
+                 For |x−y| > C |t−s| take C large and use the same integration by parts, since the time variation
+                                0             0
+                 of each ω derivative is O(|t−s|). In the remaining region the ω-Hessian of φ(t,x,ω)−φ(s,y,ω)
+                 equals
+                                           (t − s)∂2a (s ,x,ω)+O((1+C )|J||t−s|).
+                                                   ω ± 0                      0
+                 Split first in time at x and then in space at s. The spatial error uses linearity in ω of the initial
+                 phase. The shift contributes no Hessian in the leading term. In direction e the square root has
+                 second derivative                                             2
+                                                      H[e,e]H[ω,ω]−H[e,ω] ,
+                                                             H[ω,ω]3/2
+                 uniformly positive for a unit direction perpendicular to ω. Subdivide the annulus into finitely
+                 many small convex patches with fixed such directions at their centers. On each patch the
+                 positive bound persists by uniformity. Choose |J| small after C0. For Λ|t − s| ≥ 1 the second
+                 derivative test on lines in that direction gains (Λ|t−s|)−1/2. Indeed for a real phase with second
+                                                                                 √
+                 derivative of magnitude at least A use the length bound 2/ A where the first derivative has
+                                      √
+                 magnitude at most      Aandintegrate by parts on the remaining intervals using monotonicity.
+                 Smooth amplitude bounds are uniform. The volume estimate sufÏces otherwise. This proves
+                 (8.6).
+                                                  3/2      −1/2                        −1/2         4/3         4
+                    Bound the right side by CΛ       |t − s|    . Convolution with |t|      maps L     (R) to L (R).
+                 For example, split at radius r, using dyadic inner rings to bound the inner term by Cr1/2 times
+                 the centered maximal function and Hölder outside to get Cr−1/4∥f∥          . Optimization and the
+                                                                                          4/3
+                 L4/3 maximal inequality give the claim. The latter follows from the weak (1,1) interval covering
+                 bound by applying it at level a/2 to f1           and integrating the distribution function. Thus
+                            ∗                              |f|>a/2   1            4/3           ∗        2
+                 testing TT against two functions with spatial L norms in Lt          bounds T into L and yields
+                                                                       3/4
+                                                       ∥Tf∥ 4 ∞ ≲Λ        ∥f∥ .                                 (8.7)
+                                                            L L               2
+                                                              t x
+                 These tests norm the output by continuity in space, taking finite maxima of point evaluations
+                 on a countable dense set via approximate identities and then increasing the finite sets.
+                 8.4    Projection after extension
+                 For a smooth full-space function v, the construction in Lemma 2.1 gives
+                                          ∥P E v∥     ≲N−3∥v∥ 3,∞,       N>1,                                   (8.8)
+                                             N t   ∞      3 ∑︂ W                  ∑︂ γ
+                                          ∥P E v∥     ≲N        ∥v ∥ ,       v =       ∂ v .                    (8.9)
+                                             N t   ∞        |γ|≤3  γ ∞            |γ|≤3 x γ
+                                                                  20

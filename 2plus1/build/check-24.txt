@@ -1,0 +1,57 @@
+                 Fractional endpoint obstructions                          Quasilinear waves in two space dimensions
+                 For each N > K these two norms are bounded by C(N/K)7/16 and CN−3/4 respectively, by
+                 (9.9) and the dyadic extension bound in Section 2. For any such piece v ,
+                                                                                              1
+                                               ∫︂ ∫︂      3    3/4               2
+                                                      |v | ≤ ℓ    ∥v ∥ 4 ∞∥v ∥ ∞ 2.
+                                                        1            1 L L     1 L L
+                                                I0  R2                  t x       t  x
+                               3/4 2                                 3/4 2        −17/16
+                 This gives Cℓ    e for the low projection and Cℓ       e (N/K)          for each upper piece. Sum
+                                                                           3
+                 the cube roots by the triangle inequality in spacetime L . Since the sum represents the extended
+                 derivative,                           ∫︂ ∫︂
+                                                                    3    3/4 2
+                                                        I0  D(t) |∂h| ≲ ℓ   e .                                (9.10)
+                                                                              4 ∞
+                 In particular we never sum the high first derivatives in L L .
+                                                                              t  x
+                    Combining (9.10) with (9.7) contradicts e > 0 for short enough intervals. The assumptions
+                 e ≤ 1 and small supremum of |h| hold on a short interval from equality, by the weaker slice
+                 continuity proved above, including continuity up to the edge for the field. At a supremum of
+                 agreement times both traces still agree on the open disk by continuity and interior exhaustion.
+                 Restarting with zero extensions in (9.8) proves Theorem 9.1. This is comparison against a
+                 smooth solution only.
+                 9.4    Conclusion of the main proofs
+                 Theorem 9.1 applies to each strict truncation in Section 5. Local B7/4 control entails local
+                   1                                                                       2,∞
+                 H control, contradicting (5.4). This proves the remaining assertion of Theorem 1.4. Both
+                 unselected arguments require the candidate regularity on neighborhoods of the closed comparison
+                 regions, including the bases. No approximation property has been used.
+                    If conformality fails on every interval about zero, the algebra in Section 2 gives defects
+                 arbitrarily close to zero, possibly at zero itself. By Section 4 and Theorem 1.4 this precludes
+                 either universal small-data assertion of Theorem 1.2. A single defect anywhere in I obstructs the
+                 all-data assertion. Conversely (2.4) and the linear construction of Section 2 give both positive
+                 assertions with exactly the specified ranges. For (G), failure of (1.3) on every neighborhood
+                 of zero gives a sequence of defective states tending to zero, and failure anywhere in the open
+                 ball gives the all-data obstruction. This proves Theorem 1.3. For Corollary 1.5 use part (ii) of
+                 Theorem 1.4 at each such defect and the same positive construction for the conformal direction.
+                 Testing the identity just at the origin would miss even defects flat to all orders there.
+                 10 An ordinary-order example with zero displacement
+                 For (1.6) use the original spatial coordinates (s,z). Put m = diag(−1,1,1), l = (−1,1,0),
+                 v = Dϕ = l·∂ϕ, so q = m+vl⊗l. The cubic in (1.3) at the origin on ξ = (−1,1,0) equals 8.
+                 Fix a sufÏciently small admissible gradient ball. In this model one can impose zero displacement
+                 everywhere and still obtain all three conclusions of Theorem 1.4 for arbitrarily small data.
+                    Onaplane the equation is (1−v)v +(1+v)v = 0. Set
+                                                          t           s
+                               V(v) = 1+v,         v =− λh ,            (ϕ,ϕ )|    =(0,−v ) on D ,
+                                       1−v          0      2−λh              t t=0          0         0
+                 using h from (4.1). Then V(v ) = 1 − λh. Extend only the velocity by Lemma 2.1. The
+                             7/4                  0
+                 ordinary H      norm is O(λ) by the cap calculation with f = v , and the range is small. No
+                                                                                     0
+                 normalization of the background cone is needed here. For v ≤ 0 the inverse metric of the symbol
+                      −1       −1         −1                        −1
+                 is m    −v(m l)⊗(m l)bynullity of l for m . Thus the causal velocity set is contained in
+                 the unit disk.
+                                                                  24

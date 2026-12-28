@@ -1,0 +1,56 @@
+\begin{thebibliography}{1}
+
+\bibitem{AIT}
+Albert Ai, Mihaela Ifrim, and Daniel Tataru.
+\newblock The time-like minimal surface equation in {Minkowski} space: low
+  regularity solutions, 2021.
+\newblock \href{https://arxiv.org/abs/2110.15296v2}{arXiv:2110.15296v2}.
+
+\bibitem{ACY}
+Xinliang An, Haoyang Chen, and Silu Yin.
+\newblock {$H^{11/4}(\mathbb{R}^2)$} ill-posedness for {2D} elastic wave
+  system, 2022.
+\newblock \href{https://arxiv.org/abs/2206.14012v1}{arXiv:2206.14012v1}.
+
+\bibitem{Kato}
+Tosio Kato.
+\newblock The {Cauchy} problem for quasi-linear symmetric hyperbolic systems.
+\newblock {\em Arch. Rational Mech. Anal.}, 58:181--205, 1975.
+\newblock \href{https://doi.org/10.1007/BF00280740}{doi:10.1007/BF00280740}.
+
+\bibitem{Lin94}
+Hans Lindblad.
+\newblock Counterexamples to local existence for nonlinear wave equations.
+\newblock In {\em Journ\'ees \'Equations aux d\'eriv\'ees partielles}, pages
+  1--5, 1994.
+\newblock \href{https://www.numdam.org/item/JEDP_1994____A10_0/}{Exp. X}.
+
+\bibitem{Lin98}
+Hans Lindblad.
+\newblock Counterexamples to local existence for quasilinear wave equations.
+\newblock {\em Math. Res. Lett.}, 5:605--622, 1998.
+\newblock
+  \href{https://doi.org/10.4310/MRL.1998.v5.n5.a5}{doi:10.4310/MRL.1998.v5.n5.a5}.
+
+\bibitem{Ohl}
+Gaspard Ohlmann.
+\newblock Ill-posedness of a quasilinear wave equation in two dimensions for
+  data in {$H^{7/4}$}.
+\newblock {\em Pure Appl. Anal.}, 5:507--540, 2023.
+\newblock Citations refer to
+  \href{https://arxiv.org/abs/2107.03732v2}{arXiv:2107.03732v2} (2022).
+
+\bibitem{Ohl2}
+Gaspard Ohlmann.
+\newblock On the stability of the ill-posedness of a quasi-linear wave equation
+  in two dimensions with initial data in {$H^{7/4}(\ln H^{-\beta})$}, 2024.
+\newblock \href{https://arxiv.org/abs/2407.08409v1}{arXiv:2407.08409v1}.
+
+\bibitem{ST}
+Hart~F. Smith and Daniel Tataru.
+\newblock Sharp local well-posedness results for the nonlinear wave equation.
+\newblock {\em Ann. of Math. (2)}, 162:291--366, 2005.
+\newblock
+  \href{https://doi.org/10.4007/annals.2005.162.291}{doi:10.4007/annals.2005.162.291}.
+
+\end{thebibliography}

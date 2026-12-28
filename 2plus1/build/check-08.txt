@@ -1,0 +1,53 @@
+                Fractional endpoint obstructions                       Quasilinear waves in two space dimensions
+                                                                            t
+                for (G). In particular the gradient chart in this frame is L Bρ(0), and the new time trace is
+                (G+W·∇F)(BX),with displacement F(BX). The background velocity disk has center e /2
+                                                                                2                           1
+                and radius 1/2. Its gap in support from the unit disk is |n − e1| /4. This gap would be lost by
+                normalizing the ellipsoid onto the entire unit disk.
+                   In this frame suppress hats on coefÏcients. For a state Z define the two longitudinal speeds
+                                                            1      √︂ 11
+                                                  v (Z) = c (Z)±     H (Z).
+                                                   ±
+                Use a scalar parameter a on a state curve. In (S) let Z(a) = z∗ +a. In (G) solve the smooth
+                local ODE
+                                                     t         ′
+                                       Z(0) = p¯= L p ,       Z(a)=(−v (Z(a)),1,0).
+                                                       ∗                  +         ∫︁
+                In both cases put V (a) = v+(Z(a)), k(a) = (−V (a),1,0) and Γ(a) = aV(b)db. Thus V(0) = 1,
+                                                                                     0
+                and in (G), Z(a) = p¯+(−Γ(a),a,0). Differentiation of q(Z(a))[k(a),k(a)] = 0 gives
+                                   2q(Z(0))[dt,k(0)]V′(0) = dq(Z(0))[Z′(0)](k(0),k(0)) ̸= 0.              (3.4)
+                The factor q(Z(0))[dt,k(0)] is nonzero by simplicity. In particular the speed itself parametrizes
+                the segment.
+                   Restrict to a small one-sided segment with V(a) ≤ 1. For µ = |V′(0)| shrink it so that
+                V(a)−1≤−µ|a|/2. Smoothness on the circle gives
+                                    S(Z(a),n)−1≤−1|n−e1|2− µ|a|+C|a||n−e1|≤0                              (3.5)
+                                                       4            2
+                after a further shrinking. Indeed subtract the support change at e1 and use the mixed derivative
+                bound on the remaining change. Thus the whole reference velocity set stays inside the unit disk.
+                Also S is increasing as a function of the speed parameter V for all n in a fixed neighborhood of
+                e1, since S(Z(a),e1) = V(a). We shall use this last fact near moving points of tangency.
+                3.3    Simple waves
+                Let f(y) be a smooth function on y > 0 taking values in this segment. Wherever the following
+                longitudinal map has a smooth increasing inverse, put
+                                     s = X(t,y) = y +tV(f(y)),        a(t,X(t,y)) = f(y).                 (3.6)
+                Hereafter X(t,y) denotes the first coordinate only. Then a +V (a)a = 0. For (S) use U = z +a.
+                                                                         t        s                       ∗
+                Thefirst two density fluxes are C(a)a ,V (a)C(a)a , where C = A01−VA00. The second identity
+                                                     s           s
+                is the null equation. Their divergence vanishes since the time derivative of C(a)a is ∂ (C(a)a ),
+                and the transverse flux is independent of z. For (G) take the potential         s    s       t
+                         U(t,X(t,y),z) = p¯·(t,X(t,y),z)+∫︂ y f(v)dv +t{f(y)V(f(y))−Γ(f(y))}.             (3.7)
+                                                               0
+                The label derivative of the perturbation is f(y)Xy, so its spatial and time derivatives are a in
+                the first direction, zero transversely and −Γ(a) in time. The Hessian is ask(a) ⊗ k(a), proving
+                (G). In particular the two constructions have plane perturbation traces
+                                           (︁          ′)︁    (︃∫︂ s             )︃
+                                            f,−V(f)f ,          0 f(v)dv,−Γ(f) ,                          (3.8)
+                respectively. The same formulas can be checked directly for g = diag(−1,V(u)−2,1) and
+                                   2
+                q = diag(−1,V(p ) ,1) in a frame with background speed one. In the first example the density
+                                 1
+                factor is 1/V , essential for the transport cancellation.
+                                                               8

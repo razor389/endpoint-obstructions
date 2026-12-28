@@ -1,0 +1,2076 @@
+% Build with pdflatex, bibtex, pdflatex, pdflatex.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[width=158mm,height=238mm,headheight=14pt,headsep=7mm,footskip=11mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,enumitem}
+\usepackage[final]{microtype}
+\usepackage{xcolor,fancyhdr}
+\usepackage{tikz}
+\definecolor{ink}{RGB}{22,67,85}
+\usepackage[bookmarksnumbered=true,colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,
+ pdftitle={Fractional endpoint obstructions for quasilinear waves in two space dimensions},
+ pdfauthor={}]{hyperref}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\scshape Fractional endpoint obstructions}
+\fancyhead[R]{\small\itshape Quasilinear waves in two space dimensions}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlist[enumerate]{leftmargin=*,label=\textup{(\roman*)},itemsep=3pt,topsep=4pt}
+\setlength{\parindent}{1.3em}
+\setlength{\emergencystretch}{1.6em}
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{2}
+\allowdisplaybreaks[2]
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb R}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\XX}{\mathcal X}
+\newcommand{\DD}{\mathcal D}
+\newcommand{\PA}{\mathrm{PA}}
+\newcommand{\sm}{\mathrm{sm}}
+\newcommand{\loc}{\mathrm{loc}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\diver}{\operatorname{div}}
+\newcommand{\Ext}{\mathcal E}
+\newcommand{\der}{\partial}
+\newcommand{\ds}{\partial_s}
+\newcommand{\dt}{\partial_t}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\la}{\lambda}
+\newcommand{\ang}[1]{\langle #1\rangle}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\Bes}[1]{{B^{#1}_{2,\infty}}}
+\newcommand{\eqS}{\textup{(S)}}
+\newcommand{\eqG}{\textup{(G)}}
+\newcommand{\pbar}{\bar p}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\cN}{\mathcal N}
+\newcommand{\cT}{\mathcal T}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cQ}{\mathcal Q}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\cJ}{\mathcal J}
+\newcommand{\secref}[1]{Section~\ref{#1}}
+
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries Fractional endpoint obstructions for\\[3pt]
+quasilinear waves in two space dimensions\par}
+\end{center}
+\smallskip
+\begin{abstract}
+We study two scalar Cauchy problems on $\R^{1+2}$ in ordinary
+inhomogeneous Sobolev spaces. For the covariant wave equation with
+metric depending on the field, local solvability for every sufficiently
+small $H^{7/4}\times H^{3/4}$ datum is equivalent to conformality
+of the metric family near zero. For the homogeneous coordinate
+Hessian equation with symbol depending on the gradient, solvability
+for every sufficiently small $H^{11/4}\times H^{7/4}$ datum requires
+the nonlinear null identity on a neighborhood of zero. Both assertions
+hold in the continuous solution class without a selection rule.
+We give their all-data versions. At a defective state a single
+compact datum forces the smooth lifespans of its exact spatial
+mollifications to tend to zero. Independently, on the smooth side
+of a characteristic fold, comparison forces failure of local square
+integrability of an integer derivative. The scalar comparison uses
+a localized linear wave estimate for a spatial divergence source
+and a frequency decomposition of the cubic energy error.
+\end{abstract}
+
+\section{Introduction and results}\label{sec:intro}
+
+A plane wave with a logarithmically unbounded compressive slope
+can have finite endpoint norm on a disk tangent to its singular
+line. There are two difficulties in using this observation for
+a Cauchy problem. Extending the data across the edge of the disk
+can destroy fractional regularity. Also, a longitudinal
+characteristic crossing need not be reachable by comparison with
+the plane. In our construction the first fold at each positive
+time is strictly outside the most immediate domain of comparison.
+We use the interior of that domain to measure fractional growth,
+and a second family of disks to approach the fold.
+
+\subsection{Two equations and the solution conventions}
+
+Write $x^0=t$, $x=(x^1,x^2)\in\R^2$, with spacetime indices
+$a,b,c=0,1,2$ and spatial indices $i,j=1,2$. Repeated indices
+are summed. All Lorentz forms have signature $(-++)$ and the time
+slices are spacelike. The time vector can be spacelike as well.
+All changes of frame below keep $t$ fixed.
+
+For a smooth family of metrics $g(z)$ on an open interval
+$I\ni0$, set $q=g^{-1}$ and $A^{ab}=\sqrt{|\det g|}\,q^{ab}$.
+Assume $q^{00}<0$. Our first equation, interpreted in distributions, is
+\begin{equation}
+         \der_a\big(A^{ab}(u)\der_bu\big)=0,\qquad u\in I .
+         \tag{S}\label{eq:scalar}
+\end{equation}
+For the second, $q^{ab}(p)$ is a smooth symmetric Lorentz symbol
+on a neighborhood of the closed Euclidean covector ball
+$\overline{B_\rho(0)}$, with $q^{00}<0$ there. We consider
+\begin{equation}
+       q^{ab}(\der\phi)\der_{ab}\phi=0,\qquad
+       p=\der\phi=(\phi_t,\nabla\phi)\in B_\rho(0).
+       \tag{G}\label{eq:gradient}
+\end{equation}
+Here $\der_{ab}$ is the coordinate Hessian. The weak convention is
+\begin{equation}\label{eq:solved}
+       \phi_{tt}=-(q^{00}(p))^{-1}
+            (2q^{0i}(p)\phi_{ti}+q^{ij}(p)\phi_{ij})
+                   \quad\text{in }\DD'.
+\end{equation}
+There is no volume form in \eqref{eq:solved}.
+
+Write $\HH^r=H^r(\R^2)\times H^{r-1}(\R^2)$ and
+\[
+     \XX^r_T=C([0,T];H^r(\R^2))\cap C^1([0,T];H^{r-1}(\R^2)).
+\]
+We use the sum norm for pairs and the Fourier weight
+$\ang{\xi}^r=(1+|\xi|^2)^{r/2}$ for $H^r$. We take compactly
+supported data $(F,G)\in\HH^r$, with $r=7/4$ for \eqS\ and
+$r=11/4$ for \eqG. They are admissible if the range of $F$
+lies compactly in $I$, respectively if $(G,\nabla F)$ takes
+values in $B_\rho(0)$. A \emph{continuous solution} belongs
+to $\XX^r_T$, has those two traces, obeys the indicated range
+constraint and solves the indicated equation. The products are
+justified in \secref{sec:tools}. Local solvability allows $T>0$
+to depend on the datum.
+
+\begin{definition}[Selection]\label{def:selection}
+Fix any nonnegative $\eta\in C^\infty_c(\R^2)$ of integral one
+and put $\eta_\eps(x)=\eps^{-2}\eta(x/\eps)$. A distribution $U$
+on $(0,T)\times\R^2$ has $\PA_r(F,G)$ if for each $0<\tau<T$
+there are $\eps_j\downarrow0$ and smooth admissible solutions
+on $[0,\tau]\times\R^2$ with data
+\begin{equation}\label{eq:exact}
+                     (\eta_{\eps_j}*F,\eta_{\eps_j}*G)
+\end{equation}
+converging to $U$ in $\DD'((0,\tau)\times\R^2)$.
+The sequence can depend on $\tau$. There is no bound on the
+approximants. A \emph{proper solution} is a continuous solution
+with this property.
+\end{definition}
+
+\subsection{Statements}
+
+\begin{theorem}[Field-dependent metric]\label{thm:S}
+For \eqS\ the following are equivalent at $r=7/4$.
+\begin{enumerate}
+\item Every sufficiently small admissible datum has a continuous
+local solution.
+\item Every sufficiently small admissible datum has a proper
+local solution.
+\item There is an open interval about zero on which
+$g(z)=\theta(z)g(0)$ with $\theta>0$.
+\end{enumerate}
+The equivalence also holds with all admissible data in
+\textup{(i)} and \textup{(ii)} and the entire interval $I$
+in \textup{(iii)}. On a conformal interval containing zero,
+for initial range compactly inside it, one has local uniqueness
+in the continuous class, continuous dependence and convergence
+in $\XX^{7/4}_T$ of the smooth solutions for all sufficiently
+fine convolutions on a common interval.
+\end{theorem}
+
+\begin{theorem}[Gradient-dependent symbol]\label{thm:G}
+For \eqG\ at $r=11/4$, if every sufficiently small admissible
+datum has a continuous local solution, then on some neighborhood
+of zero
+\begin{equation}\label{eq:null}
+      dq(p)[\xi](\xi,\xi)
+       =\der_{p_c}q^{ab}(p)\xi_a\xi_b\xi_c=0
+          \quad\text{whenever } q^{ab}(p)\xi_a\xi_b=0 .
+\end{equation}
+Solvability for every admissible datum requires \eqref{eq:null}
+throughout $B_\rho(0)$. The latter identity extends to the
+sphere by continuity, keeping the spatial covector fixed and
+following either simple characteristic root. Both implications
+hold also with proper solutions. We make no sufficiency assertion for \eqG.
+\end{theorem}
+
+Smallness always means a bound by a fixed positive constant
+on the $\HH^r$ norm, without fixing the support. A state is
+\emph{defective} if for a nonzero characteristic covector $\xi$
+at that state,
+\begin{equation}\label{eq:defect}
+             q'(z)(\xi,\xi)\ne0\quad\text{in \eqS},\qquad
+        dq(p)[\xi](\xi,\xi)\ne0\quad\text{in \eqG},
+\end{equation}
+respectively. In \eqS\ one can equivalently test $A'$.
+For a fixed datum write $T_{\sm}(\eps)$ for the supremum of
+times of smooth admissible full-space existence with its two
+traces convolved at scale $\eps$.
+
+\begin{theorem}[One datum at a defective state]\label{thm:one}
+Fix a defective admissible state and a witnessing covector.
+For each $0<\alpha<1/2$ and all sufficiently small $\la>0$
+there is an admissible datum at the ordinary order above
+with the following properties.
+\begin{enumerate}
+\item There is no continuous solution on any positive interval,
+even without selection.
+\item For every kernel in Definition~\ref{def:selection} the same datum satisfies
+\begin{equation}\label{eq:lifespan}
+       \limsup_{\eps\downarrow0}
+       \la\,(\log(1/\eps))^\alpha T_{\sm}(\eps)\le 1 .
+\end{equation}
+In particular no distribution has $\PA_r(F,G)$.
+\item Consider more generally any sequence of smooth admissible solutions
+on a common slab $[0,\tau]\times\R^2$, $\tau>0$, whose two traces
+converge in $C^\infty_{\loc}(D_0)$ to the constructed traces,
+where $D_0=B((1,0),1)$ in the comparison frame
+\eqref{eq:frame}. Any distributional
+limit on the open slab fails to belong even to
+$L^1_{\loc,t}H^{\lfloor r\rfloor}_{\loc,x}$ there.
+On each sufficiently small positive slice the $L^2$ norms
+on a fixed ball of the longitudinal spatial derivative of order
+$\lfloor r\rfloor$ of the smooth solutions tend to infinity.
+There is also a fractional lower bound
+\eqref{eq:forced} on a smaller region, independent of the fold argument.
+\end{enumerate}
+For defective states tending to zero one can take data tending
+to zero in $\HH^r$ with support in a common ball.
+The parameter $\la$ is the amplitude of the speed defect in
+\eqref{eq:profile}. No lower lifespan estimate is asserted.
+\end{theorem}
+
+Part \textup{(iii)} is conditional. By interior smooth convergence
+of convolutions it alone excludes a selected limit bounded
+in $L^\infty_t H^r_x$, without any uniform control of the
+approximants. Part \textup{(ii)} independently prevents the
+required common slab for \eqref{eq:exact}. We also exclude some
+larger unselected classes, specified in
+Theorems~\ref{thm:gradcompare} and \ref{thm:scalarcompare}.
+All local regularity up to a base in those statements includes
+a neighborhood in space of the closed regions being compared.
+
+\begin{corollary}\label{cor:selection}
+For either data quantifier, replace proper solvability by the
+existence for each datum of some distribution with $\PA_r$,
+even without prescribing a bound or requiring the equation for
+the limit. The equivalence with conformality in
+Theorem~\ref{thm:S} and the necessity in Theorem~\ref{thm:G}
+still hold.
+\end{corollary}
+
+\subsection{Relation to previous work}
+
+Lindblad's counterexamples \cite{Lin94,Lin98} motivate the use of
+localized one-dimensional solutions. In particular,
+\cite[Definition 0.1, Theorem 0.2 and Remark 0.3]{Lin94} uses
+weak limits with mollified data in three space dimensions and
+discusses a separate smooth sequence. Definition~\ref{def:selection}
+specifies the kernel, intervals and topology here.
+Smith and Tataru \cite[Definition 1.1 and Theorem 1.2]{ST}
+prove local well-posedness in two space dimensions for $s>7/4$
+for their field-dependent equation with a quadratic derivative
+source, under their normalization and coefficient hypotheses.
+Their definition includes spacetime derivative control.
+For \eqG, condition \eqref{eq:null} is the gradient-only case
+of the nonlinear null condition in
+\cite[Definition 1.2, (1.18)]{AIT}.
+
+A close model is Ohlmann's equation
+\begin{equation}\label{eq:ohl}
+   (\dt^2-\Delta)\phi=(D\phi)D^2\phi,\qquad D=\der_1-\dt .
+\end{equation}
+We refer to the version of \cite{Ohl} specified in the bibliography.
+Equations (12)--(13) and (21)--(25) there give the model
+and the planar transport of $D\phi$. Theorem 1.4 concerns
+compact arbitrarily small data for the potential and velocity
+at homogeneous orders $11/4,7/4$ with logarithmic modification
+$\beta>1/2$. In the notation of (31) there the weight on
+the Fourier transform at order $s$ is
+\[
+               |\xi|^s(1+|\log|\xi||)^{-\beta}.
+\]
+Ordinary $H^s$ controls this norm. In the other direction,
+for compact $L^1$ data the low frequencies are harmless
+and the weight gives $H^{s-\delta}$ for every small
+$\delta>0$. The weight alone gives no ordinary $H^s$ bound.
+For example take a smooth compact bump $\zeta$ of nonzero
+integral times $\sum_{j\ge1}2^{-js}\cos(2^j x^1)$ at either
+of these positive orders. In each dyadic annulus of radius
+$2^k$ the unweighted Fourier $L^2$ norm is $O(2^{-ks})$,
+since the nonadjacent translates of $\widehat\zeta$ have rapid
+decay there. On disjoint fixed small balls about $2^k e_1$
+the term at $k$ gives a matching lower bound for large $k$,
+again by rapid decay of the other terms. Thus the logarithmic
+weight gives a convergent squared sum for $\beta>1/2$ whereas
+the ordinary sum diverges.
+The theorem excludes what it calls proper solutions continuous
+in the indicated pair of weighted spaces, and also such solutions
+at homogeneous orders $11/4-\delta,7/4-\delta$ for small
+$\delta>0$. The latter conclusion keeps the same data hypothesis.
+The discussion preceding Theorem 1.4 raises precisely the
+domain-of-dependence issue for ordinary data. See also
+the transverse cutoff (45), Theorem 8.1 and Appendix A there.
+Here we extend across the boundary of a circular cap and vary
+the comparison domains after the extension has been fixed.
+The sequel \cite[Theorem 1.3]{Ohl2} recalls the weighted result.
+Its Theorem 4.2 concerns the modified problem (64) with a source
+and a family of regularized profiles, with breakdown times
+tending to zero in (69)--(70). We do not identify the
+solution terminology in these works with
+Definition~\ref{def:selection}.
+
+There is an ordinary-order precedent for a scalar equation.
+An, Chen and Yin \cite[Theorem 1.1]{ACY} construct a family of
+smooth compact data for their elastic system under (1.10) with vanishing
+homogeneous $11/4,7/4$ norms, shrinking smooth lifespans
+and local $H^2$ breakdown at shock formation. Their Remark 1.1
+explicitly points out the scalar application
+$\phi_{tt}-\Delta\phi=\der_1((\der_1\phi)^2)$.
+A family of this kind alone does not prescribe the two convolutions
+of one datum or decide existence without selection. We focus on
+these questions for arbitrary defects \eqref{eq:defect}.
+In \secref{sec:example} we give a zero-displacement application
+to \eqref{eq:ohl}.
+
+\subsection{Proof strategy}
+
+The characteristic geometry is common to the two equations.
+We place a background velocity ellipsoid in a disk internally
+tangent at one point. Compression then changes the support
+function in the favorable direction near tangency.
+In \secref{sec:cap} we estimate the initial disk norm and an
+evolved pair integral. The integration in transverse differences
+sees a much smaller length than the transverse section.
+In \secref{sec:fold} a family of translating disks reaches a
+whole one-sided strip adjoining the fold at every small positive
+time. For the exact mollifications, \secref{sec:life} follows
+a disk moved by the actual smooth solution. Two transported
+variables control its side even though convolution disrupts
+the plane's simple-wave relation.
+
+For unselected solutions the main issue is local agreement with a
+smooth reference. In \secref{sec:gcomp} a cubic correction to the
+gradient energy exploits symmetry of the Hessian. For the field
+problem we use two forms of the difference equation. One gives
+an energy error cubic in first derivatives. The other puts a
+spatial divergence on the right of a smooth linear equation.
+Sections~\ref{sec:linear}--\ref{sec:scomp} combine the two
+to control the cubic integral without summing a critical
+derivative estimate over all frequencies.
+
+\section{Slice estimates and the conformal case}\label{sec:tools}
+
+\subsection{Spatial extension with a transpose condition}
+
+For an open disk $D$ use the intrinsic squared norm at order
+$k+\sigma$, $k\ge0$ integral and $0<\sigma<1$, given by the
+sum of the squared $L^2$ norms of derivatives through order $k$
+and, for $W$ each derivative of order $k$, the quantities
+\begin{equation}\label{eq:diff}
+ [W]^2_{\sigma,D}=\int_D\int_D
+                \frac{|W(x)-W(y)|^2}{|x-y|^{2+2\sigma}}\,dx\,dy .
+\end{equation}
+On the plane Plancherel on differences, followed by scaling and
+rotation of the translation variable, gives the multiplier
+$C_\sigma|\xi|^{2\sigma}$ in the squared seminorm.
+Consequently the intrinsic norm is bounded by a constant times
+the norm of \emph{every} full-space extension, hence by a
+constant times the restriction norm (the infimum).
+This direction needs no regularity or size hypothesis on $D$.
+
+\begin{lemma}\label{lem:extension}
+For disks of radii in a fixed compact subinterval of $(0,\infty)$
+one can choose a single rule $\Ext_D$ of compact spatial extension
+bounded uniformly from intrinsic to full-space norms of orders
+$k+\sigma$ for $0\le k\le2$, at each fixed $0<\sigma<1$.
+It also acts boundedly in $L^2,H^1,H^2,W^{3,\infty}$.
+The transpose with respect to Lebesgue measure maps $H^1(\R^2)$
+to $H^1_0(D)$, and its zero extension maps $W^{3,1}(\R^2)$
+boundedly into itself. Consequently $\Ext_D$ extends restrictions
+of $H^{-1}(\R^2)$ distributions with a bound by the restriction norm.
+\end{lemma}
+
+\begin{proof}
+Translate and scale a construction for the unit disk. Use
+a smooth partition, interior patches and smooth boundary charts
+flattening the disk to $y_2>0$, with all cutoffs supported away
+from extraneous faces. On the half-plane set the extension for
+$y_2<0$ equal to
+\begin{equation}\label{eq:reflection}
+    \sum_{j=1}^7 c_j w(y_1,-j y_2),\qquad
+                   \sum_{j=1}^7 c_j(-j)^l=1\quad(-3\le l\le3).
+\end{equation}
+Rescaling columns gives an invertible Vandermonde system.
+Localize before reflection and multiply by a smooth chart cutoff
+afterwards, equal to one where needed on the original side.
+Matching through order two gives the weak derivatives through
+order three without surface terms, by the one-dimensional trace
+on normal lines. For $l$ normal derivatives the reflected coefficients
+still sum to one. Each cross-boundary difference is therefore a sum
+of differences on the original side. The distance from an interior
+point to $(y_1,-j y_2)$ is at most $j$ times its distance to the
+exterior point $y$. Substitution in \eqref{eq:diff} gives the
+required upper bound. For two reflected points substitute both
+variables in each summand. The integer estimates follow by change
+of variables.
+
+In a chart the top differences use the two Jacobians and
+bi-Lipschitz distance comparison. Multiplication by a smooth
+cutoff uses a difference bounded by $C\min(1,|x-y|)$.
+Lower derivatives have their order-$\sigma$ differences controlled
+by $H^1$ on the disk or half-box. Indeed for a displacement $h$
+integrate the gradient on segments, then use translation to bound
+the integrated squared difference by $|h|^2\norm{\nabla w}_2^2$
+on a convex set. Zero extension at a face separated from the
+support costs only an additional $L^2$ bound for each derivative.
+These facts justify the patching, including the separate $L^2$ bound.
+
+In flat coordinates the uncut transpose on $y_2>0$ is
+\[
+       a(y)+\sum_j (c_j/j)a(y_1,-y_2/j).
+\]
+Its normal jets of orders $l=0,1,2$ vanish at the face since
+$1+\sum_j(c_j/j)(-1/j)^l=0$. Output cutoffs and Jacobians
+multiply $a$ before transposition, input factors multiply the
+result afterwards. The vanishing persists. Thus zero extension
+of the transpose preserves the $W^{3,1}$ bound, and the order
+one Hilbert space assertion follows by the same argument and
+density. Pairing with this transpose defines the extension at
+order $-1$. Two full-space representatives agreeing in $D$ give
+the same answer by approximation of the transposed test by
+compact interior tests in $H^1$. For functions this agrees with
+the original construction.
+\end{proof}
+
+We choose these operators by translating and dilating fixed
+charts, with support in a fixed enlargement of each disk.
+Write $P_N$, $N=1,2,4,\ldots$, for a smooth inhomogeneous spatial
+dyadic partition (the bottom piece is a ball). Put
+$\norm v_{\Bes a}=\sup_N N^a\norm{P_Nv}_2$. Time bounds
+on such norms are understood for measurable distribution-valued
+fields using the countable supremum.
+An operator bounded on full $L^2$ and $H^k$, $k=1$ or $2$,
+is bounded on $\Bes a$ for $0<a<k$. In fact its output at $N$
+on input at $M$ costs $C\min(1,(M/N)^k)$ times the input $L^2$
+norm, and the two geometric sums converge. This applies to
+restriction followed by $\Ext_D$. Local dyadic bounds below
+are on full-space fields after smooth spatial cutoffs.
+
+\subsection{Products, ranges and the conformal case}
+
+Fourier Cauchy--Schwarz gives $H^a\subset C_0$ for $a>1$,
+and Hausdorff--Young gives $H^\sigma\subset L^4$ for $\sigma>1/2$.
+For $1/2<\sigma<1$,
+\begin{equation}\label{eq:prod}
+ \norm{mw}_{H^\sigma}\lesssim_\sigma
+    (\norm m_\infty+\norm{\nabla m}_4)\norm w_{H^\sigma}.
+\end{equation}
+In the translation formula for \eqref{eq:diff}, the difference
+falling on $m$ costs $|h|\norm{\nabla m}_4\norm w_4$ in $L^2$
+for $|h|\le1$, and $2\norm m_\infty\norm w_2$ otherwise.
+The difference falling on $w$ is immediate. Thus smooth
+functions of an $H^{1+\sigma}$ state in a compact chart are
+continuous multipliers as in \eqref{eq:prod}. Subtracting
+the constant part they depend continuously in $H^{1+\sigma}$,
+by differentiating once and using \eqref{eq:prod}. Time
+differentiation into $H^\sigma$ follows from the integral mean
+value formula, when the state is $C H^{1+\sigma}\cap C^1 H^\sigma$.
+Use smooth extensions of the coefficient functions off compact
+state ranges. In the continuous classes compact margins follow
+locally in time by continuity into $C_0$. In particular the
+flux of \eqS\ is continuous in $H^{3/4}$, and
+\eqref{eq:solved} gives $\phi_{tt}\in C H^{3/4}$.
+
+For a symmetric form $B$ vanishing on the null cone of $q$,
+reduce $q$ algebraically to $\diag(-1,1,1)$ and test $B$
+on $(1,\pm n)$ for all unit $n$. Its mixed entries vanish
+and the spatial form is constant on the circle, equal to
+$-B^{00}$. Hence $B$ is proportional to $q$. If \eqS\ has
+no defect on an interval through zero, then $q'=\gamma q$
+there, where $\gamma=(q^{00})'/q^{00}$. Integration gives
+$g(z)=\theta(z)g(0)$ with $\theta>0$.
+
+Conversely, on such an interval the three-dimensional
+determinant gives
+\begin{equation}\label{eq:chart}
+     \det g=\theta^3\det g(0),\qquad A=\sqrt\theta\,A(0),
+     \qquad \Psi(z)=\int_0^z\sqrt{\theta(v)}\,dv .
+\end{equation}
+The weak equation becomes $q(0)^{ab}\der_{ab}w=0$ for
+$w=\Psi(u)$, in both directions by the chain rules.
+For any of our symbols set
+\begin{equation}\label{eq:schur}
+ c^i=q^{0i}/q^{00},\qquad H^{ij}=c^i c^j-q^{ij}/q^{00},
+ \qquad Q=q/(-q^{00}).
+\end{equation}
+The Schur complement $H$ is positive and
+$Q[(\tau,\xi),(\tau,\xi)]=-(\tau+c\cdot\xi)^2+H[\xi,\xi]$,
+where square brackets denote contraction. In coordinates
+$x=c(0)t+X$ the constant wave has Fourier multipliers
+$\cos(t\mu),\sin(t\mu)/\mu$, $\mu^2=H(0)[\xi,\xi]$,
+with quotient $t$ at zero. Add $c(0)\cdot\nabla w(0)$
+to the initial velocity in this frame. The multipliers
+give continuous evolution in $\HH^{7/4}$ on bounded intervals
+and uniqueness by the frequency-localized ODE.
+
+Use the linear data $(\Psi(F),\Psi'(F)G)$ and the same
+formula applied to the two convolutions in \eqref{eq:exact}.
+The latter data converge in $\HH^{7/4}$ by \eqref{eq:prod}.
+The linear solutions stay in a common compact subinterval of
+the image chart on some common time interval, by the initial
+margin and continuity into the uniform norm. Inverting $\Psi$
+gives exactly the required smooth approximations and convergence
+in $\XX^{7/4}_T$. This argument works on a neighborhood of the
+datum and proves local uniqueness and continuous dependence.
+In particular another continuous solution cannot exit the
+chart earlier while the constructed one stays in a compact
+subinterval, by equality up to any proposed first exit.
+It suffices to make the norm small when the conformal interval
+is only a neighborhood of zero.
+
+\section{Normalizing a defective characteristic}\label{sec:geometry}
+
+\subsection{The cone and its energy flux}
+
+Inverting \eqref{eq:schur} shows that the future causal velocities
+with time component one form
+\[
+           \cB=c+H^{1/2}\overline{B_1},\qquad
+           S(n)=c\cdot n+\sqrt{H[n,n]},\quad |n|=1 ,
+\]
+where $S$ is the support function of $\cB$. For smooth variable
+coefficients put $T=(1,c)$, $Tv=v_t+c\cdot\nabla v$,
+and set
+\begin{equation}\label{eq:current}
+ J^a=T^a\big(Q[\der v,\der v]+v^2\big)/2
+                       -(Tv)Q^{ab}\der_bv.
+\end{equation}
+Then $J^0=((Tv)^2+H[\nabla v,\nabla v]+v^2)/2$,
+$J^x=cJ^0-(Tv)H\nabla v$. On compact hyperbolic ranges
+$J^0\asymp |\der v|^2+v^2$. At the side of a disk of center
+$C(t)$ and radius $r_d(t)$, use the \emph{inward} spatial unit
+normal $n$. The outward spacetime conormal, normalized in space,
+and the corresponding flux satisfy
+\begin{equation}\label{eq:side}
+   \nu=(n\cdot\dot C-\dot r_d,-n),\qquad
+              \nu_aJ^a\ge(\nu_0-S(n))J^0.
+\end{equation}
+This follows by Cauchy in $H$. In particular one must test the
+support in the inward direction. Differentiating \eqref{eq:current}
+cancels the Hessians except for $-(Tv)Q^{ab}v_{ab}$.
+The other terms are bounded by $C(1+|\der Q|)J^0$
+on compact coefficient sets. We call the side strict if
+$\nu_0-S(n)$ has a positive lower bound.
+
+We recall why the smooth local Cauchy theory applies here.
+For $v=U_t$, $z_i=U_i$ write, with the appropriate state,
+\begin{align*}
+       U_t&=v,\\
+       v_t+2c^i\der_i v+(c^ic^j-H^{ij})\der_i z_j&=B,\\
+       (z_i)_t+c^j(\der_j z_i-\der_i z_j)-\der_i v&=0 .
+\end{align*}
+Here $B=-(A^{ab})'(U)U_aU_b/A^{00}(U)$ for \eqS\ and
+$B=0$ for \eqG, with $U_a$ replaced by the first-order variables.
+At frozen principal level the change $w=v+c^iz_i$ gives
+$Tw-H^{ij}\der_i z_j$, $Tz_i-\der_i w$.
+Thus $U^2+w^2+H[z,z]$ symmetrizes the system. The spatial
+curl of $z$ solves a homogeneous transport equation with
+zeroth order terms, by taking the exterior derivative.
+It vanishes for compatible data, hence $z=\nabla U$ persists.
+The classical smooth symmetric hyperbolic Cauchy theorem
+(see \cite{Kato}) gives positive existence time for each
+smooth compact datum with a strict range margin. For its
+application one can smoothly cut off the coefficients outside
+a neighborhood of the compact state set, extending $c,H$
+by interpolation with $0,\mathrm{Id}$, and use continuity
+of the solution to stay in that neighborhood. No uniform
+time with respect to regularization is used.
+
+\subsection{An internally tangent velocity disk}
+
+Fix a defect \eqref{eq:defect} at $z_*$ or $p_*$, and mark
+background values by a star. The spatial part of the witnessing
+covector is nonzero. Choose its overall sign so that
+$\xi_0+c_*\cdot\xi_x=-\sqrt{H_*[\xi_x,\xi_x]}$.
+Choose $M=H_*^{1/2}O$ with $O$ orthogonal and
+$M^t\xi_x=a_*e_1$, $a_*>0$, $e_1=(1,0)$. Make the change
+\begin{equation}\label{eq:frame}
+ x=W t+B X,\quad X=(s,z),\qquad
+ W=c_*-Me_1,\quad B=2M,\quad
+ \cL=\begin{pmatrix}1&0\\ W&B\end{pmatrix}.
+\end{equation}
+The symbol is now $\widehat q=\cL^{-1}q\cL^{-t}$, evaluated
+in \eqG\ at $p=\cL^{-t}\widehat p$. The density in \eqS\
+is $|\det\cL|\cL^{-1}A\cL^{-t}$. Both defect contractions
+transform by the chain rule and the covector becomes
+$2a_*(-1,1,0)$. In the continuous classes the transformations
+are valid distributionally, by linear pullback in divergence
+form for \eqS\ and the almost everywhere Hessian identity for
+\eqG. In particular the gradient chart in this frame is
+$\cL^t B_\rho(0)$, and the new time trace is
+$(G+W\cdot\nabla F)(B X)$, with displacement $F(B X)$.
+The background velocity disk has center
+$e_1/2$ and radius $1/2$. Its gap in support from the unit
+disk is $|n-e_1|^2/4$. This gap would be lost by normalizing
+the ellipsoid onto the entire unit disk.
+
+In this frame suppress hats on coefficients. For a state $Z$
+define the two longitudinal speeds
+\[
+           v_\pm(Z)=c^1(Z)\pm\sqrt{H^{11}(Z)} .
+\]
+Use a scalar parameter $a$ on a state curve. In \eqS\ let
+$Z(a)=z_*+a$. In \eqG\ solve the smooth local ODE
+\[
+        Z(0)=\pbar=\cL^t p_*,\qquad Z'(a)=(-v_+(Z(a)),1,0).
+\]
+In both cases put $V(a)=v_+(Z(a))$,
+$k(a)=(-V(a),1,0)$ and $\Gamma(a)=\int_0^a V(b)\,db$.
+Thus $V(0)=1$, and in \eqG,
+$Z(a)=\pbar+(-\Gamma(a),a,0)$. Differentiation of
+$q(Z(a))[k(a),k(a)]=0$ gives
+\begin{equation}\label{eq:nondeg}
+ 2q(Z(0))[dt,k(0)] V'(0)
+               =dq(Z(0))[Z'(0)](k(0),k(0))\ne0 .
+\end{equation}
+The factor $q(Z(0))[dt,k(0)]$ is nonzero by simplicity.
+In particular the speed itself parametrizes the segment.
+
+Restrict to a small one-sided segment with $V(a)\le1$.
+For $\mu=|V'(0)|$ shrink it so that $V(a)-1\le-\mu|a|/2$.
+Smoothness on the circle gives
+\begin{equation}\label{eq:enclose}
+ S(Z(a),n)-1
+       \le-\tfrac14|n-e_1|^2-\tfrac{\mu}{2}|a|
+                     +C|a|\,|n-e_1|\le0
+\end{equation}
+after a further shrinking. Indeed subtract the support change
+at $e_1$ and use the mixed derivative bound on the remaining
+change. Thus the \emph{whole} reference velocity set stays
+inside the unit disk. Also $S$ is increasing as a function
+of the speed parameter $V$ for all $n$ in a fixed neighborhood
+of $e_1$, since $S(Z(a),e_1)=V(a)$. We shall use this last
+fact near moving points of tangency.
+
+\subsection{Simple waves}
+
+Let $f(y)$ be a smooth function on $y>0$ taking values
+in this segment. Wherever the following longitudinal map
+has a smooth increasing inverse, put
+\begin{equation}\label{eq:map}
+    s=X(t,y)=y+t V(f(y)),\qquad a(t,X(t,y))=f(y).
+\end{equation}
+Hereafter $X(t,y)$ denotes the first coordinate only.
+Then $a_t+V(a)a_s=0$. For \eqS\ use $U=z_*+a$.
+The first two density fluxes are $C(a)a_s,V(a)C(a)a_s$,
+where $C=A^{01}-VA^{00}$. The second identity is the
+null equation. Their divergence vanishes since the time
+derivative of $C(a)a_s$ is $\ds(C(a)a_t)$, and the transverse
+flux is independent of $z$. For \eqG\ take the potential
+\begin{equation}\label{eq:potential}
+ U(t,X(t,y),z)
+     =\pbar\cdot(t,X(t,y),z)+
+      \int_0^y f(v)\,dv+t\{f(y)V(f(y))-\Gamma(f(y))\}.
+\end{equation}
+The label derivative of the perturbation is $f(y)X_y$,
+so its spatial and time derivatives are $a$ in the first
+direction, zero transversely and $-\Gamma(a)$ in time.
+The Hessian is $a_s k(a)\otimes k(a)$, proving \eqG.
+In particular the two constructions have plane perturbation
+traces
+\begin{equation}\label{eq:traces}
+     \big(f,-V(f)f'\big),\qquad
+     \left(\int_0^s f(v)\,dv,-\Gamma(f)\right),
+\end{equation}
+respectively. The same formulas can be checked directly for
+$g=\diag(-1,V(u)^{-2},1)$ and
+$q=\diag(-1,V(p_1)^2,1)$ in a frame with background speed one.
+In the first example the density factor is $1/V$, essential
+for the transport cancellation.
+
+
+\section{Ordinary fractional norms on a tangent disk}\label{sec:cap}
+
+Put $D_t=B((1,0),1-t)$, $0\le t\le 1/2$. Write $x=s-t$
+in this section only. For $R=1-t$ the transverse section at $x$
+has half-width $\sqrt{x(2R-x)}$. Let $W=W(x)$ be locally
+absolutely continuous on $(0,2R)$.
+
+\begin{lemma}\label{lem:cap}
+For $1/2<\sigma<1$ one has
+\[
+       [W]^2_{\sigma,D_t}\lesssim_\sigma
+         \int_0^{2R} v^{5/2-2\sigma}|W'(v)|^2\,dv .
+\]
+For $0<x<x_0$ sufficiently small and $2x<u<3x$ the
+kernel after integration in both transverse variables is
+bounded below by $c_\sigma\sqrt{x}\,x^{-1-2\sigma}$.
+\end{lemma}
+
+\begin{proof}
+For $u>x$ put $d=u-x$. Integrate the transverse difference
+over the whole line and the first transverse coordinate over
+its section. This gives a kernel at most
+$C_\sigma\sqrt{x}\,d^{-1-2\sigma}$. In the indicated lower
+bound use $|z|<c\sqrt x$, $|z'-z|<cx$ with $c$ small.
+Both points lie inside their sections and their distance
+is comparable to $x$.
+
+For $d<x$ use $|W(u)-W(x)|^2\le d\int_x^{x+d}|W'|^2$.
+At fixed differentiation point $v$ one has $x\sim v$ and
+the possible $x$ at fixed $d$ occupy length at most $d$.
+This gives the weight
+$C\sqrt v\int_0^v d^{1-2\sigma}\,dd$.
+For $u\ge2x$ use instead
+\[
+   |W(u)-W(x)|^2\le\log(u/x)\int_x^u v |W'(v)|^2\,dv .
+\]
+At $v$ the weight is bounded by
+\[
+ C v\int_0^v\sqrt x\int_v^\infty
+              u^{-1-2\sigma}\log(u/x)\,du\,dx
+           \lesssim_\sigma v^{5/2-2\sigma}.
+\]
+This second integration retains cancellation between scales.
+\end{proof}
+
+\subsection{The initial traces}
+
+Take a nonincreasing smooth cutoff $\chi$ equal to one through
+$1/4$ and zero from $1/2$ on, $K>4$, and $\alpha>0$. On $y>0$ set
+\begin{equation}\label{eq:profile}
+ \ell(y)=\log(K/y),\quad b(y)=\chi(y)\ell(y)^\alpha,\quad
+ h(y)=\int_0^y b(v)\,dv,\qquad V(f(y))=1-\la h(y),
+\end{equation}
+interpreting $b$ as zero off the cutoff support. For $\la>0$
+small this specifies $f$ uniquely on the segment chosen in
+\secref{sec:geometry}, and $f(0)=0$ by continuity.
+The highest spatial derivatives needed in the two pairs
+\eqref{eq:traces}, in the order displacement, velocity, are
+\[
+                W=\la P(f)b,\qquad
+             P=-1/V'\quad\text{or}\quad P=V/V',
+\]
+where for \eqS\ the velocity itself is used. Both $P(0)$
+are nonzero. All lower terms and the weighted $L^2$ norm
+of $W$ cost $O(\la)$, with constants allowed to depend
+on the defect. Near zero
+\[
+ W'=-\la\alpha P(f)\ell^{\alpha-1}/y+O(\la^2\ell^{2\alpha}).
+\]
+Thus for $\sigma=3/4$ the only borderline upper integral
+in Lemma~\ref{lem:cap} is
+$\la^2\int_0^{1/4}\ell^{2\alpha-2}\,dy/y$.
+For the reverse estimate the leading derivative has fixed
+sign and dominates uniformly on $[x,3x]$ for $x$ small.
+Use the lower kernel in the lemma and
+$|W(u)-W(x)|\gtrsim\la\ell(x)^{\alpha-1}$ there for $2x<u<3x$.
+This gives the same integral near zero. Hence for positive
+$\alpha$ the intrinsic ordinary endpoint norms of the traces
+are finite exactly when $\alpha<1/2$, and then are $O(\la)$.
+Throughout the rest of the paper $0<\alpha<1/2$.
+
+\begin{remark}[Cost of a direct transverse cutoff]
+To see the role of extension, consider near $y=0$ the function
+$h(y)\psi(z/w(y))$ with $w(y)=\sqrt y\,\ell(y)^{-d}$,
+$d\ge0$, and $\psi$ smooth compactly supported, equal to one near
+zero. Its ordinary squared $H^{7/4}$ norm is bounded below by
+\[
+                 c\int_0^{y_0}\ell(y)^{2\alpha-d}\,\frac{dy}{y}.
+\]
+Indeed take $z/w(y)$ in a fixed short positive interval in the
+plateau. Choose fixed $\theta>0$ small, take
+$\theta y<y'<2\theta y$ and $|z'-z|<cy$. Since
+$w(y')/w(y)\le\sqrt{2\theta}$ and $y/w(y)\to0$, the second
+point lies outside the support in the transverse variable.
+The longitudinal derivatives differ by $\ell(y)^\alpha$.
+The measure in $z,y',z'$ is comparable to $w(y)y^2$, and
+the kernel is comparable to $y^{-7/2}$. This proves the bound.
+Even with $d=0$ and a plateau wide enough to cover the disk
+near the tip, this particular continuation fails. The intrinsic
+norm allows the derivative to continue across the boundary.
+\end{remark}
+
+\subsection{Compact data in the original coordinates}
+
+Apply Lemma~\ref{lem:extension} on $D_0$ separately to the two
+perturbations in \eqref{eq:traces}, obtaining $E_0,E_1$.
+In the original frame take perturbations
+\begin{equation}\label{eq:pert}
+   E_0(B^{-1}x),\qquad
+   (E_1-(B^{-1}W)\cdot\nabla E_0)(B^{-1}x)
+\end{equation}
+with $W$ now the frame velocity. They are $O(\la)$ in $\HH^r$
+by linear change of variables. Add the background data
+\[
+   \zeta(x)(z_*,0)\quad\text{or}\quad
+              \zeta(x)((p_*)_x\cdot x,(p_*)_0)
+\]
+with $0\le\zeta\le1$ compact smooth, identically one in a ball
+strictly containing the perturbation supports and $B D_0$.
+For \eqS\ the segment from zero to $z_*$ is compact in $I$.
+For \eqG\ the extra spatial gradient of the affine cutoff
+has size at most $|p_*|\sup |x||\nabla\zeta(x)|$. This supremum
+can be made arbitrarily small by cutting off in
+$D^{-1}\log(|x|/R_0)$ between $0$ and $1$ with $D$ large.
+Thus the background stays strictly inside the ball even for
+states close to its boundary. The embeddings in
+\secref{sec:tools} give admissibility after decreasing $\la$.
+
+For states near zero the frame matrices and their inverses
+stay bounded uniformly in the witnessing directions. A single
+fixed cutoff suffices, with background norm bounded by
+$C|z_*|$ or $C|p_*|$. After fixing each state choose $\la$
+so that the perturbation is as small as desired. There is
+no lower bound required on $|V'(0)|$ along a sequence of
+defects. This order of choices handles arbitrarily flat failures.
+In particular all these supports can be kept in one ball.
+
+In the comparison frame the exact convolutions of both traces
+are convolutions by $|\det B|\eta_\eps(B\,\cdot)$, by the
+chain rule including the time shear. On a base whose kernel
+neighborhood lies in $D_0$ this gives plane data, up to the
+affine part in \eqG. Convolving the latter may add a spatially
+constant displacement, irrelevant to the gradient.
+
+\subsection{Growth inside the first disk}
+
+Put $m(y)=h(y)/y$. It decreases strictly from infinity to zero,
+since $m(y)>b(y)$. For $t>0$ let $\varrho=\varrho(t)$ solve
+$m(\varrho)=1/(\la t)$. Then in \eqref{eq:map}
+\[
+   x=X(t,y)-t=y\left(1-\frac{m(y)}{m(\varrho)}\right),
+       \qquad J=X_y=1-\frac{b(y)}{m(\varrho)} .
+\]
+The branch $y>\varrho$ fills $s>t$ and $J>0$ up to its left
+endpoint. In particular $D_t$ is covered. The corresponding
+top derivative of the field on a slice (one $s$ derivative in
+\eqS, two in \eqG) is
+$W=\la P(f)b/J$ with $P=-1/V'$. The other choice of $P$
+gives the corresponding derivative of the time trace.
+
+Write $L=\ell(\varrho)$, $\delta=\varrho/L$. Substitution gives
+\[
+  m(\varrho)=\int_0^\infty e^{-v}(L+v)^\alpha\,dv
+            =L^\alpha(1+\alpha/L+O(L^{-2}))
+\]
+for small $t$, by Taylor's formula with integrated remainder.
+For $y=q_0\varrho$, $2\le q_0\le3$, uniformly,
+\begin{align}
+  x/\delta&=\alpha q_0\log q_0+O(L^{-1}),&
+  LJ&=\alpha(1+\log q_0)+O(L^{-1}),\label{eq:pair}\\
+  \frac{W}{\la L^{\alpha+1}}
+     &=\frac{P(0)}{\alpha(1+\log q_0)}
+                        +O(L^{-1}+\la\varrho L^\alpha).\nonumber
+\end{align}
+Take one label ratio in $[2,9/4]$ and one in $[11/4,3]$.
+The images are intervals of lengths comparable to $\delta$,
+separated by a comparable distance, both at distances comparable
+to $\delta$ from the left edge. The values differ by at least
+$c\la L^{\alpha+1}$. Both transverse sections contain
+$|z|<2c_0\sqrt\delta$ for fixed small $c_0$. Restrict to
+$|z|<c_0\sqrt\delta$ and $|z'-z|<c_0\delta$.
+The resulting pair volume is comparable to $\delta^{7/2}$,
+precisely cancelling the kernel power $2+2(3/4)$.
+In particular any full-space field $U_1$ agreeing with the
+reference on $D_t$ satisfies
+\begin{equation}\label{eq:forced}
+ \norm{U_1}_{H^r}\gtrsim [W]_{3/4,D_t}
+   \gtrsim\la L^{\alpha+1}
+   \asymp \la^{-1/\alpha}t^{-1-1/\alpha}.
+\end{equation}
+The first bound also holds with restriction to a fixed larger
+ball in place of full space. A fixed frame change only changes
+the constants. All comparisons hereafter use the actual
+images in \eqref{eq:pair}.
+
+For completeness the intrinsic seminorm has the same upper
+order. Since $0<x\le yJ$, the upper bound squared in
+Lemma~\ref{lem:cap} is controlled by
+$\int_{\varrho}^\infty y|W_y|^2\,dy$. Now
+$(b/J)'=b'/J^2$. On $\ell\ge L/2$ in this integral,
+$J\gtrsim(1+L-\ell)/L$ by the expansion of $m$ and the
+mean value theorem. Elsewhere $J\gtrsim1$ for small $t$.
+The $b'$ term thus costs at most
+\[
+ C\la^2\left(1+L^{2\alpha-2}L^4
+                     \int_0^{L/2}(1+v)^{-4}\,dv\right).
+\]
+The term from differentiating $P(f)$ is at most $C\la^4 L^2\int y b^4\,dy$.
+This also explains why using the initial logarithm alone in
+the evolved seminorm would miss a power of $L$.
+
+
+\section{Comparison domains and the positive-time fold}\label{sec:fold}
+
+\subsection{Two families of disks}
+
+On every closed time truncation up to $1/2$, shrink $D_t$ by
+reducing the radius by $d+\kappa t$ with $d,\kappa>0$ small.
+Its base is compactly inside $D_0$, and its closure stays inside
+the smooth region of \eqref{eq:map}, down to $t=0$.
+By \eqref{eq:enclose} and \eqref{eq:side} it has margin
+at least $\kappa$. More precisely, throughout the smaller disk
+the velocity set relative to its center is contained in the
+ball of radius $-\dot r_d-\kappa$. We need this interior
+version of the side inequality later.
+
+For a second construction write $a$ for an initial \emph{label},
+$0<a<1/8$, and set
+\[
+ Z_a=Z(f(a)),\qquad
+ g_+(Z)=c(Z)+H(Z)e_1/\sqrt{H^{11}(Z)},\qquad g_a=g_+(Z_a).
+\]
+This is the supporting velocity at $e_1$, with first component
+$V(f(a))$. For $r_0=1/4$, $|z_0|<\sqrt a/2$ take
+\begin{equation}\label{eq:moving}
+ \begin{split}
+   r_d(t)&=r_0-C_2t,\qquad
+   C(t)=(a,z_0)+tg_a+r_d(t)e_1,\\
+   0\le t&<\min\{r_0/(2C_2),1/(\la b(a))\}.
+ \end{split}
+\end{equation}
+Indeed $(1-r_0-a)^2+z_0^2<(1-r_0)^2$ at the base. The
+left tip has longitudinal coordinate $X(t,a)$ and on $y\ge a$
+we have $J\ge1-\la t b(a)>0$. On each closed truncation
+the reference is smooth up to the disk and on a neighborhood,
+by the inverse function theorem. All overlaps use the same
+increasing branch, since $J$ is nondecreasing in $y$.
+
+For every state $Z$ of the reference on this disk and every
+unit $n$, a single sufficiently large $C_2$ gives
+\begin{equation}\label{eq:moveflux}
+       C_2(1-n_1)+n\cdot g_a\ge S(Z,n).
+\end{equation}
+In fact $S(Z_a,n)-n\cdot g_a=O(|n-e_1|^2)$ by tangency
+and smoothness. Near $e_1$ use the monotonicity after
+\eqref{eq:enclose} and $V(f(y))\le V(f(a))$.
+Away from $e_1$ use boundedness. This proves the assertion
+including the case of nonzero transverse supporting velocity.
+Now keep $C(t)$ unchanged and again reduce the radius by
+$d+\kappa t$. The margin is at least $\kappa$ for all directions
+throughout, and the reduced radii can be kept above $r_0/4$.
+Both constructions have affine center and radius.
+
+\subsection{Smooth stability on a fixed truncation}
+
+We give the argument for either strictly reduced disk. Suppose
+smooth solutions $U_j$ are defined there and both traces converge
+in $C^\infty$ on a neighborhood of its closed base to those
+of the reference $U$. Then $U_j\to U$ with all derivatives
+on this truncation. No uniform estimate as the margin tends
+to zero is needed.
+
+Indeed, write the smooth equations as
+$Q(Z_j)^{ab}\der_{ab}U_j=F(U_j,\der U_j)$, with $Z_j=U_j$
+or $\der U_j$, and with $F$ smooth quadratic in first derivatives
+or zero, respectively. The equation for $w=U_j-U$ has the
+same principal part and right side
+\[
+ (Q(Z)-Q(Z_j))^{ab}\der_{ab}U+
+             F(U_j,\der U_j)-F(U,\der U).
+\]
+Sum the slice integrals of \eqref{eq:current}'s time component
+with coefficients of $U_j$ for all spacetime derivatives
+$\der^\gamma w$, $|\gamma|\le m$, $m\ge4$. Denote the sum by
+$E_m$. While the lower jets are close and $E_m\le1$, it controls
+all jets through $m+1$ in squared $L^2$, hence through $m-1$
+in squared supremum by $H^2$ extension. First coefficient
+derivatives are bounded, and the margin persists by continuity.
+
+For the commutators
+$(\der^\beta Q(Z_j))\der^{\gamma-\beta}\der^2 w$,
+$0<|\beta|\le|\gamma|$, each jet has order at most $m+1$.
+Counting only orders above one, the total is at most $m+1$,
+including gradient dependence. Two jets of order at least $m$
+would cost $2(m-1)>m+1$. The same count applies to the right
+side after writing coefficient differences by the mean value
+formula, treating all reference jets through $m+2$ as fixed.
+Every product contains a difference jet. Use $L^2$ on the
+possible high jet, or on a difference factor if all are low,
+and $L^\infty$ on the rest, expanding $U_j=U+w$ as needed.
+Thus the commuted sources are $O(E_m^{1/2})$ in $L^2$.
+
+At the base the two traces give all jets with at most one time
+derivative. The equation solved for the second time derivative
+and differentiated gives each time order $j'\ge2$ using at
+most $j'-1$ time derivatives on the right, including those in
+the gradient coefficients. Thus $E_m(0)\to0$.
+Integration of \eqref{eq:current} with \eqref{eq:side} gives
+$E_m(t)\le E_m(0)e^{Ct}$, closing the smallness assumptions
+by continuity. This proves the claimed convergence for each $m$.
+
+\subsection{What is forced on a common slab}
+
+Take first the interior exhaustion of $D_t$. Any distributional
+limit in Theorem~\ref{thm:one}\textup{(iii)} agrees there with
+the smooth reference. For a locally integrable representative
+this gives simultaneous agreement almost everywhere on the
+sections for almost every $t$, by Fubini. In particular
+\eqref{eq:forced} holds at such times for a representative with
+local $H^r$ slices. For the smooth sequence itself, at each
+fixed $t$ take the two pair sets in \eqref{eq:pair} first,
+inside a strict truncation (or exhaust them from within).
+Smooth convergence gives the same lower bound on the limit
+inferior. The dependence of the truncation on $t$ is harmless.
+
+There is a stronger obstruction at a fixed positive time.
+For small $t>0$ let $\la t b(a_c)=1$ in the uncut part and put
+\[
+        s_c=X(t,a_c)=t+a_c-h(a_c)/b(a_c)<t,\qquad
+        z_c=t(g_{a_c})_2 .
+\]
+Thus $D_t$ misses the fold, as illustrated in
+Figure~\ref{fig:fold}. Take the open union of the second
+family over rational $a,z_0$ and a countable exhaustion by
+strict reductions and closed time truncations, using their
+interiors. Its section at $t$ contains
+\begin{equation}\label{eq:strip}
+       s_c<s<s_c+r_0/4,\qquad |z-z_c|<\sqrt{a_c}/4 .
+\end{equation}
+In fact take rational $a>a_c$ so close that the longitudinal
+excess over the tip is positive and less than the radius,
+and $z-t(g_a)_2$ belongs strictly to the allowed translation
+interval. Approximate this number by a rational to within
+the positive half-width of the section. This also leaves room
+for a strict reduction.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small,>=stealth]
+ \begin{scope}
+  \draw[->] (0,0)--(6.3,0) node[right] {$y$};
+  \draw[->] (0,0)--(0,3.8) node[above] {$s$};
+  \draw[gray,dashed] (0,2.2) node[left,black] {$t$}--(4.5,2.2)--(4.5,0)
+                     node[below,black] {$\varrho$};
+  \draw[gray,dashed] (0,.7) node[left,black] {$s_c$}--(1.7,.7)--(1.7,0)
+                     node[below,black] {$a_c$};
+  \draw[gray,thick] (0,2.2) .. controls (.25,1.17) and (.84,.7) .. (1.7,.7);
+  \draw[ink,very thick] (1.7,.7) .. controls (2.7,.7) and (3.64,1.42) ..
+             (4.5,2.2) .. controls (5.03,2.68) and (5.4,3.05) .. (5.85,3.58);
+  \fill[ink] (1.7,.7) circle (1.7pt) (4.5,2.2) circle (1.7pt);
+  \node[ink] at (2.7,3.1) {$s=X(t,y)$};
+ \end{scope}
+ \begin{scope}[xshift=7.65cm,xscale=1.85]
+  \fill[ink!20] (1,1.38) rectangle (2.48,2.42);
+  \draw[->] (.15,0)--(3.37,0) node[right] {$s$};
+  \draw[->] (.15,0)--(.15,3.8) node[above] {$z$};
+  \draw[densely dashed] (1,0) node[below] {$s_c$}--(1,3.7);
+  \draw[densely dashed,gray] (1.91,0) node[below,black] {$t$}--(1.91,3.7);
+  \draw[gray,dashed] (.15,1.9) node[left,black] {$z_c$}--(3.15,1.9);
+  \begin{scope}
+   \clip (.2,.12) rectangle (3.22,3.72);
+   \draw[thick,gray] (13.91,1.9) circle (12);
+   \foreach \x/\y in {1.43/1.24,1.23/1.92,1.08/2.55} {
+    \draw[ink,thick] (\x+3.5,\y) circle (3.5);
+    \fill[ink] (\x,\y) circle (1.4pt);
+   }
+  \end{scope}
+  \node[gray!50!black] at (2.82,2.83) {$D_t$};
+ \end{scope}
+\end{tikzpicture}
+\caption{Schematic sections at a fixed positive time with zero
+transverse drift and the longitudinal gap $t-s_c$ magnified.
+Left, the increasing branch starts at the fold and reaches
+the boundary of the first disk at label $\varrho$.
+Right, the gray arc bounds that disk on the left. The marked
+tips of \eqref{eq:moving} can approach $s_c$ over an interval
+of heights. The shading indicates part of the strip covered
+by the whole family.}
+\label{fig:fold}
+\end{figure}
+
+Here $J(t,a_c)=0$ and $J_y(t,a_c)=-\la t b'(a_c)>0$,
+so $s-s_c\asymp_t(y-a_c)^2$ and $f'(a_c)\ne0$.
+The derivative $U_s$ in \eqS\ or $U_{ss}$ in \eqG\ equals
+$f'(y)/J$ on the smooth side. The squared integral in $s$
+diverges since
+\begin{equation}\label{eq:fold}
+           \int_{a_c}^{a_c+\delta_0}
+                     \frac{|f'(y)|^2}{J(t,y)}\,dy=\infty
+\end{equation}
+for every small $\delta_0>0$. The transverse width in
+\eqref{eq:strip} is positive at this time. This is why
+translations of the disks are important.
+
+On the open union the sequence converges locally smoothly.
+On a fixed ball containing the strips, Fatou at each such
+$t$ proves divergence of the indicated norms, even without a
+distributional limit. If there is a distributional limit, its
+indicated derivative equals the classical one on the union.
+An $L^1_{\loc,t}H^{\lfloor r\rfloor}_{\loc,x}$
+representative would give this equality for almost every slice
+simultaneously there, contradicting \eqref{eq:fold} on any
+compact interval of sufficiently small positive times.
+The same excludes a locally spacetime $L^2$ representative
+of the derivative. The shear in \eqref{eq:frame} preserves
+these spatial conclusions on enlarging the ball. This proves
+part \textup{(iii)}. Any comparison theorem forcing agreement
+on the same strict disks gives the same contradiction directly
+for a single solution.
+
+
+\section{Smooth lifespan for the two exact convolutions}\label{sec:life}
+
+Here we follow a disk determined by a hypothetical smooth solution.
+The initial data are plane on the base, but convolution need not
+preserve the relation between their two traces in \eqref{eq:traces}.
+The following two-variable calculation controls the resulting error.
+
+\subsection{Plane systems}
+
+Write $v=v_+$, $w=v_-$, $D_+=\dt+v\ds$, $D_-=\dt+w\ds$.
+In a plane region we will use variables $R,L$ such that the
+state is a smooth function of $(R,L)$ and
+\begin{equation}\label{eq:transport}
+        D_+R=D_-L=0,\qquad R=V,\ L=0
+                   \quad\text{on the ideal simple wave}.
+\end{equation}
+
+For \eqS\ on a simply connected plane strip define a primitive $B_0$ by
+\[
+  (B_0)_s=A^{00}u_t+A^{01}u_s,\qquad
+  (B_0)_t=-A^{01}u_t-A^{11}u_s.
+\]
+The equation is exactly compatibility. Set
+$P_0(z_*)=0$, $P_0'(u)=D(u)=\sqrt{(A^{01})^2-A^{00}A^{11}}$.
+Then
+\[
+  (\dt+c^1\ds)P_0=(D/A^{00})\ds B_0,\qquad
+  (\dt+c^1\ds)B_0=(D/A^{00})\ds P_0 .
+\]
+Thus $(P_0+B_0)/2,(P_0-B_0)/2$ have speeds $v,w$
+since $A^{00}<0$. On the ideal base $A^{01}-VA^{00}=D$,
+so choose $B_0=P_0$ there. Recover $u$ by inverting $P_0$.
+
+For \eqG\ keep the transverse component of the gradient fixed
+at $\pbar_2$. The pair $(\phi_s,\phi_t)^t$ solves a first-order
+system with spatial matrix
+\[
+       \begin{pmatrix}0&-1\\ q^{11}/q^{00}&2q^{01}/q^{00}\end{pmatrix}.
+\]
+Its two right eigenvectors are $(1,-v)^t,(1,-w)^t$.
+Take first integrals of the second and first vector fields,
+respectively, for example by following each to a fixed line
+of constant first coordinate and recording the second coordinate.
+These functions have independent differentials, which are
+left eigenvectors of speeds $v,w$ respectively. The second
+integral can be set to zero on the ideal curve, tangent to
+the first vector field.
+
+In both cases the first transported coordinate varies regularly
+on the ideal curve. Reparametrize it by the speed there using
+\eqref{eq:nondeg}. We obtain \eqref{eq:transport} on a small
+rectangle around $(1,0)$ with $v-w$ and $v_R$ bounded below by
+positive constants, $v(R,0)=R$, and $S_R(R,L,n)\ge0$ near
+$e_1$ since $S(R,L,e_1)=v(R,L)$. Decrease $\la$ so the
+whole ideal segment is in the interior.
+
+Choose smooth weights by integration in one variable,
+\[
+ (H_+)_L=v_L/(v-w),\qquad H_+(R,0)=0,\qquad
+ (H_-)_R=w_R/(w-v).
+\]
+For $Y=e^{H_+}R_s$ and $Y_-=e^{H_-}L_s$, differentiation gives
+\begin{equation}\label{eq:ric}
+      D_+Y=-e^{-H_+}v_R Y^2,\qquad
+      D_-Y_-=-e^{-H_-}w_L Y_-^2 .
+\end{equation}
+Indeed $D_+L=(v-w)L_s$ and $D_-R=(w-v)R_s$ cancel the
+mixed terms. On a strip where both backward families reach the
+base, small initial $(R_s)_+$ and $|L_s|$ yield, for $t\le1$,
+\begin{equation}\label{eq:oneside}
+               R_s\le C_1,\qquad |L_s|\le C_1.
+\end{equation}
+The first weighted slope is nonincreasing, and the second
+is bounded in absolute value by its initial size divided by
+one minus $Ct$ times that size. No estimate of $(-R_s)_+$
+is used here.
+
+\subsection{Base estimates}
+
+Fix $0<\beta<1$ and set $a_\eps=\eps^\beta$.
+Start with a disk of radius $r_0=1/4$ and left tip $(a_\eps,0)$.
+Its distance from the complement of $D_0$ is $a_\eps$.
+The transformed kernel has radius at most $C\eps$ and the
+convolved data have exact transverse symmetry on a neighborhood
+of this closed disk, allowing the fixed affine term.
+Uniformly on the base diameter one has
+\begin{equation}\label{eq:base}
+     (R,L)=(1-\la h,0)+o(1),\qquad
+     (R_s,L_s)=(-\la b,0)+o(1).
+\end{equation}
+In fact at sampled labels $s\ge a_\eps/2$ the simple state
+and its derivative are bounded by $C(1+|\log\eps|)^M$ and the
+second derivative by $C a_\eps^{-1}(1+|\log\eps|)^M$,
+by \eqref{eq:profile}. For \eqS\ the velocity and its derivative
+have the corresponding first and second derivative bounds.
+The mean value theorem gives errors
+$O(\eps^{1-\beta}(1+|\log\eps|)^M)$ for the state and its
+first spatial derivative, and for the scalar velocity.
+The smooth changes of variables cost only further logarithmic
+powers. For \eqS\ match the primitive constant at the left tip
+to the ideal value and integrate the error in $(B_0)_s$
+over the bounded diameter. This proves \eqref{eq:base}.
+In particular the slope at the tip satisfies
+$Y(0)=-(1+o(1))\la b(a_\eps)$.
+
+\subsection{Continuation of the plane region}
+
+For an assumed smooth solution let $Z$ denote its actual state.
+For a surplus $0<\gamma<1$ solve for a moving left tip $b_0$
+by
+\[
+    \dot b_0=g_+(Z(t,b_0))+\gamma e_1,\qquad b_0(0)=(a_\eps,0).
+\]
+Use radius $r_d=r_0-C_2t$ and center $b_0+r_d e_1$ up to
+$T_0=\min(1,r_0/(2C_2))$, increasing $C_2$ once as needed.
+At the side $x=b_0+r_d(e_1-n)$ the margin in \eqref{eq:side}
+is, with $Z_b=Z(t,b_0)$,
+\begin{equation}\label{eq:margin}
+ C_2(1-n_1)+n\cdot g_+(Z_b)+\gamma n_1-S(Z(t,x),n).
+\end{equation}
+On a plane region with \eqref{eq:oneside},
+\begin{align*}
+  S(Z_b,n)-n\cdot g_+(Z_b)&\le C_3(1-n_1),\\
+  S(Z(t,x),n)-S(Z_b,n)&\le C_4(1-n_1).
+\end{align*}
+The first is tangency. For the second near $e_1$, integrate
+$S_R R_s+S_L L_s\le C$ over the longitudinal distance
+$r_d(1-n_1)$, using the sign of $S_R$. Elsewhere boundedness
+suffices. With $C_2\ge C_3+C_4+1$ the margin is at least
+$1-n_1+\gamma n_1\ge\gamma$.
+
+To justify the assumption of planarity, require initially
+that the states stay in a small open neighborhood of the ideal
+segment with compact closure inside the chart, and that the
+margin exceed $\gamma/2$. These hold on the base by
+\eqref{eq:base} and the two inequalities just proved there.
+While they hold, $\der_z u$ or $\der_z\phi-\pbar_2$ satisfies
+a homogeneous linear equation with the actual principal part,
+smooth lower coefficients and zero Cauchy data. This follows
+by differentiation, using independence of \eqG\ from $\phi$
+itself. Integration of \eqref{eq:current} gives zero by
+Gronwall. Thus the equations reduce on the entire projected
+strip $b_0^1\le s\le b_0^1+2r_d$ to the plane systems above,
+subtracting $\pbar_2 z$ from the potential before restricting.
+At its left edge the speed of the edge exceeds $v$, at the
+right it is less than $w$, by the margin for $\pm e_1$.
+Both backward families reach the base.
+
+Transport keeps $L=o(1)$ and $R$ in the ideal interval up
+to $o(1)$, so the states stay strictly inside the chosen
+neighborhood. For the scalar one may first transport the
+unreparametrized primitive variables to justify the rectangle.
+Now \eqref{eq:ric} gives \eqref{eq:oneside} up to the sides
+by smoothness, improving \eqref{eq:margin} to at least $\gamma$.
+Continuity closes the argument through every closed interval
+of assumed smooth existence up to $T_0$. The tip ODE continues
+as well since its velocity stays bounded. The constants in
+the side estimates preceded the choice of $\gamma$.
+
+\subsection{Upper constant}
+
+Fix $0<\nu<1/3$. For sufficiently small $\eps$,
+$e^{-H_+}v_R\ge1-\nu$ everywhere in these disks by transport
+and $v_R(R,0)=1$, and $Y(0)\le-(1-\nu)\la b(a_\eps)$.
+Suppose there is smooth existence through
+\[
+       t_\eps=\frac{1}{(1-2\nu)(1-\nu)\la b(a_\eps)}<T_0 .
+\]
+For this one solution, $|Y_s|\le M_\eps<\infty$ uniformly in
+$\gamma$. Indeed all the disks stay in a common compact set,
+the chart values are confined and the primitive derivatives
+in the scalar case are given by the flux and its derivative.
+Choose $\gamma$ so small that
+$\gamma M_\eps<\nu(1-\nu)^2\la^2 b(a_\eps)^2$.
+Along the tip,
+\[
+    Y'=-e^{-H_+}v_R Y^2+\gamma Y_s\le-(1-2\nu)Y^2
+\]
+as long as $Y\le-(1-\nu)\la b(a_\eps)$, which therefore persists.
+Integrating the inequality for $1/Y$ contradicts finite negative
+$Y$ by $t_\eps$. Consequently $T_{\sm}(\eps)\le t_\eps$
+even if its supremum is never attained. The limit superior in
+\eqref{eq:lifespan} is bounded by
+$\beta^{-\alpha}/((1-2\nu)(1-\nu))$. Send $\nu\downarrow0$
+and then $\beta\uparrow1$. This proves part \textup{(ii)}
+for each fixed kernel and rules out even the existence
+of the common-slab sequences in Definition~\ref{def:selection}.
+
+
+\section{Unselected comparison for the gradient equation}\label{sec:gcomp}
+
+Fix a strict truncation as in \secref{sec:fold}, with slices
+$D(t)$, and a smooth reference $U$ on a neighborhood of its
+closure with the strict flux margin. All local norms at the
+base of a truncation include times down to the base.
+
+\begin{theorem}\label{thm:gradcompare}
+Suppose a potential satisfies \eqref{eq:solved} on a neighborhood
+of this region at positive times. Suppose its gradient $p$ is
+continuous up to the base, in the admissible chart, and locally
+in $L^2_t\Bes{3/2}_x$ there. If both potential traces agree
+with $U$ on the base, with the state trace $(U_t,\nabla U)$,
+then the potentials agree on the truncation. This applies in
+particular to continuous solutions of \eqG.
+\end{theorem}
+
+A quadratic relative energy alone would give an error with a
+derivative on the rough state multiplying the energy density.
+We gain one more power of the difference by the following identity.
+
+\begin{lemma}\label{lem:poly}
+For a nondegenerate symmetric $3$ by $3$ matrix $Q$, the map
+\[
+  (J_3,m_2)\longmapsto
+  \tfrac12(\der_{h_b}J_3^a+\der_{h_a}J_3^b)-m_2 Q^{ab}
+\]
+from vector homogeneous cubics and scalar homogeneous quadratics
+in $h=(h_0,h_1,h_2)$ to symmetric matrices of homogeneous
+quadratics is invertible.
+\end{lemma}
+\begin{proof}
+Both dimensions are $36$. In the kernel $E^{ab}=m_2 Q^{ab}$
+is a symmetric gradient, hence by commuting derivatives in $h$,
+\[
+ E^{ab}_{,cd}+E^{cd}_{,ab}-E^{ad}_{,cb}-E^{cb}_{,ad}=0.
+\]
+With $M^{cd}=\der_{h_c}\der_{h_d}m_2$, contraction on $a,b$
+by $Q^{-1}$ gives $M+Q\tr(Q^{-1}M)=0$. Taking the trace
+again gives $M=0$, hence $m_2=0$. Differentiating the
+remaining symmetric gradient, adding two permutations and
+subtracting the third gives all second derivatives of $J_3$
+zero. Homogeneity finishes the proof.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:gradcompare}]
+Set $P=\der U$, $h=p-P$, $T=(1,c(P))$. Start with
+\[
+ J_2^a=\tfrac12 T^a Q(P)[h,h]-(T\cdot h)Q(P)^{ab}h_b .
+\]
+Its symmetric $h$-gradient is $-(T\cdot h)Q(P)$.
+Use Lemma~\ref{lem:poly} with $Q(P)$ and target
+$-(T\cdot h)dQ(P)[h]$. The inverse depends smoothly on $P$.
+Thus $J=J_2+J_3$ has
+\begin{equation}\label{eq:cubic}
+  \operatorname{sym}\nabla_h J
+      =(-T\cdot h+m_2)Q(P+h)+O(|h|^3).
+\end{equation}
+For small $|h|$ the time component is comparable to $|h|^2$
+and the strict margin of \eqref{eq:side} absorbs the cubic
+correction on the side.
+
+Spatial derivatives of $h$ are locally in spacetime $L^2$ by
+dyadic summation. Compatibility and \eqref{eq:solved} give
+almost everywhere
+\[
+ |\dt h|\le C_U(|\nabla h|+|h|),\qquad
+ Q(p)^{ab}\der_a h_b=-(Q(p)-Q(P))^{ab}\der_aP_b ,
+\]
+where $\nabla$ denotes spatial derivatives. The weak derivatives
+$\der_a h_b$ are symmetric, so by the Sobolev chain rule and
+\eqref{eq:cubic},
+\[
+       |\der_a J^a|\le C_U(|h|^2+|h|^3|\nabla h|).
+\]
+Terms from explicit $P$ dependence are $O_U(|h|^2)$.
+
+At each time let $E=\norm{h}_{L^2(D(t))}$ and use the extension
+in Lemma~\ref{lem:extension}. Its $L^2$ norm is at most $CE$,
+and its $\Bes{3/2}$ norm is bounded by some $M\ge E$ with
+$M\in L^2_t$ by the dyadic operator bound in \secref{sec:tools}.
+For $E>0$ split the extension at dyadic $K\asymp(M/E)^{2/3}$.
+Bernstein's inequalities (convolution with rescaled smooth
+frequency cutoffs) and geometric sums give
+\begin{align*}
+ \norm h_\infty&\lesssim KE+K^{-1/2}M\lesssim M^{2/3}E^{1/3},\\
+ \norm{\nabla h_{\le K}}_\infty&\lesssim K^{1/2}M,\qquad
+ \norm{\nabla h_{>K}}_2\lesssim K^{-1/2}M .
+\end{align*}
+Consequently
+\[
+ \int_{D(t)} |h|^3|\nabla h|
+ \lesssim E^2\norm h_\infty K^{1/2}M+
+                   E\norm h_\infty^2 K^{-1/2}M
+ \lesssim M^2 E^2.
+\]
+This is immediate also for $E=0$. The current is continuous
+with integrable weak derivatives. Integration on the moving disks
+is justified by smoothing on neighborhoods and taking traces
+by continuity, starting just above the base and then passing
+to it. Gronwall with coefficient $C_U(1+M^2)$ proves equality
+as long as $|h|$ stays small. This starts at the base and
+continues by compactness and continuity. The potential constant
+is fixed by the displacement trace.
+\end{proof}
+
+In the locally $L^\infty_t\Bes{3/2}_x$ version, continuity of
+the state follows already from the solved equation and the
+distributional state trace on compact admissible ranges.
+Indeed the time derivative is locally bounded in $L^2_x$,
+giving $L^2_x$ continuity after cutoff. Interpolation with
+the uniform $H^s$ bounds for all $s<3/2$ gives continuity in
+some $H^{s'}$, $1<s'<s$, hence joint continuity.
+Theorem~\ref{thm:gradcompare} and \eqref{eq:fold} prove
+Theorem~\ref{thm:one}\textup{(i)} for \eqG, since the assumed
+state regularity includes local square integrability of $\phi_{ss}$.
+
+
+\section{A localized linear wave estimate}\label{sec:linear}
+
+We next prove the linear input to scalar comparison. Consider
+disks $D(t)$ with affine center and radius bounded above and
+below by positive constants on a compact time interval.
+Let $Q$ be smooth with $Q^{00}=-1$, $H>0$ as in
+\eqref{eq:schur}, on a neighborhood of their closure. Assume
+that for some $\kappa>0$ throughout each closed disk
+\begin{equation}\label{eq:interior}
+       S(t,x,n)-n\cdot\dot C\le-\dot r_d-\kappa
+                                   \qquad (|n|=1).
+\end{equation}
+This holds on the strict truncations in \secref{sec:fold}.
+Write $\Ext_t=\Ext_{D(t)}$ acting on spatial restrictions and
+$Z_0 w=w$, $Z_1 w=\der_{t,x}w$, component by component.
+
+\begin{proposition}\label{prop:lin}
+On every sufficiently short subinterval $J$ starting at $s_0$,
+suppose $w$ satisfies
+\[
+          Lw=\der_{ab}(Q^{ab}w)=\der_i f_i
+\]
+in the open disk region with $f\in L^1_t L^2(D(t))$ and
+$w,w_t$ continuous locally in $L^2,H^{-1}$ up to the initial
+section. For the estimate suppose also that $Z_m w$ have
+$L^2$ restrictions on the sections, measurable in time.
+Let $D_*$ be the sum of the $\Bes{7/4},\Bes{3/4}$ norms of
+any full-space extensions of the two initial traces on the
+open disk. Then for $m=0,1$,
+\begin{equation}\label{eq:lin}
+ \norm{P_N\Ext_t Z_m w}_{L^4(J;L^\infty)}
+ \le C\left( N^{m-1}D_*+
+           N^{m+3/4}\int_J \norm{f(t)}_{L^2(D(t))}\,dt\right).
+\end{equation}
+If the initial traces vanish on the disk take $D_*=0$.
+The constants and the length restriction can be fixed throughout
+the original family. The extension is applied after differentiation.
+\end{proposition}
+
+\subsection{Linear energy and localization}
+
+Extend $Q$ smoothly to full space, constant off a compact set,
+by interpolating $c,H$ as in \secref{sec:geometry}. All derivatives
+are bounded and $H$ is uniformly positive. We use smooth
+homogeneous evolution from any starting time. For clarity, the
+ordinary energy bound at orders $k\ge1$ integral controls the
+$H^k,H^{k-1}$ pair by its initial norm and the $L^1 H^{k-1}$
+norm of the source. This follows by the system in
+\secref{sec:geometry} with smooth linear lower terms and spatial
+differentiation through $k-1$. Commutators have at most $k-1$
+derivatives on the system variables. Integration of the symmetrized
+equation and Gronwall give the estimate in either time direction.
+The $L^2,H^{-1}$ pair has the same estimate with source in
+$L^1 H^{-1}$. Indeed the normalized first-order system
+$\dt+A^i\der_i+B$ has backward adjoint with spatial matrices
+$(A^i)^t$ after reversing the overall sign and smooth lower terms.
+The inverse symmetrizer symmetrizes these transposes. Duality
+against its $H^1$ evolution gives the $H^{-1}$ estimate for
+the system variables. Compatibility persists by smooth
+approximation, and control of displacement and its spatial
+derivatives in $H^{-1}$ controls displacement in $L^2$.
+These constructions by completion give strong time continuity
+in the indicated norms.
+
+Use full-space extensions of the traces and extend $f$ by zero
+in $L^2$ at each time. Solve by homogeneous evolution and
+Duhamel with velocity impulses $-\der_i f_i$ in $H^{-1}$,
+since $Q^{00}=-1$. These impulses have zero displacement, so
+time differentiation introduces no upper-end term in the first
+derivative. The full-space solution agrees with $w$ on the
+open region. To see this, solve the adjoint
+$L^*\psi=Q^{ab}\der_{ab}\psi$ backwards with a smooth compact
+interior source and zero final data. Its support stays uniformly
+inside the earlier disks. Indeed reduce the radius by a small
+constant so that the source remains inside. In reversed time
+the center velocity and the velocity set both change sign,
+and the reduced ball expands faster than every relative speed
+on its boundary by \eqref{eq:interior}. Apply
+\eqref{eq:current} to the exterior in reversed time, using the
+outward conormal of the exterior, and Gronwall. Equivalently
+the inward spatial normal for this exterior points away from
+the center. The unbounded exterior causes no boundary term by
+finite energy and cutoff at infinity. Thus the backward test
+can be used against the difference. Integration by parts at
+the base uses only its two zero traces there. More explicitly,
+the temporal boundary pairing uses $Q^{00}w_t+
+2\der_i(Q^{0i}w)$ and $Q^{00}w$ against $\psi$ and
+$-\psi_t$ for the difference, valid by a time cutoff and
+the indicated local continuity. This proves equality and also
+equality of first derivatives as distributions on open sections
+by continuity. In particular any boundary distribution introduced
+by extension of the source is immaterial. The transpose property
+of Lemma~\ref{lem:extension} identifies their extended derivatives
+even when the full-space derivative is only in $H^{-1}$.
+
+We will prove for homogeneous full-space waves from data
+$(w_0,w_1)$ the estimates
+\begin{equation}\label{eq:homlin}
+  \norm{P_N\Ext_t Z_m w}_{L^4(J;L^\infty)}
+     \lesssim N^{m+3/4-s}\mathfrak D_s,\quad
+  \mathfrak D_s=
+  \begin{cases}
+  \norm{w_0}_2+\norm{w_1}_{H^{-1}},&s=0,\\
+  \norm{w_0}_{\Bes{7/4}}+\norm{w_1}_{\Bes{3/4}},&s=7/4.
+  \end{cases}
+\end{equation}
+Then \eqref{eq:lin} follows by Minkowski, applying the first
+bound to each impulse on its remaining interval and the second
+to the initial part. All extensions on negative-order inputs
+are slice operators with no time derivatives. Their strong
+measurability follows by smooth approximation and the uniform
+operator bounds, using the translated and dilated construction.
+
+\subsection{One annulus of data}
+
+Let the spatial input be supported in Fourier space at
+$|\xi|\asymp\Lambda$, dyadic $\Lambda>1$. Put
+$D_\Lambda=\norm{w_0}_2+\Lambda^{-1}\norm{w_1}_2$
+for this input. Use the two real phases with
+\begin{equation}\label{eq:eik}
+ \varphi(s_0,x,\xi)=x\cdot\xi,\qquad
+ \varphi_t=-c\cdot\nabla_x\varphi
+                      \ \pm\sqrt{H[\nabla_x\varphi,\nabla_x\varphi]} .
+\end{equation}
+We detail the uniform construction because both frequency tails
+after spatial extension matter. Denote the right side evaluated
+at momentum $p$ by $a_\pm(t,x,p)$. For initial $(y,\omega)$
+on an enlarged unit annulus in momentum, integrate
+$\dot x=-\der_p a_\pm$, $\dot p=\der_x a_\pm$.
+For short uniform time the momentum stays bounded above and
+away from zero and the spatial projection as a function of $y$
+is the identity plus a perturbation with Lipschitz constant
+less than $1/2$. This follows by integrating the equations and
+their first variations. Invert by contraction. Along the curve
+put $\varphi=y\cdot\omega$. Indeed homogeneity gives
+$d(p\cdot\der_y x)/dt=0$, hence $\nabla_x\varphi=p$ and
+\eqref{eq:eik} follows. Further variations of the smooth ODE
+give $\varphi-x\cdot\omega=O(|t-s_0|)$ with any fixed number
+of spatial and $\omega$ derivatives, and bounded positive-order
+time derivatives on this annulus. Extend homogeneously of
+degree one. All bounds are uniform in starting time.
+
+A finite approximate solution is a sum for each sign and
+each input $f=w_0,\Lambda^{-1}w_1$ of operators
+\begin{equation}\label{eq:fio}
+      T(t)f(x)=\int e^{\ii\varphi(t,x,\xi)}
+            a(t,x,\xi/\Lambda)\widehat f(\xi)\,d\xi ,
+\end{equation}
+absorbing Fourier constants. The amplitudes are supported in
+the enlarged annulus in $\omega=\xi/\Lambda$, uniformly smooth
+in $t,x,\omega$. To specify the accuracy, take
+$a=\sum_{\nu=0}^{20}\Lambda^{-\nu}a_\nu$. Applying $L$ and
+factoring out the exponential leaves
+$\ii\Lambda\cT_\varphi a+La$ by \eqref{eq:eik}, with phase
+evaluated at $\omega$ and
+\[
+ \cT_\varphi a=2Q^{bc}\varphi_b\der_c a+
+      (Q^{bc}\varphi_{bc}+2(\der_bQ^{bc})\varphi_c)a .
+\]
+Its transport time coefficient stays separated from zero by
+the root separation. Solve
+$\cT_\varphi a_0=0$, $\ii\cT_\varphi a_{\nu+1}=-La_\nu$
+successively by transport along smooth curves. At $s_0$
+prescribe the sum over signs of the leading amplitudes and
+their sum weighted by $\ii\varphi_{\pm,t}$ to be respectively
+$(1,0)$ for the displacement input and $(0,1)$ for the
+normalized velocity input, times a cutoff one on the input
+annulus. At each higher order prescribe zero sum and weighted
+sum equal to minus the sum of the preceding time derivatives.
+The matrices are uniformly invertible by root separation.
+Thus the displacement is exact, and the velocity error and the
+residual have amplitudes $O(\Lambda^{-20})$ with the same
+derivative bounds after rescaling.
+
+For each fixed time the kernel of $T(t)T(t)^*$ is bounded by
+$C_k\Lambda^2(1+\Lambda|x-y|)^{-k}$. Indeed the $\omega$ gradient
+of the phase difference on the unit annulus has length at least
+$|x-y|/2$ and all higher $\omega$ derivatives are $O(|x-y|)$.
+Integrate by parts along the normalized phase gradient, using
+the trivial volume bound for small separations. Schur's estimate
+gives the uniform $L^2$ bound for \eqref{eq:fio}, with each
+derivative costing $O(\Lambda)$. Thus the residual and velocity
+error have $H^6$ norms bounded by $C\Lambda^{-14}D_\Lambda$.
+The order seven energy and spatial Sobolev embedding control
+the error in $Z_m w$ in $L^\infty_t W^{3,\infty}_x$ by
+the same quantity for $m=0,1$.
+
+
+\subsection{Time integration}
+
+For each sign separately we claim
+\begin{equation}\label{eq:disp}
+ \norm{T(t)T(s)^*}_{L^1\to L^\infty}
+       \lesssim\Lambda^2(1+\Lambda|t-s|)^{-1/2}.
+\end{equation}
+For $|x-y|>C_0|t-s|$ take $C_0$ large and use the same
+integration by parts, since the time variation of each
+$\omega$ derivative is $O(|t-s|)$. In the remaining region the
+$\omega$-Hessian of $\varphi(t,x,\omega)-\varphi(s,y,\omega)$
+equals
+\[
+ (t-s)\der_\omega^2 a_\pm(s_0,x,\omega)
+                         +O((1+C_0)|J|\,|t-s|).
+\]
+Split first in time at $x$ and then in space at $s$.
+The spatial error uses linearity in $\omega$ of the initial
+phase. The shift contributes no Hessian in the leading term.
+In direction $e$ the square root has second derivative
+\[
+   \frac{H[e,e]H[\omega,\omega]-H[e,\omega]^2}
+                 {H[\omega,\omega]^{3/2}},
+\]
+uniformly positive for a unit direction perpendicular to
+$\omega$. Subdivide the annulus into finitely many small
+convex patches with fixed such directions at their centers.
+On each patch the positive bound persists by uniformity.
+Choose $|J|$ small after $C_0$. For $\Lambda|t-s|\ge1$
+the second derivative test on lines in that direction gains
+$(\Lambda|t-s|)^{-1/2}$. Indeed for a real phase with second
+derivative of magnitude at least $A$ use the length bound
+$2/\sqrt A$ where the first derivative has magnitude at most
+$\sqrt A$ and integrate by parts on the remaining intervals
+using monotonicity. Smooth amplitude bounds are uniform.
+The volume estimate suffices otherwise. This proves \eqref{eq:disp}.
+
+Bound the right side by $C\Lambda^{3/2}|t-s|^{-1/2}$.
+Convolution with $|t|^{-1/2}$ maps $L^{4/3}(\R)$ to $L^4(\R)$.
+For example, split at radius $r$, using dyadic inner rings to
+bound the inner term by $C r^{1/2}$ times the centered maximal
+function and H\"older outside to get $C r^{-1/4}\norm f_{4/3}$.
+Optimization and the $L^{4/3}$ maximal inequality give the
+claim. The latter follows from the weak $(1,1)$ interval
+covering bound by applying it at level $a/2$ to
+$f\mathbf1_{|f|>a/2}$ and integrating the distribution function.
+Thus testing $TT^*$ against two functions with spatial $L^1$
+norms in $L^{4/3}_t$ bounds $T^*$ into $L^2$ and yields
+\begin{equation}\label{eq:ann}
+          \norm{T f}_{L^4_t L^\infty_x}
+                        \lesssim\Lambda^{3/4}\norm f_2 .
+\end{equation}
+These tests norm the output by continuity in space, taking
+finite maxima of point evaluations on a countable dense set
+via approximate identities and then increasing the finite sets.
+
+\subsection{Projection after extension}
+
+For a smooth full-space function $v$, the construction in
+Lemma~\ref{lem:extension} gives
+\begin{align}
+ \norm{P_N\Ext_t v}_\infty
+    &\lesssim N^{-3}\norm v_{W^{3,\infty}},\quad N>1,\label{eq:tailhigh}\\
+ \norm{P_N\Ext_t v}_\infty
+    &\lesssim N^3\sum_{|\gamma|\le3}\norm{v_\gamma}_\infty,\qquad
+          v=\sum_{|\gamma|\le3}\der_x^\gamma v_\gamma .
+                                                        \label{eq:taillow}
+\end{align}
+For the first use vanishing moments of the projection kernel
+and Taylor's formula. For the second, including $N=1$, move
+the derivatives onto the zero-extended transpose of a translated
+projection kernel. Its $W^{3,1}$ norm is $O(N^3)$ and the three
+vanishing jets prevent boundary terms.
+
+Apply $Z_m$ to \eqref{eq:fio}, absorbing $\Lambda^m$ and leaving
+symbols of the same class. For $N>\Lambda$ use \eqref{eq:tailhigh}
+and \eqref{eq:ann} through three more spatial derivatives.
+For $N\le\Lambda$ put $b=a\nabla_x\varphi/(\ii|\nabla_x\varphi|^2)$
+at unit frequency. The exact identity
+\[
+ e^{\ii\Lambda\varphi}a=\Lambda^{-1}
+       \big(\diver_x(e^{\ii\Lambda\varphi}b)
+                       -e^{\ii\Lambda\varphi}\diver_x b\big)
+\]
+iterated three times on the inner oscillatory factors expresses
+the output in the form of \eqref{eq:taillow}, gaining
+$\Lambda^{-3}$. The new amplitudes have the same bounds
+because the phase gradient stays away from zero. Use
+\eqref{eq:ann} on each. The energy error satisfies both bounds
+by \eqref{eq:tailhigh} and the supremum bound of the extension.
+We conclude for the exact annular solution that
+\begin{equation}\label{eq:tails}
+ \norm{P_N\Ext_t Z_m w_\Lambda}_{L^4_t L^\infty_x}
+ \lesssim\min\{(N/\Lambda)^3,(\Lambda/N)^3\}
+                    \Lambda^{m+3/4}D_\Lambda .
+\end{equation}
+For the input ball $\Lambda=1$ use high order smooth energy
+and \eqref{eq:tailhigh} directly.
+
+Now $\Lambda^s D_\Lambda\lesssim\mathfrak D_s$ on each piece.
+Both tails sum geometrically since $|m+3/4-s|<3$.
+The input partial sums converge at least in $L^2,H^{-1}$,
+so the energy estimate, negative-order extension and fixed
+output projection identify the sum with the asserted output.
+This proves \eqref{eq:homlin} and Proposition~\ref{prop:lin}
+without a critical summation of the full first derivative.
+
+
+\section{Unselected comparison for the scalar equation}\label{sec:scomp}
+
+Use the increasing state coordinate $\Phi$ and matrix primitive
+\begin{equation}\label{eq:r}
+   \Phi'(u)=-A^{00}(u),\qquad Q(\Phi(u))=A(u)/\Phi'(u),\qquad
+   \cA'=Q,\qquad \Phi(0)=0,\quad \cA(0)=0 .
+\end{equation}
+Thus $Q^{00}=-1$, $\cA^{00}(v)=-v$. Consider the equation
+\begin{equation}\label{eq:double}
+                 \der_{ab}\cA^{ab}(\Phi(u))=0
+\end{equation}
+in distributions. By the first derivative chain rule this
+is \eqS\ whenever $u$ has locally integrable weak first
+derivatives and compact local range in the interval.
+
+\begin{theorem}\label{thm:scalarcompare}
+Let $U$ be a smooth scalar solution on a neighborhood of a
+closed disk region satisfying \eqref{eq:interior} for its
+coefficients. Suppose $u$ satisfies \eqref{eq:double} at positive
+times on such a neighborhood, takes values in a compact
+subinterval of the chart there and is locally bounded in
+$L^\infty_t\Bes{7/4}_x$ up to the base. Suppose the two
+distributional base traces of $\Phi(u),\dt\Phi(u)$ agree there
+on the open initial disk with $\Phi(U),\dt\Phi(U)$.
+Then $u=U$ on the region. The traces have the continuous
+representatives described below. In particular the theorem
+applies to continuous solutions of \eqS\ with equal Cauchy data.
+\end{theorem}
+
+\subsection{Time traces from the displacement}
+
+We give the details so that the only a priori dyadic slice
+bound in the theorem is on the displacement. For $0<s<2$
+smooth composition preserves $\Bes{s}$ for bounded inputs
+with compact range, subtracting the constant part. Extend
+the function smoothly with bounded derivatives outside the
+range and telescope its values at successive smooth low
+passes of the input. Each increment is an annular piece
+times an averaged derivative. For bounded input norm the
+increment at $\Lambda$ costs $C\Lambda^{-s}$ in $L^2$ and
+$C\Lambda^{2-s}$ in $H^2$. Indeed differentiating the
+averaged factor once or twice costs the corresponding
+power of $\Lambda$ in supremum by the low pass kernel, and
+the annular factor has the same derivative cost in $L^2$.
+The first low pass is bounded directly. At output $N$ use
+$N^{-2}$ times the second bound for $\Lambda\le N$ and the
+first bound for $\Lambda>N$. Both sums are $O(N^{-s})$.
+The telescoping limit follows by $L^2$ convergence. Local
+versions follow with nested cutoffs.
+
+Set $v=\Phi(u)$ and define in distributions
+\begin{equation}\label{eq:recover}
+     p=v_t-2\der_i\cA^{0i}(v),\qquad p_t=\der_{ij}\cA^{ij}(v).
+\end{equation}
+For a fixed spatial cutoff $\chi_0$ write $V=\chi_0v$,
+$P=\chi_0p$, $B=2\chi_0\der_i\cA^{0i}(v)$ and
+$C=\chi_0\der_{ij}\cA^{ij}(v)$. Work on a small time cylinder
+where the cutoff is allowed. Then $V_t=P+B$, $P_t=C$.
+Denoting a dyadic piece by a subscript, composition and the
+spatial product rule give uniformly
+\[
+ \norm{V_N}_2\lesssim N^{-7/4},\qquad
+ \norm{B_N}_2\lesssim N^{-3/4},\qquad
+ \norm{C_N}_2\lesssim N^{1/4}.
+\]
+The time integration constant for $P_N$ is in $L^2_x$,
+by testing $P_N=(V_N)_t-B_N$ against a smooth interior time
+average of mass one and integrating $(P_N)_t=C_N$ from that
+average. Thus $P_N$ is Lipschitz in $L^2$ and $V_N$ absolutely
+continuous, up to either endpoint. Average over a forward or
+backward interval of length $\delta=N^{-1}$ at the specified
+time to obtain
+\[
+ \norm{P_N(t)}_2
+   \le2\delta^{-1}\sup\norm{V_N}_2+\sup\norm{B_N}_2+
+                         \delta\sup\norm{C_N}_2
+    \lesssim N^{-3/4},
+\]
+using a fixed smaller length for the finitely many low bands.
+
+This proves local $L^\infty_t\Bes{3/4}_x$ control of $v_t$.
+By continuity of each band and uniform summability with
+a small loss, $v,p$ are locally continuous in time in
+$H^{1+\sigma},H^\sigma$ for $1/2<\sigma<3/4$.
+Equation \eqref{eq:recover} and \eqref{eq:prod} give the
+same $H^\sigma$ continuity for $v_t$, and the inverse chart
+recovers $u$ and $u_t$. In particular the two traces in
+\eqref{eq:r} for data $(F,G)$ are $\Phi(F),\Phi'(F)G$.
+The weakened continuity orders suffice for traces and products.
+The original dyadic powers hold at every time by continuity
+of the individual frequency pieces. A finite cover gives
+uniform bounds along the closed disks, with spatial cutoffs
+equal to one on each disk in a short time interval. These
+arguments apply in the comparison frame since fixed linear
+spatial changes have bounded annular overlap, translations
+preserve norms, and the shear adds a fixed multiple of
+spatial derivatives to the velocity.
+
+\subsection{Two difference equations and an energy inequality}
+
+Put $R=\Phi(U)$, $h=v-R$, and
+$\mathcal R=\cA(R+h)-\cA(R)-Q(R)h$.
+Then $\mathcal R^{00}=0$ exactly. Subtraction gives
+\begin{align}
+ Lh=\der_{ab}(Q^{ab}(R)h)&=\der_i f_i,\qquad
+ f_i=-2\dt\mathcal R^{0i}-\der_j\mathcal R^{ij},\label{eq:first}\\
+ \der_a(\widetilde Q^{ab}\der_b h)
+    &=-\der_a((\widetilde Q^{ab}-Q^{ab}(R))\der_b R),
+       \qquad \widetilde Q=Q(R+h).\label{eq:second}
+\end{align}
+The first has smooth principal coefficients and a spatial
+divergence. The second has an ordinary first-order right side.
+Both follow from distributional differentiation and the
+preceding chain rules.
+
+Take a short interval $I_0=[t_0,t_0+\ell]$, $\ell\le1$,
+starting with equality of the two traces on $D(t_0)$.
+Define
+\[
+  e=\sup_{t\in I_0}\norm{(h,\der h)(t)}_{L^2(D(t))},\qquad
+  A_0=\int_{I_0}\norm{h(t)}_{L^\infty(D(t))}\,dt .
+\]
+Constants below may depend on the fixed truncation, compact
+ranges, smooth reference and the uniform slice bounds just
+proved. They are independent of $e,\ell$ and frequency.
+In \eqref{eq:first} derivatives of the remainder are bounded by
+$C(|h||\der h|+|h|^2)$, so
+\begin{equation}\label{eq:f}
+            \norm{f(t)}_{L^2(D(t))}
+                \lesssim e\norm{h(t)}_{L^\infty(D(t))}.
+\end{equation}
+
+For \eqref{eq:second} use
+\[
+ J^a=T^a(\widetilde Q[\der h,\der h]+h^2)/2
+                -(Th)\widetilde Q^{ab}\der_b h,\qquad
+ T=(1,c(R)).
+\]
+As long as $|h|$ is small the reference signs persist by
+strictness and compactness. The time component controls
+$h^2+|\der h|^2$ and the side flux is nonnegative.
+In the divergence the Hessians cancel except inside
+\eqref{eq:second} multiplied by $-Th$. Its source is bounded by
+$C(|h|+|\der h|)$ and $|\der\widetilde Q|\lesssim1+|\der h|$.
+Integration from the zero data to any intermediate time gives
+\begin{equation}\label{eq:energy}
+          e^2\lesssim\ell e^2+
+                  \int_{I_0}\int_{D(t)}|\der h|^3\,dx\,dt .
+\end{equation}
+
+Here is a justification without assuming a weak energy inequality.
+On interior patches smooth $h$ in spacetime, keeping
+$\widetilde Q$ fixed. For $m\in W^{1,4}$, $v_1\in L^4$,
+the commutator
+$\der_a[m(\eta_\delta*v_1)-\eta_\delta*(mv_1)]$
+for a spacetime mollifier tends to zero locally in $L^2$.
+Indeed its two terms use $(\der_a m)(\eta_\delta*v_1)$
+and the differentiated kernel against
+$(m(x)-m(x-y))v_1(x-y)$ in spacetime variables.
+Both are bounded by $C\norm{\der m}_4\norm{v_1}_4$ on slightly
+larger patches by translations and
+$\int |y||\der\eta_\delta(y)|\,dy=O(1)$.
+Approximation by smooth functions gives the cancellation
+in the limit. This applies to $m=\widetilde Q^{ab}$,
+$v_1=\der_b h$ by \secref{sec:tools}. Therefore the smoothed
+divergence converges in $L^2$ to the source, and the other
+current terms converge in distributions by H\"older.
+
+Integrate the resulting distributional identity using inner
+layers of the disks and time cutoffs. In fact $\der h$ is
+continuous in time in local $H^\sigma$, $\sigma>1/2$, with
+continuous $L^2$ traces on varying circles of positive radii.
+For a line the uniform trace bound follows by Fourier Cauchy
+in the normal frequency using
+$\int(1+\xi^2)^{-\sigma}\,d\xi<\infty$.
+Use flattening as in \secref{sec:tools} and smooth density for
+circles and continuity under the variations. The coefficients
+are continuous. Thus layer averages converge to the quadratic
+lateral flux, and time endpoints follow by slice continuity.
+This proves \eqref{eq:energy}.
+
+
+\subsection{Closing the cubic estimate}
+
+Apply Proposition~\ref{prop:lin} to \eqref{eq:first}.
+On $I_0$ the traces on the initial disk vanish. Thus by
+\eqref{eq:f}, for $m=0,1$,
+\begin{equation}\label{eq:low}
+  \norm{P_N\Ext_t Z_m h}_{L^4(I_0;L^\infty)}
+       \lesssim N^{m+3/4}e A_0 .
+\end{equation}
+For a second bound, separately for each $N$, partition $I_0$
+into consecutive intervals $J$ with
+$N^{7/4}\int_J\norm{f(t)}_{L^2(D(t))}\,dt\le1$,
+filling to equality except possibly on the last interval.
+By absolute continuity and \eqref{eq:f} there are at most
+$1+C N^{7/4}e A_0$ intervals. At every new left endpoint
+use the cutoff traces of $h,h_t$, uniformly bounded in the
+two dyadic norms by the time trace argument. On each piece
+the right side of \eqref{eq:lin} is at most $C N^{m-1}$.
+Summing fourth powers gives
+\begin{equation}\label{eq:high}
+  \norm{P_N\Ext_t Z_m h}_{L^4(I_0;L^\infty)}
+       \lesssim N^{m-1}(1+N^{7/4}e A_0)^{1/4}.
+\end{equation}
+
+Suppose $0<e\le1$ and take dyadic $K$ with
+$e^{-4/3}\le K<2e^{-4/3}$, so $K^{3/4}e\asymp1$.
+Sum \eqref{eq:low} for $m=0$ through $K$ and
+\eqref{eq:high} above it. Since the extension recovers
+$h$ on the disk, H\"older in time gives
+\[
+  A_0\le C\ell^{3/4}
+         \big(A_0+K^{-1}(1+K A_0)^{1/4}\big).
+\]
+Indeed on $N>K$ use
+$1+N^{7/4}e A_0\lesssim (N/K)^{7/4}(1+K A_0)$,
+giving a tail of power $-1+7/16=-9/16$.
+Multiplication by $K$ gives $K A_0\le1$ for small $\ell$
+independently of $e$, since otherwise the right side after
+multiplication is at most $C'\ell^{3/4}K A_0$.
+
+For $m=1$ the entire low projection in \eqref{eq:low} now
+costs at most $C K^{7/4}e A_0\lesssim1$ in $L^4_t L^\infty_x$.
+Its $L^\infty_t L^2_x$ norm is at most $Ce$ by the simultaneous
+local $L^2$ extension and bounded low projection. For each
+$N>K$ these two norms are bounded by $C(N/K)^{7/16}$
+and $C N^{-3/4}$ respectively, by \eqref{eq:high} and the
+dyadic extension bound in \secref{sec:tools}.
+For any such piece $v_1$,
+\[
+  \int_{I_0}\int_{\R^2}|v_1|^3
+   \le\ell^{3/4}\norm{v_1}_{L^4_t L^\infty_x}
+                         \norm{v_1}_{L^\infty_t L^2_x}^2 .
+\]
+This gives $C\ell^{3/4}e^2$ for the low projection and
+$C\ell^{3/4}e^2(N/K)^{-17/16}$ for each upper piece.
+Sum the cube roots by the triangle inequality in spacetime
+$L^3$. Since the sum represents the extended derivative,
+\begin{equation}\label{eq:close}
+          \int_{I_0}\int_{D(t)}|\der h|^3
+                           \lesssim\ell^{3/4}e^2 .
+\end{equation}
+In particular we never sum the high first derivatives in
+$L^4_t L^\infty_x$.
+
+Combining \eqref{eq:close} with \eqref{eq:energy} contradicts
+$e>0$ for short enough intervals. The assumptions $e\le1$
+and small supremum of $|h|$ hold on a short interval from
+equality, by the weaker slice continuity proved above, including
+continuity up to the edge for the field. At a supremum of
+agreement times both traces still agree on the open disk
+by continuity and interior exhaustion. Restarting with zero
+extensions in \eqref{eq:low} proves Theorem~\ref{thm:scalarcompare}.
+This is comparison against a smooth solution only.
+
+\subsection{Conclusion of the main proofs}
+
+Theorem~\ref{thm:scalarcompare} applies to each strict truncation
+in \secref{sec:fold}. Local $\Bes{7/4}$ control entails local
+$H^1$ control, contradicting \eqref{eq:fold}. This proves the
+remaining assertion of Theorem~\ref{thm:one}. Both unselected
+arguments require the candidate regularity on neighborhoods
+of the closed comparison regions, including the bases.
+No approximation property has been used.
+
+If conformality fails on every interval about zero, the algebra
+in \secref{sec:tools} gives defects arbitrarily close to zero,
+possibly at zero itself. By \secref{sec:cap} and
+Theorem~\ref{thm:one} this precludes either universal small-data
+assertion of Theorem~\ref{thm:S}. A single defect anywhere in
+$I$ obstructs the all-data assertion. Conversely
+\eqref{eq:chart} and the linear construction of \secref{sec:tools}
+give both positive assertions with exactly the specified ranges.
+For \eqG, failure of \eqref{eq:null} on every neighborhood
+of zero gives a sequence of defective states tending to zero,
+and failure anywhere in the open ball gives the all-data
+obstruction. This proves Theorem~\ref{thm:G}. For
+Corollary~\ref{cor:selection} use part \textup{(ii)} of
+Theorem~\ref{thm:one} at each such defect and the same positive
+construction for the conformal direction. Testing the
+identity just at the origin would miss even defects flat to
+all orders there.
+
+\section{An ordinary-order example with zero displacement}\label{sec:example}
+
+For \eqref{eq:ohl} use the original spatial coordinates $(s,z)$.
+Put $m=\diag(-1,1,1)$, $l=(-1,1,0)$, $v=D\phi=l\cdot\der\phi$,
+so $q=m+v\,l\otimes l$. The cubic in \eqref{eq:null} at the
+origin on $\xi=(-1,1,0)$ equals $8$. Fix a sufficiently small
+admissible gradient ball. In this model one can impose zero
+displacement everywhere and still obtain all three conclusions
+of Theorem~\ref{thm:one} for arbitrarily small data.
+
+On a plane the equation is
+$(1-v)v_t+(1+v)v_s=0$. Set
+\[
+ V(v)=\frac{1+v}{1-v},\qquad
+ v_0=-\frac{\la h}{2-\la h},\qquad
+          (\phi,\phi_t)|_{t=0}=(0,-v_0)\quad\text{on }D_0 ,
+\]
+using $h$ from \eqref{eq:profile}. Then $V(v_0)=1-\la h$.
+Extend only the velocity by Lemma~\ref{lem:extension}.
+The ordinary $H^{7/4}$ norm is $O(\la)$ by the cap calculation
+with $f=v_0$, and the range is small. No normalization of the
+background cone is needed here. For $v\le0$ the inverse metric
+of the symbol is $m^{-1}-v(m^{-1}l)\otimes(m^{-1}l)$ by
+nullity of $l$ for $m^{-1}$. Thus the causal velocity set is
+contained in the unit disk.
+
+Use $v(t,X(t,y))=v_0(y)$ on the increasing branches and set
+\[
+  \phi(t,s)=-\int_0^t v(\tau,s+t-\tau)\,d\tau,\qquad
+  \phi_s(t,s)=\int_{v_0(s+t)}^{v(t,s)}\frac{dw}{1+V(w)} .
+\]
+Indeed the line in the integral stays on the branch, since
+$s+t-\tau\ge X(\tau,a)$ when $s\ge X(t,a)$ on the second
+family, and $s+t-\tau>\tau$ on the first. Along it the
+derivative of $v$ is $-(1+V(v))v_s$, giving the second
+identity. Thus $\phi_t=\phi_s-v$, the gradient is small and
+the potential solves the required equation with both traces.
+Its second longitudinal derivative is
+\[
+     \frac{v_s(t,s)}{1+V(v(t,s))}
+       -\frac{v_0'(s+t)}{1+V(v_0(s+t))}.
+\]
+The first term has the separation of \eqref{eq:pair} with
+an additional smooth nonzero factor and the divergence of
+\eqref{eq:fold}. The second is $O(\la(1+|\log t|^\alpha))$
+on the pairs and bounded near the fold at fixed small $t>0$,
+since $s_c+t\asymp t$. The latter follows from
+$a_c=K\exp(-(\la t)^{-1/\alpha})$ and the expansion of $m(y)=h(y)/y$
+in \secref{sec:cap}.
+
+The support function depends just on $v$ and is increasing
+in the coordinate $V$ near $e_1$, where $S(e_1)=V$.
+Thus \eqref{eq:moveflux} and both comparisons apply, proving
+the conditional and unselected assertions. Finally on the
+actual plane strip in \secref{sec:life} only $R=V(v)$ is
+needed. It satisfies $R_t+RR_s=0$ and $Y=R_s$ satisfies
+$D_+Y=-Y^2$. Equation \eqref{eq:base} for $R$ follows from
+the convolved velocity since displacement is identically zero.
+The transverse derivative initially vanishes there with its
+time derivative. The same margin argument uses only the
+transported range of $R$ and the upper bound for $R_s$,
+since the full cone depends on $R$ alone. This gives
+\eqref{eq:lifespan} for this datum as well.
+
+\bibliographystyle{plain}
+\bibliography{paper-II}
+\end{document}

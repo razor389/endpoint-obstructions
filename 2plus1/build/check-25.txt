@@ -1,0 +1,47 @@
+                 Fractional endpoint obstructions                         Quasilinear waves in two space dimensions
+                    Use v(t,X(t,y)) = v (y) on the increasing branches and set
+                                         0
+                                ϕ(t,s) = −∫︂ tv(τ,s+t−τ)dτ,            ϕs(t,s) = ∫︂ v(t,s)   dw    .
+                                             0                                    v (s+t) 1 + V (w)
+                                                                                   0
+                 Indeed the line in the integral stays on the branch, since s+t−τ ≥ X(τ,a) when s ≥ X(t,a) on
+                 the second family, and s + t − τ > τ on the first. Along it the derivative of v is −(1 + V (v))vs,
+                 giving the second identity. Thus ϕt = ϕs − v, the gradient is small and the potential solves the
+                 required equation with both traces. Its second longitudinal derivative is
+                                                    vs(t,s)           v′ (s + t)
+                                                               −       0           .
+                                                1+V(v(t,s))       1+V(v0(s+t))
+                 The first term has the separation of (4.3) with an additional smooth nonzero factor and the
+                 divergence of (5.4). The second is O(λ(1+|logt|α)) on the pairs and bounded near the fold
+                 at fixed small t > 0, since s + t ≍ t. The latter follows from a = K exp(−(λt)−1/α) and the
+                                              c                                    c
+                 expansion of m(y) = h(y)/y in Section 4.
+                    The support function depends just on v and is increasing in the coordinate V near e , where
+                                                                                                           1
+                 S(e ) = V. Thus (5.2) and both comparisons apply, proving the conditional and unselected
+                    1
+                 assertions. Finally on the actual plane strip in Section 6 only R = V (v) is needed. It satisfies
+                 R +RR = 0 and Y = R satisfies D Y = −Y2. Equation (6.4) for R follows from the
+                   t      s                   s            +
+                 convolved velocity since displacement is identically zero. The transverse derivative initially
+                 vanishes there with its time derivative. The same margin argument uses only the transported
+                 range of R and the upper bound for Rs, since the full cone depends on R alone. This gives (1.5)
+                 for this datum as well.
+                 References
+                 [1] Albert Ai, Mihaela Ifrim, and Daniel Tataru. The time-like minimal surface equation in
+                    Minkowski space: low regularity solutions, 2021. arXiv:2110.15296v2.
+                 [2] Xinliang An, Haoyang Chen, and Silu Yin. H11/4(R2) ill-posedness for 2D elastic wave
+                    system, 2022. arXiv:2206.14012v1.
+                 [3] Tosio Kato. The Cauchy problem for quasi-linear symmetric hyperbolic systems. Arch.
+                    Rational Mech. Anal., 58:181–205, 1975. doi:10.1007/BF00280740.
+                 [4] Hans Lindblad. Counterexamples to local existence for nonlinear wave equations. In Journées
+                    Équations aux dérivées partielles, pages 1–5, 1994. Exp. X.
+                 [5] Hans Lindblad. Counterexamples to local existence for quasilinear wave equations. Math.
+                    Res. Lett., 5:605–622, 1998. doi:10.4310/MRL.1998.v5.n5.a5.
+                 [6] Gaspard Ohlmann. Ill-posedness of a quasilinear wave equation in two dimensions for data
+                    in H7/4. Pure Appl. Anal., 5:507–540, 2023. Citations refer to arXiv:2107.03732v2 (2022).
+                 [7] Gaspard Ohlmann. On the stability of the ill-posedness of a quasi-linear wave equation in
+                    two dimensions with initial data in H7/4(lnH−β), 2024. arXiv:2407.08409v1.
+                 [8] Hart F. Smith and Daniel Tataru. Sharp local well-posedness results for the nonlinear wave
+                    equation. Ann. of Math. (2), 162:291–366, 2005. doi:10.4007/annals.2005.162.291.
+                                                                 25

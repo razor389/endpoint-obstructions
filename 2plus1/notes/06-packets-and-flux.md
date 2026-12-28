@@ -19,7 +19,8 @@ the further range (47a), including \(21/8\). Section 12
 replaces the remaining global derivative estimates. Section 13
 gives the combined range (60a) and the strict lower boundary.
 The argument is an author proof attempt, pending independent
-review.
+review. The [seventh note](07-physical-estimates.md) continues
+from (61a) below and gives the updated range in (94b).
 
 ## 1. What is being tested
 
@@ -2574,6 +2575,11 @@ times. Separately (10a) still restricts the
 ratios for (11a). The energy proof did not give a raw
 product bound on the low time interval for arbitrarily
 large \(N/D\).
+
+The [follow-up calculation](07-physical-estimates.md) uses
+physical estimates for the differentiated coefficients in
+Sections 1–7. The separate product question in Section 4
+above is not needed there.
 
 These are self-checks of a proposed proof. The sharper
 estimates for the reduced gradient equation make no change

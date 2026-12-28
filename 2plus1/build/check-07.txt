@@ -1,0 +1,60 @@
+              Fractional endpoint obstructions                Quasilinear waves in two space dimensions
+              3   Normalizing a defective characteristic
+              3.1   The cone and its energy flux
+              Inverting (2.5) shows that the future causal velocities with time component one form
+                               B=c+H1/2B ,       S(n) = c·n+√︂H[n,n],    |n| = 1,
+                                            1
+              where S is the support function of B. For smooth variable coefÏcients put T = (1,c), Tv =
+              vt +c·∇v, and set      Ja = Ta(︁Q[∂v,∂v]+v2)︁/2−(Tv)Qab∂ v.                   (3.1)
+                                                                       b
+                    0        2               2     x     0
+              Then J =((Tv) +H[∇v,∇v]+v )/2, J =cJ −(Tv)H∇v. On compact hyperbolic ranges
+               0      2    2
+              J ≍|∂v| +v . At the side of a disk of center C(t) and radius r (t), use the inward spatial
+                                                                        d
+              unit normal n. The outward spacetime conormal, normalized in space, and the corresponding
+              flux satisfy
+                                          ˙                 a             0
+                                  ν = (n·C −r˙ ,−n),    ν J ≥(ν −S(n))J .                   (3.2)
+                                              d          a       0
+              This follows by Cauchy in H. In particular one must test the support in the inward direction.
+              Differentiating (3.1) cancels the Hessians except for −(Tv)Qabvab. The other terms are bounded
+              by C(1+|∂Q|)J0 on compact coefÏcient sets. We call the side strict if ν −S(n) has a positive
+                                                                            0
+              lower bound.
+                 Werecall why the smooth local Cauchy theory applies here. For v = U , z = U write, with
+              the appropriate state,                                          t  i   i
+                                                               Ut = v,
+                                              i      i j    ij
+                                        v +2c ∂ v +(c c −H )∂ z = B,
+                                         t      i              i j
+                                         (z ) +cj(∂ z −∂ z )−∂ v = 0.
+                                           i t     j i   i j    i
+                           ab ′        00
+              Here B = −(A )(U)UaUb/A (U)for(S)andB =0for(G),withUa replacedbythefirst-order
+              variables. At frozen principal level the change w = v+ciz gives Tw−Hij∂ z , Tz −∂ w. Thus
+                2   2                                          i               i j  i   i
+              U +w +H[z,z]symmetrizes the system. The spatial curl of z solves a homogeneous transport
+              equation with zeroth order terms, by taking the exterior derivative. It vanishes for compatible
+              data, hence z = ∇U persists. The classical smooth symmetric hyperbolic Cauchy theorem (see
+              [3]) gives positive existence time for each smooth compact datum with a strict range margin.
+              For its application one can smoothly cut off the coefÏcients outside a neighborhood of the
+              compact state set, extending c,H by interpolation with 0,Id, and use continuity of the solution
+              to stay in that neighborhood. No uniform time with respect to regularization is used.
+              3.2   An internally tangent velocity disk
+              Fix a defect (1.4) at z or p , and mark background values by a star. The spatial part of the
+                                 ∗    ∗                                               √︁
+              witnessing covector is nonzero. Choose its overall sign so that ξ + c · ξ = − H [ξ ,ξ ].
+                           1/2                                          0    ∗  x        ∗ x x
+              Choose M = H    Owith O orthogonal and Mtξ = a e , a > 0, e = (1,0). Make the change
+                           ∗                            x    ∗ 1  ∗     1
+                   x=Wt+BX, X=(s,z),            W=c −Me , B=2M, L=(︄1 0)︄.                  (3.3)
+                                                      ∗     1                   W B
+                                 ˆ︁   −1   −t                          −tˆ︁
+              The symbol is now q = L qL , evaluated in (G) at p = L p. The density in (S) is
+                     −1   −t
+              | detL|L AL . Both defect contractions transform by the chain rule and the covector
+              becomes 2a (−1,1,0). In the continuous classes the transformations are valid distributionally,
+                        ∗
+              by linear pullback in divergence form for (S) and the almost everywhere Hessian identity
+                                                       7
