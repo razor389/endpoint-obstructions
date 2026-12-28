@@ -1,11 +1,11 @@
 # Review queue
 
-The [working draft](build/endpoint-obstructions.pdf) now ends with
+The [working draft](papers/endpoint-obstructions.tex) now ends with
 examples and open questions on pp. 31–32, followed by Appendices A–C.
-The [author self-check](notes/author-review.md) uses the numbering of
-the [previous version](build/pre-appendix-review.zip). The proofs in
-§§2–18 are unchanged. All 43 claim reviews remain pending. No reader
-is running.
+The [author self-check](notes/author-review.md) uses the numbering from
+before the [appendix revision](notes/decisions.md#2026-12-27--appendix-revision-author-edit).
+The proofs in §§2–18 are unchanged. All 43 claim reviews remain pending.
+No reader is running.
 
 | Assignment | Scope | Next check |
 |---|---|---|

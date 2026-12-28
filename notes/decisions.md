@@ -67,8 +67,8 @@ unread. No review state was promoted.
 in §20. The obstruction proofs and the converse use none of the further
 algebra, variational families or curvature calculations. Retain those in
 Appendices A–C, including the conditional flux bound. The earlier
-[author check](author-review.md) uses the numbering of the
-[pre-appendix copy](../build/pre-appendix-review.zip).
+[author check](author-review.md) uses the numbering of the pre-appendix
+draft stored locally as `build/pre-appendix-review.zip`.
 
 **Mathematical clarifications.** In prop:affine-null replace the assertion
 of changing speed by the root calculation at \(p=(0,b,0,0)\). The derivatives
@@ -91,8 +91,8 @@ differ from v2 only in the TeX entry point among their inputs. The
 smooth cap comparisons and EO05 correction are still unreviewed.
 All 43 dependency maps remain partial or unmapped.
 
-* [PDF](../build/endpoint-obstructions.pdf) SHA-256 `13f4fd7808c791df0cf0a23757c083f9974660dc984551ff7af2f717ce445fc6`
-* [Local ZIP](../build/specialist-review.zip) SHA-256 `456371a97cbca06158290cfa7da02e5812b0ac8c0f2d7114c22fae60a79e20ef`
+* `build/endpoint-obstructions.pdf` SHA-256 `13f4fd7808c791df0cf0a23757c083f9974660dc984551ff7af2f717ce445fc6`
+* `build/specialist-review.zip` SHA-256 `456371a97cbca06158290cfa7da02e5812b0ac8c0f2d7114c22fae60a79e20ef`
 
 The [2+1 investigation](../2plus1/START.md) is a standalone problem
 with open fractional estimates. It supplies no evidence for this paper.

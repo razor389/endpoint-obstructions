@@ -363,9 +363,8 @@ in all three cases. These are finite checks on smooth jets only.
 
 ### Local handoff · 27 December 2026
 
-The anonymous [43-page PDF](../build/endpoint-obstructions.pdf) and
-[questions](../SPECIALIST.md) match both entries in the
-[local ZIP](../build/specialist-review.zip). I inspected the rendered
+The anonymous 43-page PDF and questions match both entries in the
+local ZIP (now `build/pre-appendix-review.zip`). I inspected the rendered
 pages, contents, table, bibliography, final TeX and Biber logs and
 page destinations. The part bookmarks resolve to pp. 5, 21 and 31.
 The only TeX warning was the expected disabled shell escape notice.
