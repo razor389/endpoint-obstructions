@@ -1,0 +1,1544 @@
+% Standalone research draft. Compile twice with pdflatex.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,enumitem,microtype}
+\usepackage[width=161mm,height=240mm,headheight=15pt,headsep=7mm,footskip=11mm]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{sea}{RGB}{19,75,85}
+\usepackage[bookmarksnumbered=true,colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea,
+pdftitle={Optical superpositions and endpoint energy estimates for planar quasilinear waves},pdfauthor={}]{hyperref}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\scshape Optical superpositions and endpoint estimates}
+\fancyhead[R]{\small\itshape Geometric variant \enspace$\cdot$\enspace Research draft}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlist{leftmargin=*,itemsep=3pt,topsep=4pt}
+\setlength{\parindent}{1.2em}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\small\scshape\color{sea} Paper III \enspace$\cdot$\enspace Geometric variant \enspace$\cdot$\enspace Research draft for verification\par}
+\medskip
+{\LARGE\bfseries Optical superpositions and endpoint energy\\[3pt]
+estimates for planar quasilinear waves\par}
+\end{center}
+\begin{abstract}
+We investigate a geometric proof of ordinary endpoint local
+well-posedness for a reduced scalar wave equation depending on
+the gradient in two space dimensions. The structural assumption
+is the nonlinear null identity throughout a neighborhood of the
+initial state range. We propose an energy argument using a corrected
+transverse variation of the null rays, an angular determinant
+identity on spatial slices, and a bilinear estimate with one
+unrestricted wave. The optical construction uses a smoothed
+metric on short intervals. An averaged comparison of its leaves
+with the true energy current pays for the difference of the
+two metrics. We give the details of this proposed proof at
+\(H^{11/4}\times H^{7/4}\) for independent scrutiny.
+\end{abstract}
+
+\section{Problem and proposed result}
+
+Consider a real scalar field on the plane with time coordinate
+\(x^0=t\). Set \(p=d\phi\), \(h_{ab}=\partial_a p_b\).
+The equation and structural assumption are
+\[
+ q^{ab}(p)h_{ab}=0,\qquad
+ dq(P)[k](k,k)=0\quad\text{whenever }q(P)(k,k)=0 .
+\]
+Here \(dq(P)[k](k,k)=\partial_{P_c}q^{ab}(P)k_c k_a k_b\).
+The symmetric matrix \(q\) is smooth on an open state domain
+containing zero, has signature \((-++)\), and satisfies \(q^{00}<0\).
+Require the identity throughout an open subset \(\mathcal O\)
+of this domain. All second derivatives are coordinate derivatives.
+The time vector need not be timelike. No variational structure
+or divergence-form interpretation of the equation is used.
+
+Take the ordinary inhomogeneous Fourier norms with weights
+\(\langle\xi\rangle^r=(1+|\xi|^2)^{r/2}\) on \(\mathbb R^2\).
+Write \(\mathcal H^r=H^r\times H^{r-1}\) and
+\(\mathcal X^r_T=C([0,T];H^r)\cap C^1([0,T];H^{r-1})\).
+A solution has the two prescribed traces, a continuous gradient
+in the state domain, and satisfies the equation solved for
+\(\phi_{tt}\) in distributions. Products on the right are well
+defined by the estimates below.
+
+\begin{theorem}[Proposed endpoint theorem]\label{t:main}
+Suppose \((F,G)\in\mathcal H^{11/4}\) and the range closure of
+\(p_{\rm in}=(G,\nabla F)\) lies compactly in \(\mathcal O\).
+There is an open neighborhood of these data and a common \(T>0\)
+on which the following hold.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item There is a solution in \(\mathcal X^{11/4}_T\), unique in
+the admissible continuous class without a selection condition.
+The states of the constructed solutions lie in a common compact
+subset of \(\mathcal O\).
+\item The solution map is continuous in this topology, and
+\[
+ \|p^1-p^2\|_{C_tL^2_x}\lesssim\|p^1_{\rm in}-p^2_{\rm in}\|_2 .
+\]
+Every sufficiently close smooth Sobolev approximation exists
+through \(T\). Convergent approximations converge strongly in
+\(\mathcal X^{11/4}_T\), including spatial convolution of both
+original traces with any fixed smooth compact approximate identity
+of mass one. Higher orders persist.
+\item There is finite propagation with any strict upper bound
+for causal speeds on the common compact state neighborhoods.
+If \(0\in\mathcal O\), sufficiently small data have a uniform
+interval with no support bound.
+\end{enumerate}
+\end{theorem}
+
+A model beyond the graph equation is the block diagonal symbol
+with \(q^{00}=-1\), \(q^{0j}=0\) and spatial block
+\(\left(\begin{smallmatrix}1-2p_2&p_1\\p_1&1\end{smallmatrix}\right)\).
+It is Lorentz near zero and its cubic vanishes identically by
+direct expansion. At zero, \(k=(1,1,0)\), \(w=(0,0,1)\) give
+\(q(k,w)=0\) and \(dq[w](k,k)=-2\). In contrast the inverse
+of a constant metric plus \(p\otimes p\) has
+\(dq[w](k,k)=-2q(k,w)q(k,p)\). The proof allows the mixed
+entry in the first example.
+
+\subsection{Method and context}
+
+The analytic goal is to control the product of a derivative
+of the background at spatial scale \(K\) with the derivative
+of a test potential, when their contraction vanishes on a
+repeated null covector. We give the estimate in
+\eqref{e:54}. The gain \(K^{-1/16}\) suffices to sum the
+background scales. The test potential can have arbitrarily
+low or high frequencies. In particular the bound serves both
+the linearized equation and the nonlinear commutator.
+
+An important precedent is the one-sided method of Klainerman
+and Rodnianski \cite[Theorem~3.3 and Section~4]{KR}. They
+represent one input by an optical superposition in three
+space dimensions and estimate a spatial null form using
+tangential derivatives of the other input on null hypersurfaces.
+They distinguish this estimate from the task of controlling
+the error of the representation. Compare also the characteristic
+energy argument of Smith and Tataru \cite[Lemmas 5.6 and 5.8]{ST}
+for field-dependent waves. Their general planar threshold is
+strictly above \(7/4\) for the field, corresponding to strictly
+above \(11/4\) after the gradient shift. For the special
+timelike minimal surface equation, Ai, Ifrim and Tataru
+\cite{AIT} develop a low regularity theory using the geometry
+of that equation. Our question concerns a general reduced
+symbol satisfying the displayed identity. This draft addresses
+the method of proof and makes no priority claim.
+
+The proof uses the one-dimensional screen in two ways. First,
+the equation expresses its pure second derivative in terms of
+a derivative along the ray. A corrected angular variation then
+avoids second derivatives of the state. Second, the determinant
+of two spatial phase gradients is a divergence. Dividing by
+angular separation and retaining the angular Jacobian at every
+scale yields a slice estimate for the full optical sum.
+On intervals of length \(cK^{-3/8}\) we use ordinary planes
+at the starting time and the symbol of the spatially smoothed
+background. The resulting error is integrable with a small
+operator norm. A spatial average then controls the flux mismatch
+for the unrestricted test. The argument needs no Strichartz
+estimate. The proposed proof is independent of the modified
+energy construction of Paper III.
+
+\section{States, rays and the energy current}
+
+Let \(p=d\phi,\ h_{ab}=\partial_a p_b\), with \(x^0=t\). The
+Hessian is the coordinate Hessian. On a slab \([0,t_*]\),
+\(0<t_*\le1\), suppose
+\begin{equation}\label{e:1}
+ q^{ab}(p)h_{ab}=0,\qquad
+ \sup_t\|p(t)\|_{H^{7/4}(\mathbb R^2)}\le\varepsilon.
+\end{equation}
+Use smooth Sobolev solutions until the limiting argument in Section 7. The state can be a perturbation
+of a constant gradient after affine subtraction. Assume \(q\)
+smooth symmetric of signature \((-++)\) with \(q^{00}<0\) and
+\(dq(p)[k](k,k)=0\) for every \(q(p)\)-null covector throughout
+a fixed open neighborhood of the small state ball. Divide by
+\(-q^{00}\), keeping the name \(q\). This preserves the equation,
+cone and identity. Use \(g=q^{-1}\) after this normalization.
+Constants are uniform on compact state charts with uniform
+hyperbolicity, smooth bounds and range margins. All uses of
+smallness below are independent of higher smooth norms.
+The potential orders corresponding to \eqref{e:1} are
+\(H^{11/4}\times H^{7/4}\) with the Fourier weights
+\(\langle\xi\rangle^{11/4},\langle\xi\rangle^{7/4}\).
+
+Unless stated otherwise every norm in time below is on a
+subinterval of this slab. Spatial dyadic cutoffs are obtained
+by differences of a fixed smooth real radial low pass, equal
+to one through the unit ball and zero outside twice that ball,
+dilated to scales \(D=2,4,\ldots\), with a bottom ball at 1.
+Use subscripts for bands, \(p^D=S_Dp\) for the low pass.
+By spatial Bernstein
+\begin{equation}\label{e:6}
+ \|p\|_\infty+[p(t)]_{C_x^{3/4}}\lesssim\varepsilon .
+\end{equation}
+For the seminorm sum
+\(C\varepsilon D^{-3/4}\min(1,D|x-y|)\) over the dyadic
+bands. Products by \(H^{7/4}\) functions act boundedly on
+\(H^{3/4}\) by interpolation between the algebra bound and
+multiplication on \(L^2\). Composition by smooth functions,
+with the constant separated, preserves \(H^{7/4}\) with
+uniform bounds on small balls. To see this telescope over
+low passes. Each increment \(a_D p_D\), with \(a_D\)
+an average of the first differential, has \(L^2\) bound
+\(C\|p_D\|_2\) and \(j\)-th derivative bound
+\(C_jD^j\|p_D\|_2\) by the product rule. Sum against
+\(\min(1,(D/E)^j)\) at output \(E\) with \(j>7/4\)
+using dyadic convolution after weighting. These bounds
+and the solved equation give
+\(\|h\|_{L^\infty_t H^{3/4}}\lesssim\varepsilon\).
+On any spatial graph with uniformly bounded slope, an input
+of frequency at most \(C D\) has arclength \(L^2\) norm
+at most \(C D^{1/2}\) times its spatial \(L^2\) norm. Take
+the one-dimensional supremum by Bernstein in the normal
+coordinate at every projected point and integrate.
+
+\subsection{Ray geometry}
+
+Write \(b^j=q^{0j},\ H^{jl}=q^{jl}+b^j b^l\), positive definite.
+For sign \(i=\pm1\), spatial unit covector \(n=(\cos\theta,\sin\theta)\),
+\(e=n^\perp=\partial_\theta n\), set
+\[
+ \gamma=b\cdot n+i\sqrt{H[n,n]},\quad k=(\gamma,n),\quad
+ s_0=(q^\sharp k)^0,\quad L=(1,V)=q^\sharp k/s_0,\quad T=(0,e).
+\]
+The ray equations for \(\omega(p,\xi)=|\xi|\gamma(p,n)\),
+\(\xi=r n,\ r>0\), are \(x'=V=-\omega_\xi,\ \xi'=\omega_x\).
+The latter partial derivative holds \(\xi\) fixed. The shift
+is unrestricted and \(s_0=-i\sqrt{H[n,n]}\) is separated from
+zero even when \(\gamma=0\). If \(w(A)=dq[w](k,k)\), the identity
+gives \(A=a L+d T\). Set \(m=g(T,T)>0\) and take the other
+null vector \(U\perp_g T,\ g(L,U)=-2\). Then \(h(T,T)=mh(L,U)\)
+by \eqref{e:1}. With \(P(t)=p(t,x(t))\) the ray equations become
+\begin{equation}\label{e:3}
+ (\log r)'=-h((0,n),A)/(2s_0),\qquad
+ \theta'=-h(T,A)/(2s_0)=C_c P'_c,\qquad
+ C_c=-\frac{aT^c+dmU^c}{2s_0}.
+\end{equation}
+These use the actual state and Hessian, with no smoothing.
+
+In a family labeled by \(y\), \(\xi\cdot x_y\) is conserved by
+homogeneity. If initially zero, write \(x_y=j e\), and set
+\[
+ B=\theta_y-C_c P_{c,y},\quad
+ D_c=\partial_{p_c}+C_c\partial_\theta,\quad
+ F_{cd}=D_c C_d-D_d C_c,\quad
+ \beta=e\cdot V_\theta=1/(s_0m).
+\]
+For the last equality differentiate \(q(k,k)=0\) twice in
+\(\theta\), using \(q(k_\theta,k_\theta)=1/m\).
+Differentiating \(x'=V\), then \eqref{e:3}, gives
+\begin{equation}\label{e:4}
+ \begin{split}
+ j'&=\beta B+\lambda j,\qquad \lambda=(e\cdot D_c V)Tp_c,\\
+ B'&=\mu B+\mathcal K j,\qquad
+ \mu=(\partial_\theta C_d)Lp_d,\quad
+ \mathcal K=F_{cd}(Tp_c)(Lp_d).
+ \end{split}
+\end{equation}
+Indeed the terms containing \(P_{ty}\) cancel in \(B'\).
+The remaining state derivatives of \(C\) occur antisymmetrically
+after substituting \(P_y=jTp\) and \(\theta_y=B+C P_y\).
+In particular \(|\lambda|+|\mu|\lesssim |Tp|+|Lp|\) and
+\(|\mathcal K|\lesssim |Tp|\,|Lp|\). The correction has removed third derivatives of the potential.
+
+For a phase \(u\) with \(du=rk\) and \(u_t=\omega(p,\nabla u)\)
+the ray equations follow by spatial differentiation. Conversely
+when the ray projection from a spatial slice is invertible,
+transport the initial phase values. Euler homogeneity preserves
+the pairings of \(\xi\) with every position variation, as
+differentiating \(\xi\cdot x_y\) and using
+\(\omega=\xi\cdot\omega_\xi\) shows. Thus \(\nabla u=\xi\)
+and \(u_t=-\xi\cdot V=\omega\). Write \(\Theta\) for the
+Eulerian angle. If \(x_y=je\), then
+\(T\Theta=B/j+C_c Tp_c\). Differentiating the eikonal
+equation in direction \(X\) gives
+\(d^2u(X,L)=-r h(X,A)/(2s_0)\). The frame decomposition
+\(q=T\otimes T/m-(L\otimes U+U\otimes L)/2\) gives
+\begin{equation}\label{e:45}
+ \Box_p u/r=T\Theta/m+h(U,A)/(2s_0)=B/(mj),\qquad
+ \Box_p=q^{ab}(p)\partial_{ab}.
+\end{equation}
+Here \(d^2u(T,T)=rT\Theta\) and \(C_cTp_c/m\)
+cancels \(h(U,A)/(2s_0)\) by \(h(T,T)=mh(L,U)\).
+We will keep the error in this computation for smoothed
+states.
+
+\subsection{The symmetric system}
+
+Use the symmetric hyperbolic completion with right side
+\(B^l(p)\partial_l p\). On a test state \((v,\alpha')\) its
+frozen formula is
+\[
+ (2b^l\partial_l v+q^{lj}\partial_l\alpha'_j,\quad
+ \partial_j v+b^l(\partial_l\alpha'_j-\partial_j\alpha'_l)).
+\]
+The extra term vanishes on spatial gradients. With
+\(w=v-b\cdot\alpha'\), the principal part in
+\(\partial_t-b\cdot\nabla\) is
+\((H^{lj}\partial_l\alpha'_j,\nabla w)\). Hence
+\(A_0[(v,\alpha')]=w^2+H[\alpha',\alpha']\) is a positive
+symmetrizer. In the \(n\) direction the matrix \(B(n)\)
+has eigenvalues
+\(b\cdot n,\ b\cdot n\pm\sqrt{H[n,n]}\). For the chosen
+extreme eigenvalue \(\gamma\) its eigenspace is spanned by \(k\).
+
+The current on a state \(z=(v,\alpha')\) has components
+\[
+ J^0=z^tA_0(p)z,\qquad
+ J^l=-z^t(A_0 B^l)(p)z.
+\]
+On a characteristic hypersurface its signed flux density
+\(i k_a J^a\), where \(i=\pm1\) is the real branch sign, is
+nonnegative and uniformly comparable to
+\begin{equation}\label{e:11}
+ |v+V\cdot\alpha'|^2+|e\cdot\alpha'|^2 .
+\end{equation}
+Indeed \(i A_0(\gamma-B(n))\) has a uniform gap off the line
+spanned by \(k\), the common kernel of the two functionals.
+Whenever there is a risk of confusion we use \(\mathrm i\)
+for the imaginary unit.
+
+\section{An angular determinant estimate on spatial slices}
+
+Fix a spatial slice. Consider smooth real phases \(u_\alpha(x)\)
+on the plane, periodic in \(\alpha\) of period \(2\pi\), with
+\(\nabla u_\alpha=r_\alpha n(\Theta(x,\alpha))\),
+\(r_\alpha\sim1\), \(|\Theta-\alpha|\le1/4\) in a lift, and
+\begin{equation}\label{e:36}
+ 1/2\le\partial_\alpha\Theta\le2,\qquad
+ \sup_x[\partial_\alpha\Theta(x,\cdot)]_{C^\sigma}\le C,
+                           \quad 0<\sigma<1 .
+\end{equation}
+The determinant of two spatial phase gradients becomes a
+spatial divergence on integrating a profile in its scalar
+argument. Its quotient by the angular separation produces
+a Hilbert transform. The variable angular Jacobian requires
+a separate estimate at each angular scale.
+
+\begin{lemma}[Optical synthesis]\label{l:synth}
+For scalar profiles \(g_{D,\alpha}\) with Fourier support in
+\(D/2\le|\lambda|\le2D\), \(D\in2^{\mathbb Z}\), one has
+\begin{equation}\label{e:40}
+ \left\|\sum_D\int_{\mathbb S^1}
+ a(x,\alpha)r_\alpha g_{D,\alpha}(u_\alpha)\,d\alpha\right\|_2
+ \lesssim_\nu \sup_x\|a(x,\cdot)\|_{H^\nu}
+       \left(\sum_D D^{-1}\|g_D\|_{L^2_{\alpha,v}}^2\right)^{1/2},
+ \quad \nu>1/2 .
+\end{equation}
+The implicit constant is uniform under the stated bounds.
+Here \(v\) is the real profile variable.
+\end{lemma}
+
+\subsection{A local synthesis lemma}
+
+Fix a time and an angular interval \(I_0\) of length \(d_0\),
+to be chosen small independently of \(D\). Suppress time.
+Write \(g_\alpha(v)\) for arbitrary profiles with scalar
+Fourier support in \(D/2\le|\lambda|\le2D\). Use the norm
+\(\|g\|^2=\int_{I_0}\|g_\alpha\|_{L^2_v}^2\,d\alpha\).
+For a fixed real smooth spatial cutoff \(\chi\) on a fixed box define
+\[
+ Z_\alpha(x)=r_\alpha(x)g_\alpha(u_\alpha(x)),\qquad
+ M=\sup_{g\ne0}
+ \frac{\sqrt D\ \|\chi\int_{I_0} Z_\alpha\,d\alpha\|_{L^2_x}}
+      {\|g\|}.
+\]
+We claim \(M\lesssim1\) for a sufficiently small fixed \(d_0\).
+It is finite for each \(D\) since
+\(\|g_\alpha(u_\alpha)\|_{L^2(\mathrm{box})}
+\lesssim\|g_\alpha\|_2\) by the uniform normal derivative
+and bounded transverse length. The definition controls profiles
+multiplied by any bounded function of the parameter alone,
+including restriction to any smaller interval.
+
+For clarity, a kernel \(K(x,\alpha,\beta)\) supported on
+pairs at separation \(O(d)\) may be estimated by dividing
+\(I_0\) into intervals of length \(d\) and restricting to
+neighboring pairs of intervals. On each such rectangle suppose
+it is a sum of separated terms
+\[
+ c_\ell(x)f_\ell(\alpha)h_\ell(\beta),\qquad
+ \sum_\ell\|c_\ell\|_\infty\|f_\ell\|_\infty\|h_\ell\|_\infty
+                  \le A_d.
+\]
+Then
+\begin{equation}\label{e:37}
+ \left|\int\chi^2\iint K(x,\alpha,\beta)
+           Z_\alpha\overline{Z_\beta}\,d\alpha\,d\beta\,dx\right|
+            \lesssim A_d M^2D^{-1}\|g\|^2 .
+\end{equation}
+Apply the definition twice on the two intervals and sum by
+bounded neighbor count and Cauchy--Schwarz. A smooth kernel
+with derivatives through order four bounded by \(A_d\) after
+rescaling to unit size admits this expansion up to a constant,
+by smooth cutoff and Fourier series on a larger square. So
+does a one-variable factor uniformly \(C^{1,\sigma}\) after
+rescaling, using Fourier decay \(O((1+|k|)^{-1-\sigma})\).
+For the latter, integrate by parts once and difference the
+derivative by half a wavelength. These constructions work
+with \(x\)-dependent functions since the coefficient bounds
+are uniform in \(x\). Products of expansions multiply the bounds.
+
+Consider the continuous kernel with diagonal values by \eqref{e:36},
+\[
+ W(x,\alpha,\beta)=
+ \frac{\sin(\Theta(x,\beta)-\Theta(x,\alpha))}{\beta-\alpha}.
+\]
+We have
+\begin{equation}\label{e:38}
+ \left|\int\chi^2\iint W Z_\alpha\overline{Z_\beta}
+                   \,d\alpha\,d\beta\,dx\right|
+                   \lesssim D^{-1}\|g\|^2.
+\end{equation}
+Let \(G'_\alpha=g_\alpha\) by Fourier division by
+\(\mathrm i\lambda\). Before division by the angle difference
+the integrand is a determinant,
+\[
+ \sin(\Theta(x,\beta)-\Theta(x,\alpha))Z_\alpha\overline{Z_\beta}
+ =\det\big(\nabla[G_\alpha(u_\alpha)],
+                   \nabla[\overline{G_\beta(u_\beta)}]\big).
+\]
+Initially omit
+\(|\beta-\alpha|<\kappa\). Integrate by parts in space on
+the first factor. The term with two derivatives on the second
+vanishes by antisymmetry. The remaining term pairs
+\(G_\alpha(u_\alpha)\) against the truncated angular Hilbert
+transform of \(\nabla\overline{G_\beta(u_\beta)}\), with
+a bounded factor involving \(\nabla\chi^2\). Extend by zero
+in angle. The truncated Hilbert transforms are uniformly
+bounded on \(L^2\) by Plancherel, since the integrals of
+\(\sin v/v\) over intervals on the positive axis are uniformly
+bounded. The two \(L^2_{x,\alpha}\) norms on the box are at most
+\(C D^{-1}\|g\|\) and \(C\|g\|\), respectively, by coarea.
+Let \(\kappa\) decrease to zero by boundedness of \(W\) and
+integrability of the product. Density gives the result for all
+band inputs.
+
+\subsection{Absorbing the angular error without a logarithm}
+
+Write \(b(x,\alpha)=\partial_\alpha\Theta(x,\alpha)\) in this
+paragraph only. On the dyadic lengths \(d=2^{-j}d_0\) take
+\(b_d(x,\alpha)\) to be the angular smoothing of \(b\) at
+scale \(d\) with a fixed smooth compactly supported kernel
+of integral one. At the top length use instead the constant
+in angle \(b_{d_0}(x)=b(x,\operatorname{mid} I_0)\).
+Let \(\rho_d=\rho((\beta-\alpha)/d)\) for smooth \(\rho=1\)
+through radius 1 and zero from radius 2. Then on \(I_0^2\)
+\begin{equation}\label{e:39}
+ b_{d_0}-W=\sum_{d\le d_0}
+ \left\{ \rho_{d/2}(b_d-b_{d/2})
+                 +(\rho_d-\rho_{d/2})(b_d-W)\right\}.
+\end{equation}
+This telescopes with remainder \(\rho_{d/2}(b_{d/2}-W)\)
+tending uniformly to zero. The first term of each summand has
+the separated expansion in \eqref{e:37} with \(A_d\lesssim d^\sigma\),
+by \eqref{e:36} and the derivative bounds for angular smoothing with
+the constant part subtracted. For the second, the angular
+separation is comparable to \(d\). In one neighboring rectangle
+choose a common center \(c\) and write
+\[
+ \Theta(x,\nu)-\Theta(x,c)=b(x,c)(\nu-c)+E(x,\nu).
+\]
+For \(|\nu-c|\le C d\), the rescaled one-variable
+\(C^{1,\sigma}\) norm of \(E\) is \(O(d^{1+\sigma})\).
+The sine of the difference of these two angle increments
+has linear term \(b(x,c)(\beta-\alpha)\) and remainder of
+separated norm \(O(d^{1+\sigma}+d^3)\). Indeed expand sine
+in its absolutely convergent series in the algebra of separated
+expansions, the full argument having norm \(O(d)\).
+The factor \((\rho_d-\rho_{d/2})/(\beta-\alpha)\) costs
+\(C/d\) by smooth rescaling, and
+\(b_d-b(x,c)\) has rescaled smooth bounds \(O(d^\sigma)\)
+on this rectangle. Thus the second term obeys the same
+estimate as the first, uniformly down to arbitrarily small
+angular scales. All one-variable cutoff extensions can be made
+on fixed enlargements of the rescaled intervals using the full
+angular charts.
+
+Use \eqref{e:37}--\eqref{e:39} and \(b_{d_0}\ge1/2\) to conclude
+\[
+ \tfrac12 M^2\le C+C_\sigma d_0^\sigma M^2.
+\]
+The constants are independent of \(I_0,D\). Choose \(d_0\)
+small and absorb. This proves the single-band assertion. 
+\subsection{Summation and angular factors}
+
+First use \(a=1\)
+and finitely many dyadic bands. Redefine \(M\) using the
+sum of the profiles and the weighted square sum on the right.
+The rectangle estimate \eqref{e:37} and the absorption step apply
+verbatim with the new input norm, which squares additively in
+disjoint angular intervals. In \eqref{e:38} for bands \(D,E\)
+integrate by parts on the higher frequency primitive. The
+bound is \(C\max(D,E)^{-1}\|g_D\|\|g_E\|\), since either
+choice of primitive leaves a uniformly bounded angular Hilbert
+transform. Relative to the two weighted norms the kernel is
+\((\min(D,E)/\max(D,E))^{1/2}\), summable in dyadic ratios.
+This gives a bound independent of the finite set. Partition
+the circle as before. For general \(a\) expand in angular
+Fourier series and use Cauchy--Schwarz at each \(x\) with
+weights \(\langle k\rangle^{2\nu}\) on the coefficients.
+On integrating the other factor use the bound for \(a=1\)
+on each modulated input \(e^{\mathrm i k\alpha}g_{D,\alpha}\)
+and sum \(\sum_k\langle k\rangle^{-2\nu}\). This proves \eqref{e:40}
+and allows completion. The order of the supremum and angular
+norm in \eqref{e:40} is important. 
+To pass to the full plane take a cutoff equal to one on a
+ball of radius \(R\ge1\), supported in the double ball
+with first derivative \(O(1/R)\). The coarea estimate for
+each factor in \eqref{e:38} now costs \(C R^{1/2}\) by the positive
+directional derivative in direction \(n(\alpha)\).
+The cutoff derivative pays for both factors. All remaining
+constants are independent of the box. Let \(R\) tend to
+infinity. This proves Lemma~\ref{l:synth}.\hfill\(\square\)
+
+\section{Short intervals with plane initial optical data}
+
+For a spatial scale \(K\), we construct phases of a smoothed
+metric. The gain is that the initial data problem for the
+optical sum will reduce to Fourier inversion on the original
+slices. The cost is a residual and a mismatch of null cones.
+We estimate the former in this section and the latter in the
+next. The estimates for an optical input are uniform in its
+own radial frequency.
+
+\subsection{Bounds for the smoothed equation}
+
+Let \(K\ge1\) be dyadic, \(P=p^{K}\) the spatial low pass,
+\(h^P=dP\), \(E=q(P):h^P\), and write
+\[
+ \ell_K=c K^{-3/8},\qquad
+ \nu=9/16,\qquad \sigma_0=1/32.
+\]
+The small constant \(c>0\) is fixed. In this and the following
+sections work globally in space with smooth backgrounds as in
+\eqref{e:1}. For any fixed required integer \(a\ge0\),
+\begin{equation}\label{e:47}
+ \begin{split}
+ \|\nabla^a h^P\|_\infty&\lesssim_a \varepsilon K^{a+1/4},\\
+ \|\nabla^a E\|_\infty&\lesssim_a\varepsilon^2 K^{a-1/2},
+ \qquad \|\nabla^a E\|_2\lesssim_a\varepsilon^2 K^{a-3/2}.
+ \end{split}
+\end{equation}
+The derivatives denoted by \(\nabla\) are spatial. To check
+the low pass residual in detail, use
+\(E=q(P):S_K h-S_K(q(p):h)\) with \(S_K\) the low pass.
+Replacing \(q(p)\) by \(q(P)\) under the cutoff gives the
+two bounds using \(h\in H^{3/4}\). Indeed the coefficient
+difference has \(L^2\) and supremum bounds
+\(C\varepsilon K^{-7/4}\) and \(C\varepsilon K^{-3/4}\).
+Above a small multiple of \(K\) use the latter and the
+\(L^2\) input tail \(C\varepsilon K^{-3/4}\). Below it use
+the former and \(C\varepsilon K^{1/4}\) for the input
+supremum. Outside derivatives on \(S_K\) cost \(K\) each. For the low pass commutator, a first moment
+alone with the entire \(L^2\) norm of \(h\) would lose a
+power. On \(h_{\ge c_1K}\) use that moment and the
+\(L^2\) tail \(O(\varepsilon K^{-3/4})\). On lower inputs,
+\(c_1\) small, only coefficient frequencies \(\gtrsim K\)
+contribute because the cutoff is constant near zero. Their
+\(L^2\) bound is \(C\varepsilon K^{-7/4}\). For \(a\) derivatives
+the same counts cost \(K^a\). More explicitly, in the first
+part apply the differentiated cutoff to the commutator as
+a kernel multiplying the coefficient difference, and bound
+terms with \(j\ge1\) derivatives on the outside coefficient
+by \(C_j\varepsilon K^{j-3/4}\) times the differentiated
+low pass of the high input. In the second part use the
+\(L^2\) coefficient tail with \(j\) derivatives bounded by
+\(C_j\varepsilon K^{j-7/4}\), from the smooth composition
+argument of Section 2 with more derivatives. This gives
+the \(L^2\) bound for all \(a\). The scaled spatial \(H^2\)
+inequality gives the supremum bound. The bottom ball follows
+by bounded scales. The symmetry of \(h^P\) is exact.
+
+\subsection{Short optical charts and their angular bounds}
+
+From any time \(t_0\) solve for both branches of \(q(P)\)
+with \(u(t_0,x,\alpha)=x\cdot n(\alpha)\) on the whole plane,
+through time \(\ell_K\) or the remaining slab. All frame
+quantities now use \(P\), and \(P'\) means its derivative
+on the ray. We use two different variations. In both of them
+the conserved pairing of the position variation with the
+spatial covector is zero. Replace \eqref{e:3}--\eqref{e:4}
+by the unchanged radial equation and
+\begin{equation}\label{e:48}
+ \begin{split}
+ \theta'&=C P'+f,\qquad f=-dm E/(2s_0),\\
+ j'&=\beta B+\lambda j,\\
+ B'&=(\mu+f_\theta) B+
+ j\big(\mathcal K+f\,\partial_\theta C_c\,TP_c+
+                         T_x f+f_\theta C_c TP_c\big).
+ \end{split}
+\end{equation}
+Here \(T_x f\) differentiates the state and \(E\) in the
+spatial direction \(e\) at fixed angle. Indeed
+\(h^P(T,T)=m h^P(L,U)+m E\). Differentiate the new angular
+equation and subtract \((C P_y)'\). The radial equation and
+the conserved pairings are unchanged. The two diagonal
+coefficients are \(O(\varepsilon K^{1/4})\), the lower left
+one is \(O(\varepsilon^2 K^{1/2})\), and \(\beta\) is bounded.
+
+For \(j(t_0)=1,\ B(t_0)=-C TP(t_0)\), the transverse
+variation of the parallel initial family, integration gives
+\[
+ j=1+O(\varepsilon\ell_K K^{1/4}),\qquad
+ |B|\lesssim\varepsilon K^{1/4},\qquad
+ r=1+O(\varepsilon\ell_K K^{1/4}).
+\]
+Use the variables \(j,K^{-1/4}B\) in Gronwall, then the
+equations separately. In particular the whole spatial map
+from the initial plane is a smooth diffeomorphism. Its
+Jacobian has absolute value \(|j|/r\) by conserved pairings,
+and bounded speed makes it proper. A proper local
+diffeomorphism of the plane onto the plane is a covering
+and hence one-to-one. Surjectivity also follows from closed
+and open image. The pairing argument of Section 2 gives the
+smooth eikonal. For terminal angle variation at a point,
+\(j(t)=0,B(t)=1\). At elapsed backward time \(s\),
+\begin{equation}\label{e:49}
+ |j|\lesssim s,\quad j=-s\beta(t)+O(\varepsilon s^2 K^{1/4}),
+ \quad B=1+O(\varepsilon s K^{1/4}),\quad
+ \theta_\vartheta=B+C j TP=1+O(\varepsilon s K^{1/4}).
+\end{equation}
+Use \eqref{e:48}, \(\operatorname{osc}_{[t-s,t]}\beta\lesssim
+\varepsilon s K^{1/4}\), and integrate first for \(j\).
+For a fixed terminal point the angle \(\vartheta\) selects
+exactly one ray by the smooth backwards equations. Its
+initial angle is a degree-one circle map of \(\vartheta\)
+since the physical angle changes by at most
+\(C\varepsilon\ell_K K^{1/4}\). This follows also from
+\(\theta'=C P'+f\). By \eqref{e:49} the map is strictly
+increasing. Its inverse is precisely the terminal direction
+\(\Theta(t,x,\alpha)\) of the initial plane of angle \(\alpha\).
+In particular
+\(\partial_\alpha\Theta=1+O(\varepsilon\ell_K K^{1/4})\).
+We also need the full spatial bound
+\(|\nabla_x\Theta|\lesssim\varepsilon K^{1/4}\) at fixed
+initial parameter, including the normal derivative.
+
+For a general initial position variation \(Y=\partial_v X\),
+put \(B_v=\partial_v\theta-C\nabla P\,Y\).
+In the derivation of \eqref{e:48} replace \(j TP\) by \(\nabla P\,Y\)
+and \(j T_x f\) by \(\nabla_x f\cdot Y\) at fixed angle.
+Thus
+\[
+ |B_v'|\lesssim\varepsilon K^{1/4}|B_v|+
+                  \varepsilon^2 K^{1/2}|Y|,\qquad
+ |Y'|\lesssim |B_v|+\varepsilon K^{1/4}|Y|.
+\]
+The initial angle is fixed. Hence for a unit initial variation
+\(|B_v|\lesssim\varepsilon K^{1/4}\) and \(Y\) differs from
+its initial value by \(O(\varepsilon \ell_K K^{1/4})\).
+Invert the position differential to get the asserted full
+spatial bound on \(\Theta\).
+
+For application of \eqref{e:40} we check a uniform angular modulus for
+\(\partial_\alpha\Theta\). On the backward vertex family,
+all coefficients of \eqref{e:48} have angular derivatives bounded
+by their respective size bounds above multiplied by
+\(C(1+K\ell_K)\). This follows from \eqref{e:47}, \eqref{e:49} and
+\(|X_\vartheta|\lesssim\ell_K\). Differentiating the integral
+equations gives
+\[
+ |\partial_\vartheta j|\lesssim s(1+K\ell_K),\qquad
+ |\partial_\vartheta B|\lesssim
+           \varepsilon s K^{1/4}(1+K\ell_K).
+\]
+For example the forcing in the first equation is at most
+\(C(1+K\ell_K)\), and in the second it is bounded by
+\(C\varepsilon K^{1/4}(1+K\ell_K)\) since
+\(sK^{1/4}\lesssim1\). The additional derivative of \(C j TP\)
+obeys the second bound. By interpolation, the inverse angular
+derivative differs from 1 in \(C^{\sigma_0}\) by at most
+\(C\varepsilon\ell_K K^{1/4}(1+K\ell_K)^{\sigma_0}\),
+uniformly bounded. Inversion proves \eqref{e:36} with \(\sigma_0\)
+in place of \(\sigma\), which suffices for the determinant
+lemma.
+
+\subsection{Uniform residual for every radial input scale}
+
+Fix \((t,x)\). For each terminal angle \(\vartheta\), follow
+the ray backwards to \(t_0\). On this ray solve
+\eqref{e:48} forward with the initial plane values
+\(j=1,\ B=-C TP\). We estimate \((j,K^{-1/4}B)\) as a
+function of the terminal angle. In contrast, the derivative
+of the sampling position \(X(t-s,\vartheta)\) is given by
+the \emph{vertex} variation \eqref{e:49}, whose \(j\)
+vanishes at \(s=0\). The scaled forward matrix has size
+\(C K^{1/4}\), with angular derivative at most
+\(C K^{1/4}(1+Ks)\). Interpolating these two supremum
+bounds alone costs too much. We use spatial traces on the
+backward wavefront, which need not be a Euclidean circle.
+
+Each entry \(H_1=h^P\) or \(H_2=\nabla E\) on the section
+at elapsed time \(s\) satisfies, for \(Ks\ge1\),
+\[
+ \begin{array}{ll}
+ \|H_1\|_{L^2_\vartheta}\lesssim
+           \varepsilon s^{-1/2},&
+ \|H_2\|_{L^2_\vartheta}\lesssim
+           \varepsilon^2 s^{-1/2},\\
+ \|\partial_\vartheta H_1\|_{L^2_\vartheta}
+             \lesssim\varepsilon s^{1/2}K^{3/4},&
+ \|\partial_\vartheta H_2\|_{L^2_\vartheta}
+             \lesssim\varepsilon^2 s^{1/2}K .
+ \end{array}
+\]
+Use \(|j|\simeq s\), finitely many graph pieces by \eqref{e:49},
+and the spatial trace inequality of Section 2 on each band of \(H_1\).
+For \(H_2\), use \eqref{e:47} and the scaled one-coordinate inequality
+\(\|w\|_{L^2(\mathrm{graph})}\lesssim
+ K^{1/2}\|w\|_2+K^{-1/2}\|\nabla w\|_2\), also with one
+more derivative. For \(H_1\) the first bound alone wastes
+low frequencies. Interpolating on each dyadic band \(M\lesssim K\)
+with \(Ms\ge1\) gives
+\(C\varepsilon s^{\nu-1/2}M^{\nu-1/4}\) in \(H^\nu_\vartheta\).
+On \(Ms<1\) use the supremum bound and one angular
+derivative costing \(Ms\), then sum. In total, including
+\(sK<1\),
+\begin{equation}\label{e:50}
+ \|h^P\|_{H^\nu_\vartheta}\lesssim
+          \varepsilon K^{1/4}(1+sK)^{\nu-1/2},\qquad
+ \|\nabla E\|_{H^\nu_\vartheta}\lesssim
+          \varepsilon^2 K^{1/2}(1+sK)^{\nu-1/2}.
+\end{equation}
+For the second assertion interpolate the two bounds directly
+and use \eqref{e:47} when \(sK<1\). Undifferentiated \(E\) has the
+same estimate with one less power of \(K\), by the identical
+trace argument. The state and angle have bounded first
+angular derivatives by \eqref{e:47}, \eqref{e:49}. For products use the
+fractional difference inequality with supremum bounds on
+the undifferenced factors.
+
+Consequently the matrix in scaled variables has
+\(H^\nu_\vartheta\) norm bounded by
+\(C K^{1/4}(1+K\ell_K)^{\nu-1/2}\), with an additional
+\(\varepsilon\) in all entries except the upper right.
+The scaled initial value is bounded in the same angular
+space by \(C(1+K\ell_K)^{\nu-1/2}\), using \eqref{e:50} on the
+initial section. To see the dependence on the parameters,
+write \(Y\) for the scaled forward vector, \(M\) for its
+matrix, and \(\delta\) for a difference in the terminal angle.
+Gronwall and the pointwise bounds give
+\[
+ \sup_\tau |\delta Y(\tau)|\lesssim |\delta Y(t_0)|
+       +\int_{t_0}^t|\delta M(\tau)|\,d\tau .
+\]
+Take the fractional difference norm of order \(\nu\) by
+Minkowski and use \(K^{1/4}\ell_K\lesssim1\). For the
+second row repeat this inequality only on that row with
+the first variation as a known source. Both entries of this
+row have an additional \(\varepsilon\), as does the initial
+second component. Consequently
+\[
+ \|j\|_{H^\nu_\vartheta}
+ +\varepsilon^{-1}K^{-1/4}\|B\|_{H^\nu_\vartheta}
+ \lesssim (1+K\ell_K)^{\nu-1/2}.
+\]
+Since \(j\sim1\), this also bounds the quotient \(B/j\)
+with the same weight as \(B\), by the pointwise bounds and
+the fractional difference formula. The bi-Lipschitz change
+from \(\vartheta\) to \(\alpha\) preserves the estimates
+by changing both variables in that formula. With \(a\) the
+coefficient of \(L\) in \(A\), the only extra term in
+\eqref{e:45} is \(-aE/(2s_0)\), from \(h^P(T,T)\). Hence
+\begin{equation}\label{e:51}
+ \sup_{t,x}\|\Box_P u/r\|_{H^\nu_\alpha}
+ \lesssim\varepsilon K^{1/4}(1+K\ell_K)^{\nu-1/2}
+ \lesssim \varepsilon K^{5/16}.
+\end{equation}
+In the last inequality we used \(1/4+(\nu-1/2)=5/16\).
+This bound holds for the phase itself. It is uniform in the
+radial frequency to be synthesized.
+
+\subsection{Global energy representation on a short interval}
+
+Denote by \(W(t,t_0)(f,g)\) the sum on the two branches of
+optical plane waves
+\[
+ (2\pi)^{-2}\sum_\pm\int_{\mathbb R^2}
+ e^{\mathrm i|\xi|u_\pm(t,x,\arg\xi)}
+                                A_\pm(\xi)\,d\xi .
+\]
+Choose \(A_++A_-=\widehat f\). At the starting time the
+other trace requires
+\[
+ \operatorname{Op}\!\big(\sqrt{H(P(t_0,x))[n,n]}\big) w
+       = g-b(P(t_0,x))\cdot\nabla f,\qquad
+ \widehat w=\mathrm i|\xi|(A_+-A_-).
+\]
+The operator here is left quantized, with \(n=\xi/|\xi|\).
+It is a small bounded perturbation in \(L^2\) of the
+invertible constant-state multiplier. Indeed expand the
+difference in angular Fourier series. Its coefficients have
+summable supremum bounds \(O(\varepsilon)\) by two angular
+derivatives and each Fourier multiplier has norm one.
+Thus the amplitudes exist and
+\(\||\xi|A_\pm\|_2\lesssim\|\nabla f\|_2+\|g\|_2\).
+Work in homogeneous energy modulo constants. With \(d\)
+denoting the full spacetime gradient, \eqref{e:40} and \eqref{e:51} imply
+\begin{equation}\label{e:52}
+ \|d W(t,t_0)(f,g)\|_2+
+ K^{-5/16}\|\Box_P W(t,t_0)(f,g)\|_2
+                   \lesssim\|\nabla f\|_2+\|g\|_2 .
+\end{equation}
+Indeed the radial profiles on dyadic bands are
+\[
+ g_{D,\alpha}(v)=\int_0^\infty e^{\mathrm i\lambda v}
+  \mathrm i\lambda\,\psi_D(\lambda) A_\pm(\lambda n(\alpha))
+                                   \lambda\,d\lambda ,
+\]
+where the \(\psi_D\) form a smooth annular partition.
+By Plancherel
+\(\sum_D D^{-1}\|g_D\|_{L^2_{\alpha,v}}^2
+ \lesssim\||\xi|A_\pm\|_2^2\). Use the eikonal equation
+to eliminate the second profile derivative in the residual.
+For the gradient use the angular Lipschitz bound on \(k\).
+Approximation by smooth annular amplitudes defines the
+gradients continuously in time in \(L^2\). For these dense
+inputs one can first use ordinary nonstationary radial
+and angular integration at spatial infinity for each fixed
+smooth metric and compact time interval. In fact
+\(u=x\cdot n(\alpha)+O(1)\) and
+\(\partial_\alpha u=X(t_0)\cdot e(\alpha)
+=x\cdot e(\alpha)+O(1)\) by angular transport. Higher
+parameter derivatives have at most linear growth by smooth
+bounded ray equations on the interval. Thus repeated
+integration by parts gives an integrable square majorant
+for fixed inputs. Uniform energy bounds then justify completion.
+The same argument gives measurability in the starting time,
+using the Neumann series for the starting data.
+
+Every smooth solution \(w\) of \(\Box_P w=F\) of finite
+energy on \([a,b]\) of length at most \(\ell_K\) has there
+the representation in derivatives
+\begin{equation}\label{e:53}
+ \begin{aligned}
+ w(t)&=W(t,a)(w(a),w_t(a))+\int_a^t W(t,s)(0,G(s))\,ds,\\
+ \|G\|_{L^1L^2}&\lesssim
+ \|F\|_{L^1L^2}+\varepsilon K^{5/16}(b-a)\|dw(a)\|_2 .
+ \end{aligned}
+\end{equation}
+To see this, applying \(\Box_P\) to the integral gives
+\(-G(t)\) plus the integral of the residual operators since
+\(q^{00}=-1\). Their \(L^1L^2\) operator norm is at most
+\(C\varepsilon K^{5/16}\ell_K\) by \eqref{e:51}--\eqref{e:52}, less than
+\(1/2\) for the chosen small constants. Solve by a Neumann
+series. The distributional calculation follows first for
+smooth inputs by integration on the time triangle and then
+by density. Uniqueness for this smooth-coefficient energy
+problem follows from the usual symmetric energy and spatial
+regularization. Equivalently commute a spatial approximate
+identity through the Lipschitz principal part in the first
+order system. The commutators are uniformly bounded from
+\(L^2\) to \(L^2\) by the first kernel moment with one
+derivative and converge to zero by density. This proves
+\eqref{e:53} without a frequency restriction on the forcing.
+
+
+
+\section{A null product with an unrestricted test wave}
+
+Use the collection
+\[
+ \mathcal N_q(\xi,\eta)=
+ \big(q(\xi,\eta),(\xi_a\eta_b-\xi_b\eta_a)_{a<b}\big).
+\]
+Use \(q=q(p(t,x))\) unless otherwise indicated. For a smooth
+finite-energy scalar test \(v\) on the original slab write
+\[
+ A(v)=\|dv\|_{L^\infty L^2}+\|\Box_p v\|_{L^1L^2},
+ \qquad
+ B(v)=\sum_{a=0}^2\|\mathcal N_q(dp_a,dv)\|_{L^2_{t,x}}.
+\]
+\begin{proposition}[Bilinear estimate]\label{p:bil}
+For any translation \(y\in\mathbb R^2\), component \(a\)
+and dyadic \(K\ge1\),
+\begin{equation}\label{e:54}
+ \boxed{\quad
+ \|\mathcal N_q(dp_{a,K}(t,x-y),dv(t,x))\|_{L^2_{t,x}}
+ \lesssim\varepsilon K^{-1/16}(1+K|y|)\, A(v).
+ \quad}
+\end{equation}
+\end{proposition}
+There is no derivative of \(dv\) in this bound other than
+the reduced equation in the norm of the test. We give details
+since using an unweighted restriction of the bad derivative
+of \(v\) to an approximate characteristic would invalidate it.
+
+\subsection{Algebra and the energy current}
+
+We use two elementary algebraic observations. A polynomial
+homogeneous of degree \(r\) vanishing on the Lorentz cone is
+a multiple of \(q(\xi,\xi)\), with smooth bounded dependence
+on the coefficients on a compact chart. Divide in the time
+variable by the normalized quadratic. The linear remainder
+vanishes on both distinct roots at every nonzero spatial
+frequency, hence identically. Next, for a multilinear
+coefficient evaluated on one symmetric \(h\) and one or
+two copies of a covector \(w\), suppose the polynomial at
+\(h=\xi\otimes\xi,\ w=\xi\) vanishes on the cone. Its absolute
+value is bounded by
+\begin{equation}\label{e:55}
+ C\left(\sum_a|\mathcal N_q(h_{a\cdot},w)|
+                  +|q:h|\,|w|\right)|w|^{r-3},\quad r=3,4.
+\end{equation}
+Indeed a permutation of indices to symmetrize changes the
+expression by exterior products, since interchanging an index
+of \(h\) with one of \(w\) yields such a product. The symmetric
+part is the symmetrization of a multiple of \(q\) by the
+division argument. Any contraction can be moved to the two
+indices of \(h\) by the same exchanges. This also proves the
+bound with smooth uniform constants for variable coefficients.
+
+Take the current of Section 2 at the full state \(p\), with
+\(z=dv\). Its divergence satisfies
+\begin{equation}\label{e:56}
+ |\partial_a J^a|\lesssim |dv|
+         \left(|\Box_p v|+\sum_c|\mathcal N_q(dp_c,dv)|\right).
+\end{equation}
+The principal residual row is \(-\Box_p v\), with the other
+two zero. The coefficient derivative is linear in \(h\) and
+quadratic in \(dv\). To apply \eqref{e:55}, test \(h=k\otimes k\),
+\(dv=k\) on each branch. It is the derivative in state
+direction \(k\) of
+\(k^t A_0(p)(\gamma-B(n,p))k\) with the covector fixed.
+The derivative on \(A_0\) vanishes by the eigenvector
+equation. The derivative of \(B(n,p)k\) is zero since the
+top component differentiates to \(dq[k](k,k)=0\) and the
+lower components use the vanishing curl. This proves \eqref{e:56}
+as \(q:h=0\). Set
+\[
+ H_v^2=A(v)^2+A(v)B(v).
+\]
+Thus the integral of the absolute divergence over any part
+of the slab, plus any slice energy, is \(O(H_v^2)\) since the
+whole time length is at most one. We have not yet used a
+bound on \(B(v)\). It is finite for smooth backgrounds.
+
+\subsection{Averaging the error on shifted optical leaves}
+
+On a short interval of Section 4 use a phase of \(q(P)\)
+with either branch and arbitrary initial time at the left
+end or later, restricted to its forward portion \(J\).
+For a fixed spatial translation \(z\), use the leaf
+\(u(t,x-z,\alpha)=a_0\). Write \(k_z=(\gamma,n)\) there
+for the smoothed conormal with unit spatial part. The
+coefficient discrepancy between \(p(t,x)\) and \(P(t,x-z)\)
+is at most
+\[
+ \Delta(z)=C\varepsilon K^{-3/4}(1+K|z|)^{3/4}.
+\]
+The signed flux of the true current on this leaf is bounded
+below by
+\(c_2 |\mathcal N_q(k_z,dv)|^2-C\Delta(z)|dv|^2\).
+In fact for the frozen smoothed state the two forms have
+common kernel \(\mathbb R k_z\) as in \eqref{e:11}. Replacing the
+matrices and the metric in the null form gives this inequality,
+using also the uniform boundedness of the states. Integrate
+\eqref{e:56} to one side of the moving graph, truncating at infinity
+and passing to the limit. The flux is measured with spatial
+arclength times \(dt\). Multiply by \(|g(a_0)|^2\), integrate
+in \(a_0\), and use \(r\sim1\). This gives for any scalar
+profile \(g\)
+\begin{equation}\label{e:57}
+ \int_{J\times\mathbb R^2}|g(u_z)|^2
+                  |\mathcal N_q(k_z,dv)|^2
+ \lesssim H_v^2\|g\|_2^2+
+ \Delta(z)\int_{J\times\mathbb R^2}|g(u_z)|^2 |dv|^2,
+\end{equation}
+where \(u_z=u(t,x-z,\alpha)\). One may first take smooth
+profiles. In deriving the bound one uses the signed flux
+before integration and the positive term on its lower bound.
+
+Average in \(z\) with a nonnegative kernel bounded by
+\(C_M K^2(1+K|z-y|)^{-M}\) for a sufficiently large fixed
+\(M\). For fixed \(t,x,\alpha\),
+\[
+ \int K^2(1+K|z-y|)^{-M+1}|g(u_z)|^2\,dz
+                        \lesssim K\|g\|_2^2.
+\]
+Integrate first in direction \(n(\alpha)\) by the positive
+normal derivative, then transversely. Consequently the last
+term of \eqref{e:57} after averaging is bounded by
+\[
+ C\varepsilon K^{1/4}|J|(1+K|y|)^{3/4}
+                              A(v)^2\|g\|_2^2.
+\]
+This is affordable on \(|J|\le c K^{-3/8}\). The same averaging
+without the discrepancy bounds the integral of the unprojected
+product by \(C K|J| A(v)^2\|g\|_2^2\).
+These arguments use the spatial averaging of the background
+projection. They require no spatial cutoff on \(v\).
+
+\subsection{Filtering the optical input}
+
+Let \(S\) be a smooth spatial projection or enlargement
+at scale \(K\) with Schwartz kernel at that scale. For
+\(W\) of \eqref{e:52} and its restriction to \(J\), we claim
+\begin{equation}\label{e:58}
+ \|\mathcal N_q((S dW)(t,x-y),dv(t,x))\|_{L^2(J\times\mathbb R^2)}
+ \lesssim (1+K|y|) K^{1/2} H_v
+                       (\|\nabla f\|_2+\|g_{\rm in}\|_2),
+\end{equation}
+where \(g_{\rm in}\) is the second datum of \(W\).
+Decompose the radial input dyadically at all scales \(D\).
+For each angle the differentiated profile is
+\(r k\,g_\alpha(u)\) with
+\(\|g_\alpha\|_2\lesssim D^{1/2} a_D(\alpha)\), where
+\[
+ a_D(\alpha)^2=\int_{\lambda\sim D}
+       |\lambda A(\lambda n(\alpha))|^2\lambda\,d\lambda .
+\]
+For \(D\le K\), use Cauchy--Schwarz in the convolution against
+the absolute kernel, then \eqref{e:57} with the kernel average.
+The bound for this angle is \(C(1+K|y|)H_v D^{1/2}a_D(\alpha)\).
+
+For \(D>K\) one must gain a radial primitive without losing
+the good projection. At the translated point, with spatial
+derivative in the fixed direction \(n_*=n(\alpha)\), write
+\[
+ r k\,g_\alpha(u)
+       =\frac{k}{n\cdot n_*}\partial_{n_*}G_\alpha(u),
+       \qquad G_\alpha'=g_\alpha .
+\]
+Integrate by parts inside the convolution, keeping \(dv(t,x)\)
+outside. The derivative of the kernel costs \(K\) with the
+good direction retained. The derivative of \(k/(n\cdot n_*)\)
+costs \(C\varepsilon K^{1/4}\) by Section 4 and \eqref{e:47}.
+For it use the unprojected averaged estimate. Thus the
+previous angular bound is multiplied by at most
+\[
+ C D^{-1}(K+\varepsilon K^{1/4}(K|J|)^{1/2})\lesssim K/D .
+\]
+This step allows arbitrarily high radial inputs to give much
+lower spatial outputs. Integrate in angle by Cauchy--Schwarz
+and sum by
+\(\sum_D D\min(1,K/D)^2\lesssim K\).
+The amplitude bounds of \eqref{e:52} prove \eqref{e:58}. The proof extends
+to energy inputs by density, since the filtered derivatives
+also converge in spatial supremum by Bernstein at fixed \(K\).
+
+\subsection{Apply the representation to the background}
+
+For \(w=p_{a,K}\) on any short interval,
+\begin{equation}\label{e:59}
+ \|dw\|_{L^\infty L^2}\lesssim\varepsilon K^{-3/4},
+ \qquad \|\Box_P w\|_{L^\infty L^2}
+                         \lesssim\varepsilon^2 K^{-1/2}.
+\end{equation}
+The first assertion includes time by the equation. For
+the second use the differentiated equation for each component,
+\(\Box_p p_a=-dq[\partial_a p]:h\). Each factor of the
+product is bounded in \(H^{3/4}\) by \(C\varepsilon\),
+including smooth coefficient multiplication. Products then
+have band \(L^2\) size \(C\varepsilon^2 K^{-1/2}\).
+For separated bands put the lower through \(K\) in supremum
+at cost \(C\varepsilon K^{1/4}\). For comparable bands at
+\(D\gtrsim K\) put one in supremum and one in \(L^2\) to
+sum \(C\varepsilon^2D^{-1/2}\).
+
+In the commutator with the projection of \(p_a\), only
+second derivatives with at least one spatial index occur
+since \(q^{00}=-1\). At input \(D\) these have bounds
+\(C\varepsilon D^{1/4}\) in \(L^2\) and
+\(C\varepsilon D^{5/4}\) in supremum. Through \(C K\),
+the commutator with \(q(P)\) costs the first kernel moment
+times \(C\varepsilon K^{1/4}\) and the input \(L^2\) bound.
+The coefficient difference \(q(p)-q(P)\) costs
+\(C\varepsilon K^{-3/4}\) in supremum. Above \(C K\)
+the coefficient must have frequency comparable to the
+input, costing \(C\varepsilon D^{-7/4}\) in \(L^2\)
+against the input supremum. This proves \eqref{e:59}.
+
+Apply \eqref{e:53} and \eqref{e:58} with \(S=1\) on the band of \(w\)
+and supported on its fixed enlargement, including a low
+ball for \(K=1\). Minkowski for the time integral and
+\(\ell_K K^{1/4}\lesssim1\) give the bound
+\(C(1+K|y|)\varepsilon K^{-1/4} H_v\) on each short interval.
+There are at most \(C K^{3/8}\) intervals. Square summation
+in time gives \(K^{-1/4+3/16}=K^{-1/16}\). With \(y=0\),
+summing in \(K\) gives
+\[
+ B(v)\lesssim\varepsilon\big(A(v)^2+A(v) B(v)\big)^{1/2}.
+\]
+If \(A(v)>0\), divide by \(A(v)\) and solve the quadratic
+inequality to get \(B(v)\lesssim\varepsilon A(v)\).
+The case \(A(v)=0\) is immediate. Substituting in the estimate
+with general translation proves \eqref{e:54} and hence
+Proposition~\ref{p:bil}.\hfill\(\square\)
+
+
+
+\section{The two integrated energy estimates}
+
+First, \eqref{e:56} and \(B(v)\lesssim\varepsilon A(v)\) imply
+\begin{equation}\label{e:60}
+ A(v)\lesssim \|dv(0)\|_2+\|\Box_p v\|_{L^1L^2}.
+\end{equation}
+Indeed integrate the current to each slice, use positivity
+of \(J^0\), and absorb the small quadratic term. The drift
+of the linearization
+\[
+ \mathcal L v=\Box_p v+dq(p)[dv]:h
+\]
+satisfies \(\|dq[dv]:h\|_{L^1L^2}\lesssim B(v)\) by \eqref{e:55},
+nullity and \(q:h=0\). Thus
+\begin{equation}\label{e:61}
+ A(v)\lesssim\|dv(0)\|_2+\|\mathcal L v\|_{L^1L^2}.
+\end{equation}
+This is the desired smooth variation bound. It also gives
+bounds for lower frequency variations against arbitrarily
+high backgrounds. The input is the gradient of the varying
+potential, with both traces, and no positive Sobolev weight
+on that gradient.
+
+For the solution let \(v_D=\phi_D\), so \(dv_D=p_D\).
+After affine subtraction the symbol is simply translated
+in state. Write \(A_D=A(v_D)\). Take weights \(m_D>0\)
+with \(m_1\simeq1\) and uniform constants in
+\[
+ (D/N)^{7/4}\lesssim m_D/m_N\lesssim (D/N)^5,\qquad D\ge N .
+\]
+We prove
+\begin{equation}\label{e:62}
+ \left(\sum_N m_N^2 A_N^2\right)^{1/2}
+ \lesssim \left(\sum_N m_N^2\|p_N(0)\|_2^2\right)^{1/2}.
+\end{equation}
+This gives the integrated a priori bound and uniform control
+of tails. It allows the full range of weights used for the
+continuation and compactness below.
+
+\subsection{Product estimates used for the commutator}
+
+Write \(h_D=d p_D\). We will need
+\begin{equation}\label{e:63}
+ \|q(p):h_D\|_{L^\infty_{t,x}}\lesssim\varepsilon^2D^{-1/2},
+ \quad \|h_D\|_\infty\lesssim\varepsilon D^{1/4},\quad
+ \|h_D\|_{L^1L^2}\lesssim D A_D .
+\end{equation}
+For the first bound subtract the low pass bounds \eqref{e:47} at
+the two neighboring scales, adding the differences between
+the full and smoothed coefficients against \(h^P\).
+The second is Bernstein, and for the third use the spatial
+derivatives of \(dv_D\) and the solved equation with source
+\(\Box_p v_D\), part of \(A_D\). The first two include the
+bottom ball using \eqref{e:47}.
+
+Here are two uses of \eqref{e:54} on products with translated factors.
+Constants in what follows can be multiplied by a fixed
+polynomial in \(1+N|y|\) for shifts of size at most \(|y|\)
+when the lower scale is \(\lesssim N\). This is harmless
+inside the Schwartz kernel at scale \(N\). We give the
+precise reasoning.
+
+\paragraph{Higher variation frequency.} If \(D\lesssim N\), \(K\gtrsim D\), then
+\begin{equation}\label{e:64}
+ \|dq(p(x))[p_K(x-z)]:h_D(x-y)\|_{L^1L^2}
+ \lesssim (1+N|y|+N|z|)^2\varepsilon D^{-1/16} A_K
+\end{equation}
+for translations \(y,z\). Indeed translate to the point
+  \(x-z\) of the test \(v_K\). Replace the coefficient of
+the cubic contraction by its value there and apply \eqref{e:55}.
+The null products are controlled by \eqref{e:54} with shift \(y-z\).
+For the trace use \eqref{e:63} and the difference between the
+metrics at the two points. Both coefficient errors are
+bounded using \eqref{e:6} by \(C\varepsilon(|y|+|z|)^{3/4}\)
+times \(C\varepsilon D^{1/4} A_K\). This is sufficient
+since \(D\lesssim N\). The same proof without shifts works
+for any \(D,K\), with no relation to \(N\).
+\paragraph{Higher Hessian frequency.} If \(K\le D\lesssim N\), \(l=1,2,\ |z|\le |y|\), then
+\begin{equation}\label{e:65}
+ \|dq(p(x))[\partial_l p_K(x-z)]:h_D(x-y)\|_{L^1L^2}
+       \lesssim (1+N|y|)^2\varepsilon K^{-1/16}D A_D.
+\end{equation}
+This time translate to \(x-y\). Replacing the coefficient
+costs \(C\varepsilon^2 |y|^{3/4}K^{1/4}D A_D\) by \eqref{e:63}.
+Use \eqref{e:55} with \(w=\partial_l p_K=dp_{l,K}\) and symmetric
+matrix \(h_D\). The trace factor costs
+  \(C\varepsilon K^{1/4}\|\Box_p v_D\|_{L^1L^2}
+     \lesssim\varepsilon K^{-1/16}D A_D\).
+For spatial rows \(h_{j\cdot,D}\), use
+  \(\partial_j dv_D\) as a spatial convolution on \(dv_D\)
+with differentiated kernel on an enlarged band of scale
+  \(D\). This costs \(D\) in absolute kernel mass. Move the
+coefficient of the metric null form to the point of the
+translated \(dv_D\) inside the integral. For the shift \(z'\)
+of this last convolution the error is bounded before kernel
+integration by \(C\varepsilon^2|z'|^{3/4}K^{1/4} A_D\).
+The remaining term uses \eqref{e:54} for \(v_D\) with relative
+shift of size at most \(|y|+|z|+|z'|\). The factor
+  \(1+K|z'|\) is paid by the differentiated kernel. This
+proves the bound for all spatial rows.
+  
+For clarity the time row can be eliminated algebraically.
+Write \(h_{0i,D}=h_{i0,D}\) and solve the trace for
+  \(h_{00,D}\). Exterior products \(w_0h_{0i,D}-w_i h_{00,D}\)
+can also be estimated as follows, with \(q^{00}=-1\).
+Modulo errors bounded by the spatial-row exterior products,
+  \[
+   w_i h_{00,D}
+   = 2b^j w_0 h_{ij,D}+q^{jk}w_j h_{ik,D}-w_i(q:h_D).
+  \]
+In the first term one uses \(w_i h_{j0,D}=w_0 h_{ji,D}\).
+The metric product \(q(w,h_{i\cdot,D})\) controls
+  \(-w_0h_{i0,D}+2b^j w_0 h_{ij,D}+q^{jk}w_j h_{ik,D}\)
+modulo the same spatial exterior products. This bounds the
+time-space exterior products. The purely spatial exterior
+products with row zero are bounded by
+  \(w_i h_{j0,D}-w_j h_{i0,D}\) and the same exchanges.
+Finally \(q(w,h_{0\cdot,D})\) equals
+  \(w_0(q:h_D)\) modulo the available exterior products.
+Thus no derivative of the test wave's equation is required.
+
+\subsection{The sum over low and high inputs}
+
+Let \(\Delta_N\) denote the spatial band operator with kernel
+\(k_N\). By the equation
+\[
+ \Box_p v_N=[q(p),\Delta_N]:h .
+\]
+First use \(h_D\) with \(D\le C_0 N\), \(C_0\) a fixed large
+constant. In the kernel integral expand
+\[
+ q(p(x))-q(p(x-y))
+ =dq(p(x))[p(x)-p(x-y)]+O(\varepsilon^2|y|^{3/2}).
+\]
+The chart is chosen convex for this expansion. By \eqref{e:63} the
+total contribution of the remainder to the \(L^1L^2\) bound
+is at most
+\(C\varepsilon^2 N^{-3/2}\sum_{D\le C_0N}D A_D\).
+We will apply this only when \(D\sim N\). The separated
+cases need a frequency bound for the coefficient remainder.
+
+When \(D<c_0 N\) for a small fixed \(c_0\), the outside
+coefficient term vanishes since \(\Delta_N h_D=0\).
+Only frequencies \(\gtrsim N\) of \(q(p)\) matter in the other
+term. More generally for \(D>C_0 N\) only frequencies
+\(\gtrsim D\) matter there. For both cases put
+\(M=\max(N,D)\), and take a smooth high pass
+\(R_M=1-S_{\kappa M}\), with small fixed \(\kappa\) so that
+\[
+ \Delta_N(q(p):h_D)=\Delta_N((R_M q(p)):h_D).
+\]
+By increasing the separation constants we may assume
+\(\kappa M\ge1\) in these separated cases. Write
+\[
+ \mathcal E_M=R_M q(p)-dq(p)[R_M p].
+\]
+For a fixed small \(c_3>0\) and any fixed integer \(b_0>6\),
+\begin{equation}\label{e:67}
+ \|\mathcal E_M(t)\|_2
+ \lesssim_{b_0}\varepsilon M^{-3/4}
+ \left(\sum_{J\ge c_3 M}\|p_J(t)\|_2+
+  \sum_{J<c_3 M}(J/M)^{b_0-3/4}\|p_J(t)\|_2\right).
+\end{equation}
+Here is the check. Choose \(c_3\) small compared to \(\kappa\).
+Telescope in the low passes through a largest \(J_*\sim c_3 M\)
+so small that \(R_M p^{J_*}=0\). On adding the tail \(P_>=p-p^{J_*}\),
+Taylor expand at \(p\). The quadratic term costs
+\(C\varepsilon M^{-3/4}\|P_>\|_2\). Commuting \(dq(p)\)
+past \(R_M\) on \(P_>\) costs the same by its \(3/4\) H\"older
+bound and a kernel moment. For the low part telescope
+\(q(p^{J_*})-q(0)\). Each increment has the form
+\(a_J p_J\) with \(a_J\) an average of \(dq\) at intermediate
+states. Its coefficient needs frequency \(\gtrsim M\) to
+survive \(R_M\). For \(b_0\ge1\),
+\(\|\nabla^{b_0}a_J\|_\infty
+ \lesssim_{b_0}\varepsilon J^{b_0-3/4}\)
+by the product rule and the band bounds, including the
+bottom increment. Hence the coefficient tail costs at most
+\(C_{b_0}\varepsilon M^{-b_0}J^{b_0-3/4}\) by smooth spatial
+projection. This proves \eqref{e:67} with immaterial fixed adjustments
+of the cutoff between the two sums. Bounded transition scales
+can be included with a change of constants.
+
+Choose \(\kappa\) dyadic. Then \(R_M p\) is exactly the
+sum of bands \(K>\kappa M\). Use \eqref{e:64} at zero shifts and
+the \(L^2\) boundedness of \(\Delta_N\) for the linear term.
+The contribution of each separated pair \(N,D\) to
+\(\|\Box_p v_N\|_{L^1L^2}\) is at most
+\begin{equation}\label{e:68}
+ C\varepsilon D^{-1/16}\sum_{K>\kappa M} A_K
+ +C\varepsilon^2 D^{1/4}M^{-3/4}
+           \sum_{J\ge1}\min(1,(J/M)^{b_0-3/4}) A_J .
+\end{equation}
+The second term follows from \eqref{e:67} and the supremum bound
+on \(h_D\). For \(D<c_0 N\) the sum of \(D^{-1/16}\)
+is bounded and the sum of \(D^{1/4}N^{-3/4}\) is
+\(O(N^{-1/2})\). For \(D>C_0 N\) put \(M=D\).
+Before summing over such \(D\), the two weighted sums from
+inputs \(K,J\) to \(M\) are bounded on \(\ell^2\) after
+multiplication by \(m_M\). Indeed above \(M\) the weight
+ratio decays with exponent \(7/4\), and below \(M\)
+the exponent \(b_0-3/4-5\) is positive. The sum from \(M\)
+down to \(N\) is bounded by the same \(7/4\) decay.
+This accounts for inputs arbitrarily larger than the output.
+
+It remains to use the Taylor expansion only for \(D\sim N\)
+in the fixed intervening range. The remainder there costs
+\(C\varepsilon^2 N^{-1/2}\sum_{D\sim N}A_D\).
+For \(K\ge D\) in the linear term use \eqref{e:64} twice for the
+two terms of the state difference. For \(K<D\) write
+\[
+ p_K(x)-p_K(x-y)=
+        y^l\int_0^1 \partial_l p_K(x-sy)\,ds .
+\]
+Use \eqref{e:65} and the first moment of the kernel to cancel \(D\)
+up to the fixed ratio \(D/N\). The factors polynomial in
+\(1+N|y|\) are integrable against the rescaled Schwartz
+kernel. The bound for each such \(D\) is
+\[
+ C\varepsilon\left(D^{-1/16}\sum_{K\ge D} A_K
+                   + A_D\sum_{K<D} K^{-1/16}\right).
+\]
+Both terms are summable after weighting in the stated sense.
+This includes \(N=1\) with its low ball. Altogether
+\[
+ \left(\sum_N m_N^2\|\Box_p v_N\|_{L^1L^2}^2\right)^{1/2}
+                 \lesssim\varepsilon
+                       \left(\sum_N m_N^2 A_N^2\right)^{1/2}.
+\]
+The sums are finite for smooth Sobolev solutions, using the
+polynomial upper weight bound and higher smooth norms only
+for finiteness. Applying \eqref{e:60} and absorbing proves \eqref{e:62}.
+
+
+\section{From the estimates to the endpoint flow}
+
+We now prove Theorem~\ref{t:main}. All small-data arguments
+refer to a fixed chart about the constant reference state.
+The estimates \eqref{e:61} and \eqref{e:62} have constants uniform on
+translated compact families of charts.
+
+\subsection{Smooth continuation and stability}
+
+Fix a sufficiently small bootstrap value in \eqref{e:1}. By \eqref{e:62}
+with \(m_D=D^{7/4}\), sufficiently small smooth initial
+states stay strictly below half that value on any part
+of the unit interval on which the bootstrap holds. For
+continuation apply \eqref{e:62} with \(m_D=D^5\) as well. The usual
+smooth strictly hyperbolic existence and continuation theorem
+  \cite{Kato} applies to the symmetric system of Section 2. For clarity
+its spatial curl satisfies
+  \(\partial_t(\partial_1p_2-\partial_2p_1)
+     =\partial_l(b^l(\partial_1p_2-\partial_2p_1))\).
+This follows by writing the two curl corrections as
+  \(-b^2(\partial_1p_2-\partial_2p_1)\) and
+  \(b^1(\partial_1p_2-\partial_2p_1)\).
+Zero initial curl persists. The scalar is recovered from
+  \(\phi(t)=F+\int_0^t p_0\,ds\), with \(\nabla\phi=p_{\rm sp}\)
+by the kinematic equations. For higher smooth orders
+the usual differentiated symmetric estimate continues them
+once \(H^5\) is bounded. Only the state is assumed small.
+
+On a straight segment of compatible smooth initial states
+in the small ball, differentiate the smooth flow. This can
+be done in lower smooth norms on closed subintervals by
+subtracting the smooth equations, using the symmetric
+estimate first on differences and then on the remainder
+after subtracting the linearization. The latter has zero
+data and a source quadratic in the size of the increment
+by the smooth product rule with two spare spatial
+derivatives. The constants in that justification can
+depend on high norms of the segment. The resulting bound
+  \eqref{e:61} on the derivative in \(L^2\) is uniform. Integrating
+along the segment gives \(L^2\) Lipschitz stability of the
+state with no support condition.
+\subsection{Strong endpoint limits}
+
+For any converging sequence of initial states in \(H^{7/4}\),
+choose dyadic block boundaries \(D_j\) increasing with
+  \(j\) so the squared \(H^{7/4}\) tail above \(D_j\) is at
+most \(2^{-4j}\) uniformly in that sequence. On block \(j\)
+choose weight \(m_D=2^j D^{7/4}\), starting at \(j=0\).
+The ratios obey the stated bounds since successive dyadic
+weights increase by at most \(2^{11/4}\). Thus \eqref{e:62} gives
+uniform vanishing tails on the full interval. Combining
+with \(L^2\) stability proves strong convergence in
+  \(C_t H^{7/4}\) for smooth approximations and independence
+of the sequence. Smooth approximations of a rough sequence
+can be chosen by spatial mollification for each member
+and the same weighted bound follows by taking limits.
+This proves continuous dependence, also by the same
+low frequency and tail argument. With potential traces
+converging in \(H^{11/4}\times H^{7/4}\), integrate \(p_0\)
+to recover the missing \(L^2\) of the potential. The
+resulting convergence is in
+  \(C_tH^{11/4}\cap C^1_t H^{7/4}\), including both traces.
+The equation passes by the multiplier estimates in Section 2.
+In particular exact spatial mollifications of both data
+have the common interval and convergence. Higher state
+orders up to any fixed \(r<5\) follow with the same tail
+argument by increasing the block spacing if needed. Above
+that range classical persistence from a bounded \(H^r\)
+state with \(r>2\) applies.
+
+\subsection{Uniqueness in the continuous class}
+
+Here and for localization we give the flow argument explicitly.
+Denote the small state flow by \(\mathcal S_t\) and the
+right side of the first order system on compatible states
+by \(\mathcal F\). Choose a speed \(V\) strictly above
+\(\sup_{p,n}(|b\cdot n|+\sqrt{H[n,n]})\) on the compact
+charts in use. For concentric balls \(B_1\Subset B\) with
+radii separated by more than \(VT\), \(T\le1\), the derivative
+of the smooth flow satisfies
+\begin{equation}\label{e:69}
+ \|D\mathcal S_t(P_0)z\|_{L^2(B_1)}
+                 \le C\|z\|_{L^2(B)},\qquad t\le T.
+\end{equation}
+Cut off the variation by writing \(z=(g,\nabla f)\) and
+replacing it by \((\chi g,\nabla[\chi(f-f_B)])\), where \(f_B\)
+is the ball average. Use a cutoff supported inside \(B\)
+and equal to one on a neighborhood of the closed \(VT\)
+enlargement of \(B_1\). Its full \(L^2\) norm is controlled
+by Poincar\'e. Smooth finite propagation for the linearized
+system and \eqref{e:61} give \eqref{e:69}. Indeed integrate its symmetric
+energy on shrinking balls. The boundary has the correct sign
+by the eigenvalues of Section 2, and smooth lower order terms
+are absorbed by Gronwall only for this domain of dependence
+assertion. Segment integration gives the corresponding local
+Lipschitz bound on the two small flows also for rough data.
+
+Let \(P(t)\) be a curl-free state path in the open small ball
+in \(C_t H^{7/4}\cap C_t^1H^{3/4}\), solving \(P_t=\mathcal F(P)\)
+on \(B\) only. Smooth it in space to \(P^\delta\).
+For the smooth path, at \(0\le r\le t\le T\),
+\[
+ \frac{d}{dr}\mathcal S_{t-r}(P^\delta(r))
+  =D\mathcal S_{t-r}(P^\delta(r))
+              [P^\delta_r-\mathcal F(P^\delta)](r).
+\]
+The time derivative of the smooth evolution solves the
+linearized equation started at its generator. The bracket
+is an allowed compatible direction, since its spatial part
+is a gradient. Integrate \eqref{e:69} applied to this formula.
+The residual converges to zero in \(C_t L^2(B)\) by convergence
+of the mollifications in both path norms and the multiplication
+bound of Section 2. Thus \(P(t)=\mathcal S_t P(0)\) on \(B_1\).
+The same argument works globally with \eqref{e:61}. Every continuous
+endpoint solution has the stated path regularity by the solved
+equation. For data sufficiently small that the constructed
+solution remains in half the small ball, a competing solution
+cannot first exit it, by continuity and this identity. The
+initial potential fixes the additive constant by integration.
+
+\subsection{Localizing without an assumption on support}
+
+Fix admissible full-space potential data with initial state
+range closure \(K_0\) compactly inside an open set of nullity.
+The closure includes zero. Work on a compact neighborhood
+inside that set, translating the symbol by \(p_*=(G(y),\nabla F(y))\)
+for each center \(y\). The constants above are uniform for
+these translated symbols. Choose the small-data radius also
+so the evolved perturbations are strictly inside the state
+margin. With \(x=y+RX,\ t=R\tau,\ R\le1\), use the two data
+\[
+ \chi(X)\frac{F(y+RX)-F(y)-R\nabla F(y)\cdot X}{R},
+ \qquad \chi(X)(G(y+RX)-G(y)),
+\]
+where \(\chi=1\) through radius four and vanishes outside
+radius five. Their norms are at most
+\(C R^{3/4}\|p_{\rm in}\|_{\dot H^{7/4}}\).
+Indeed after scaling the state, the high frequencies above
+one are controlled in \(H^{7/4}\) and supremum by the
+scaled homogeneous norm. For the low frequencies the integral
+of \(|\xi||\widehat p_{\rm scaled}|\) on the ball of radius
+two is bounded by that norm by Fourier Cauchy--Schwarz since
+\(7/4<2\). Subtracting the center value therefore controls
+the low part on bounded sets with every fixed derivative.
+The first uncut trace vanishes at zero and has the controlled
+spatial gradient. Integration along radii bounds its local
+\(L^2\) norm, hence its local \(H^2\) norm is controlled.
+This suffices for terms where the gradient falls on \(\chi\).
+Choose \(R\) small, then a neighborhood of the data keeping
+the subtracted values and charts fixed. For fixed \(R\) the
+change of patch norms is bounded by \(C_R\) times the change
+of the traces, uniformly in the center.
+
+Undo the scaling by multiplying the perturbation potential
+by \(R\) and adding \(F(y)+G(y)t+\nabla F(y)\cdot(x-y)\).
+This solves the same homogeneous reduced equation on the
+patch. Use a common time \(R T_0\) with \(T_0\le1,\ VT_0<1/2\).
+For the exterior multiply both original traces by a smooth
+cutoff zero inside radius \(A\) and one outside radius \(2A\).
+The resulting pair is small for \(A\) large by density of
+compact smooth data and the uniform multiplication bounds
+for these dilates, and remains small in a data neighborhood.
+Use that solution outside \(2A+R\) and a finite cover by
+balls of radius \(R\) through radius \(2A+3R\).
+Smooth solutions agree on overlaps by shrinking-ball
+comparison on the original variables. Each backward domain
+fits strictly within the regions of initial agreement. For
+differences of smooth solutions the coefficient differences
+are bounded by a constant times the state difference on the
+compact ranges, by smooth extension. Equality of the states
+along vertical segments gives equality of the potentials.
+Pass to limits by a fixed smooth partition, equal to the
+exterior one far out. This proves strong convergence, continuous
+dependence and persistence for the glued solutions. Exact
+mollification concerns the original pair before patching.
+The common neighborhood and time precede the choice of
+approximation. Local \(L^2\) stability from \eqref{e:69} with scaled
+radii one and three, applied at every center on a lattice of
+mesh \(R\), gives global \(L^2\) stability of state differences
+by bounded overlap, since both sides have the same scaling.
+
+At any time of agreement with another continuous endpoint
+solution redo the construction at the common states. On
+each rescaled patch subtract the common spacetime affine
+function divided by the same scale and denote the rescaled
+perturbation potential by \(f\). Use the compatible path
+\((\chi f_\tau,\nabla_X(\chi f))\). Both paths stay in the
+small ball for a short time uniform in the center by the
+strict initial margins and continuity in the full-space
+norms. More explicitly their changes are bounded by \(C_R\)
+times the changes in the full traces plus \(C\tau|p_*|\)
+from the affine term. The translated equations hold inside
+radius four. The local path identity on radii one and three
+therefore proves further agreement, for all centers.
+A last-time argument proves uniqueness without selection.
+For two solutions agreeing initially on an open ball,
+mollify their traces with the same compact kernel. Apply
+smooth finite propagation on each strictly smaller ball
+and pass to the limit, exhausting the interior. The propagation
+speed may be any strict upper bound on the causal speeds
+on the charts covering both solutions.
+
+This proves the theorem for each such initial range.
+A neighborhood of nullity at zero suffices for a uniform
+small-data assertion. Nullity on the whole admissible ball
+suffices for every datum whose range is compactly contained
+there.\hfill\(\square\)
+
+
+\begin{thebibliography}{9}
+\bibitem{AIT} A. Ai, M. Ifrim and D. Tataru,
+\emph{The time-like minimal surface equation in Minkowski space:
+low regularity solutions}. Invent. Math. 235 (2024), 745--891.
+\href{https://doi.org/10.1007/s00222-023-01231-3}{Published version}.
+\bibitem{Kato} T. Kato,
+\emph{The Cauchy problem for quasi-linear symmetric hyperbolic systems}.
+Arch. Rational Mech. Anal. 58 (1975), 181--205.
+\href{https://doi.org/10.1007/BF00280740}{Published version}.
+\bibitem{KR} S. Klainerman and I. Rodnianski,
+\emph{Bilinear estimates on curved space-times}.
+J. Hyperbolic Differ. Equ. 2 (2005), 279--291.
+Numbering follows the
+\href{https://web.math.princeton.edu/~seri/papers/bil.pdf}{authors' text}.
+\bibitem{ST} H. F. Smith and D. Tataru,
+\emph{Sharp local well-posedness results for the nonlinear wave equation}.
+Ann. of Math. (2) 162 (2005), 291--366.
+\href{https://annals.math.princeton.edu/wp-content/uploads/annals-v162-n1-p05.pdf}{Published version}.
+\end{thebibliography}
+\end{document}

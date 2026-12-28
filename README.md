@@ -1,6 +1,6 @@
 # Endpoint obstructions
 
-[Paper I (3+1, PDF)](docs/endpoint-obstructions.pdf) · [Paper II (2+1, PDF)](2plus1/paper-II.pdf) · [Paper III (2+1, PDF)](2plus1/paper-III.pdf)
+[Paper I (3+1, PDF)](docs/endpoint-obstructions.pdf) · [Paper II (2+1, PDF)](2plus1/paper-II.pdf) · [Paper III (2+1, PDF)](2plus1/paper-III.pdf) · [Paper III geometric variant (2+1, PDF)](2plus1/paper-III-geometric-variant.pdf)
 
 [Paper I source](papers/endpoint-obstructions.tex) · [Build Paper I](#work-on-the-paper) · [Questions for specialists](SPECIALIST.md) · [Review queue](STATUS.md)
 
@@ -21,6 +21,8 @@ separately from Paper I.
   in two space dimensions*
 - **Paper III** · *Nonlinear nullity and endpoint well-posedness for
   quasilinear waves in two space dimensions*
+- **Paper III geometric variant** · *Optical superpositions and endpoint
+  energy estimates for planar quasilinear waves* (research draft for verification)
 
 ## Start a review
 
