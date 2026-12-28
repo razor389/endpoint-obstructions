@@ -1,0 +1,257 @@
+\subsection{Variational structure and the full linearized equation}
+\label{sec:variational-families}
+
+For a gradient-only Lagrangian $\mathscr L(p)$, the Euler--Lagrange
+equation and its smooth reduced form are
+\begin{equation}
+ \partial_\alpha\mathscr L_{p_\alpha}(d\phi)=0,
+ \qquad q_{\mathscr L}^{\alpha\beta}(d\phi)\partial_{\alpha\beta}\phi=0,
+ \qquad q_{\mathscr L}=D_p^2\mathscr L.
+ \label{eq:lagrangian-equation}
+\end{equation}
+Assume this Hessian is Lorentzian with $q_{\mathscr L}^{00}<0$ on the
+state range. Its cubic is $D_\xi^3\mathscr L$.
+
+\begin{proposition}[Hessian normalization and covariant linearization]
+\label{prop:variational-linearization}
+If $q_{\mathscr L}$ satisfies the all-state null condition, its quotient
+in \eqref{eq:null-quotient} is
+\begin{equation}
+ \Lambda_p(\xi)=\tfrac12D_\xi\log|\det q_{\mathscr L}|,
+ \qquad
+ \widehat q=|\det q_{\mathscr L}|^{-1/2}q_{\mathscr L}
+ \quad\Longrightarrow\quad\widehat{\mathcal N}\equiv0.
+ \label{eq:lagrangian-normalization}
+\end{equation}
+Independently of nullity, the full linearization is
+\begin{equation}
+ \partial_\alpha(q_{\mathscr L}^{\alpha\beta}(d\phi)\partial_\beta v)=0,
+ \quad\text{equivalently}\quad\Box_{\widehat h}v=0,
+ \qquad \widehat h=|\det q_{\mathscr L}|^{1/2}q_{\mathscr L}^{-1}.
+ \label{eq:variational-linear-metric}
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+All three state derivatives of $\mathscr L$ are symmetric. Hence the
+tensor $T$ in \eqref{eq:null-quotient-contraction} is simply
+$\partial_{p_\gamma}q_{\mathscr L}^{\alpha\beta}$, and the derivative
+of the determinant gives the quotient in
+\eqref{eq:lagrangian-normalization}. The rescaling rule cancels it.
+Differentiating the Euler--Lagrange flux gives the divergence equation
+in \eqref{eq:variational-linear-metric}; symmetry of the third state
+derivatives shows that its expansion includes exactly
+\[
+ q_{\mathscr L}^{\alpha\beta}v_{\alpha\beta}
+ +\partial_{p_\gamma}q_{\mathscr L}^{\alpha\beta}
+                         \phi_{\alpha\beta}v_\gamma.
+\]
+For $d=|\det q_{\mathscr L}|^{1/2}$, four-dimensional determinants give
+$\sqrt{|\det\widehat h|}=d$ and
+$\widehat h^{-1}=d^{-1}q_{\mathscr L}$. Thus its densitized inverse
+is exactly $q_{\mathscr L}$, and the divergence operator is
+$d\Box_{\widehat h}$.
+\end{proof}
+
+This supplies a geometric operator for the complete linearization,
+including its first-order term. The nonlinear current
+$\mathscr L_p(d\phi)$ is generally different from
+$q_{\mathscr L}(d\phi)d\phi$, so it does not follow that
+$\Box_{\widehat h}\phi=0$. Nor does this algebra control the rough
+geometry of $\widehat h$.
+
+\subsection{Square-root Lagrangians and their graph representatives}
+
+\begin{proposition}[Quadratic radicands]
+\label{prop:square-root-null}
+Let $\mathcal Q(p)=q_*+2\ell^\alpha p_\alpha
++A^{\alpha\beta}p_\alpha p_\beta>0$, with constant symmetric $A$,
+and let $\mathscr L=\eta\sqrt{\mathcal Q}$, $\eta\ne0$, up to an
+affine addition. If $q_{\mathscr L}=D_p^2\mathscr L$ is admissible, then
+\begin{align}
+ \mathcal N_{\mathscr L}(p,\xi)
+ &=-\frac{3D_\xi\mathcal Q}{2\mathcal Q}
+                         q_{\mathscr L}(p)(\xi,\xi),
+ \label{eq:square-root-null}\\
+ \widetilde q_{\mathscr L}:=\mathcal Q^{3/2}q_{\mathscr L}
+ &=\eta\left(\frac{\mathcal Q}{2}D_p^2\mathcal Q
+              -\frac14\dd_p\mathcal Q\otimes\dd_p\mathcal Q\right).
+ \label{eq:square-root-polynomial}
+\end{align}
+The last matrix is polynomial of degree at most two and has identically
+zero cubic for every $\xi$.
+\end{proposition}
+
+\begin{proof}
+Since $D_\xi^3\mathcal Q=0$, differentiation gives
+\[
+ D_\xi^2\mathscr L
+ =\eta\left(\frac{D_\xi^2\mathcal Q}{2\sqrt{\mathcal Q}}
+ -\frac{(D_\xi\mathcal Q)^2}{4\mathcal Q^{3/2}}\right),\qquad
+ D_\xi^3\mathscr L=-\frac{3D_\xi\mathcal Q}{2\mathcal Q}
+                                      D_\xi^2\mathscr L.
+\]
+Polarization proves \eqref{eq:square-root-polynomial}; the multiplier
+$\mathcal Q^{3/2}$ cancels the quotient in \eqref{eq:square-root-null}.
+\end{proof}
+
+Positivity of the radicand alone is insufficient: the Hessian must be
+an admissible wave symbol. Conversely, invertibility of $A$ is not
+needed. These families overlap with \cref{prop:wedge-null}. For
+$\eta=1$, their polynomial symbol is
+\[
+ \mathcal Q A^{\alpha\beta}\xi_\alpha\xi_\beta
+       -(\ell^\alpha\xi_\alpha+A^{\alpha\beta}p_\alpha\xi_\beta)^2.
+\]
+Its constant term is $q_*A(\xi,\xi)-(\ell\cdot\xi)^2$, and the other
+terms are $\mathfrak B(\xi,\Omega)=2A^{ij}\ell^k\xi_j\Omega_{ki}$
+and $\mathfrak C(\Omega,\Omega)=\frac12A^{ik}A^{jl}\Omega_{ij}\Omega_{kl}$,
+where $\Omega=p\wedge\xi$ and all four indices run over state
+coordinates. A general $\eta$ multiplies all pieces.
+
+In fact the entire graph family has a variational representative,
+including a rational branch that is missed by the square-root formula
+alone. For \eqref{eq:graph-family} put
+\begin{equation}
+ \begin{split}
+ P=G^{-1}(p,p),\quad r=G^{-1}(a,p),\quad
+ \delta=\kappa-G^{-1}(a,a),\quad\tau=1+r,\qquad
+ \mathcal Q_h=\tau^2+\delta P.
+ \end{split}
+ \label{eq:graph-determinant-data}
+\end{equation}
+Work near zero with $\tau>0$ and $\mathcal Q_h>0$.
+
+\begin{proposition}[Variational representatives of the graph family]
+\label{prop:graph-lagrangian}
+For $q_h=h^{-1}$, one has
+\begin{equation}
+ \frac{\det h}{\det G}=\mathcal Q_h,\qquad
+ c=\frac{\delta}{\mathcal Q_h},\qquad
+ D_p^2\mathscr L_h=\mathcal Q_h^{-1/2}q_h,
+ \label{eq:graph-lagrangian-hessian}
+\end{equation}
+where
+\begin{equation}
+ \mathscr L_h(p)=
+ \begin{cases}
+ \delta^{-1}\sqrt{\mathcal Q_h(p)},&\delta\ne0,\\
+ P(p)/(2\tau(p)),&\delta=0.
+ \end{cases}
+ \label{eq:graph-lagrangian}
+\end{equation}
+The multiplier relating the Hessian to $q_h$ is positive in both
+branches. Also $\mathcal Q_h q_h$ is polynomial of degree at most two
+with identically zero cubic.
+\end{proposition}
+
+\begin{proof}
+The rank-two determinant lemma gives
+\[
+ \frac{\det h}{\det G}
+ =\det\begin{pmatrix}1+r&\kappa r+G^{-1}(a,a)\\
+                      P&1+r+\kappa P\end{pmatrix}
+ =\tau^2+\delta P.
+\]
+With $b=a+\kappa p$, inverse differentiation yields
+\[
+ D_\xi\mathcal Q_h=2\mathcal Q_h q_h(b,\xi),\qquad
+ D_\xi c=-2c q_h(b,\xi),\qquad
+ D_\xi\{q_h(b,\xi)\}=c q_h(\xi,\xi)-q_h(b,\xi)^2.
+\]
+Thus $c\mathcal Q_h$ is constant and equals $\delta$ at zero.
+Differentiating the square root twice gives
+$D_\xi^2\sqrt{\mathcal Q_h}=\delta\mathcal Q_h^{-1/2}q_h(\xi,\xi)$,
+which proves the Hessian formula for $\delta\ne0$.
+For $\delta=0$, set $A_0=G^{-1}a$ and $u_0=G^{-1}p$. Then
+\begin{equation}
+ \begin{split}
+ h&=(I+A_0p^T)^TG(I+A_0p^T),\\
+ q_h&=G^{-1}-\frac{A_0u_0^T+u_0A_0^T}{\tau}
+                    +\frac{P A_0A_0^T}{\tau^2}.
+ \end{split}
+ \label{eq:rational-graph-inverse}
+\end{equation}
+Differentiating $P/(2\tau)$ gives exactly $\tau^{-1}$ times this
+matrix. Here $\sqrt{\mathcal Q_h}=\tau$. Finally,
+\eqref{eq:graph-factor} and $D_\xi\log\mathcal Q_h=2q_h(b,\xi)$
+give zero cubic for $\mathcal Q_hq_h$. Polynomiality follows from
+\eqref{eq:square-root-polynomial} when $\delta\ne0$, and from
+\eqref{eq:rational-graph-inverse} when $\delta=0$.
+\end{proof}
+
+\begin{corollary}[The overlap is exact near zero]
+\label{cor:square-root-graph}
+Every admissible square-root family in \cref{prop:square-root-null}
+whose state neighborhood contains zero is locally a positive multiple
+of a graph inverse metric in \cref{prop:graph-family}.
+\end{corollary}
+
+\begin{proof}
+Normalize the radicand to $\mathcal Q(0)=1$, adjusting $\eta$.
+Let $M=q_{\mathscr L}(0)=\eta(A-\ell\ell^T)$ and set
+\[
+ G=M^{-1},\qquad a=G\ell,\qquad
+ \delta=\eta^{-1},\qquad\kappa=\delta+\ell^TG\ell.
+\]
+Then $\mathcal Q_h=(1+\ell\cdot p)^2+\eta^{-1}p^TMp=\mathcal Q$.
+By \cref{prop:graph-lagrangian},
+$q_h=\sqrt{\mathcal Q}\,q_{\mathscr L}$.
+All matrices remain admissible on a sufficiently small neighborhood.
+\end{proof}
+
+The ambient block matrix of the graph has Schur complement $\delta$:
+it has one negative direction for $\delta>0$, two for $\delta<0$,
+and is degenerate for $\delta=0$. In the last case
+\cref{prop:graph-curvature} says that the graph metric is flat. Formula
+\eqref{eq:rational-graph-inverse} corresponds formally to the pullback
+by $y=x+A_0\phi(x)$, but such a map mixes the field and coordinates.
+Flatness alone is therefore not a fixed-coordinate endpoint theorem.
+
+\subsection{An explicit Chaplygin potential}
+
+Take $\mathcal Q=1+2p_0+|p_{\mathrm{sp}}|^2$ and
+$\mathscr L=\sqrt{\mathcal Q}$. With $v=p_{\mathrm{sp}}$,
+\begin{equation}
+ q_{\mathscr L}=\mathcal Q^{-3/2}
+ \begin{pmatrix}-1&-v^T\\-v&\mathcal Q I-vv^T\end{pmatrix},
+ \qquad \widetilde Q_p(\sigma,z)
+       =\mathcal Q|z|^2-(\sigma+v\cdot z)^2.
+ \label{eq:chaplygin-symbol}
+\end{equation}
+This proves Lorentz signature and $q_{\mathscr L}^{00}<0$ everywhere
+on $\mathcal Q>0$; \cref{prop:square-root-null} proves nullity.
+The reduced equation is
+\begin{equation}
+ -\phi_{tt}-2\nabla\phi\cdot\nabla\phi_t
+ +\bigl[(1+2\phi_t+|\nabla\phi|^2)\delta_{ij}
+                              -\phi_i\phi_j\bigr]\phi_{ij}=0.
+ \label{eq:chaplygin-equation}
+\end{equation}
+To verify the normalization of its fluid interpretation, put
+$n=(1+2\phi_t+|\nabla\phi|^2)^{-1/2}$ and $u=\nabla\phi$.
+The Euler--Lagrange flux is $(n,nu)$, while the defining relation for
+$n$ gives $\phi_t+|u|^2/2=(n^{-2}-1)/2$. Its spatial gradient yields
+\begin{equation}
+ \partial_tn+\operatorname{div}(nu)=0,\qquad
+ \partial_tu+(u\cdot\nabla)u+n^{-3}\nabla n=0.
+ \label{eq:chaplygin-fluid}
+\end{equation}
+Thus the pressure law is $\Pi(n)=-n^{-1}$. The scalar square-root and
+Chaplygin/Born--Infeld correspondence is discussed by
+Jackiw--Polychronakos
+\cite[Section III, (3.5)--(3.9), (3.16)--(3.17), (3.36)--(3.37); Section IV]{JackiwPolychronakos1999}.
+The calculation above fixes our signs and normalization; it transfers
+no Sobolev Cauchy theorem through their parametrizations.
+
+This is already a member of the graph family: take $G=m$, $a=-\dd t$
+and $\kappa=0$. Direct multiplication gives
+\begin{equation}
+ h=\begin{pmatrix}-1-2p_0&-v^T\\-v&I\end{pmatrix},\qquad
+ h^{-1}=\mathcal Q^{-1}\widetilde q,
+ \qquad q_{\mathscr L}=\mathcal Q^{-1/2}h^{-1}.
+ \label{eq:chaplygin-graph}
+\end{equation}
+It adds a fluid and variational interpretation of an existing family,
+not a disjoint exception.
+

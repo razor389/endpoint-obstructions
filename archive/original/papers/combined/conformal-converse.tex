@@ -1,0 +1,196 @@
+\subsection{Conformal endpoint well-posedness}
+\label{sec:conformal-endpoint-converse}
+
+Conformal dependence changes the scalar wave operator but leaves a
+fixed cone. In four spacetime dimensions its entire nonlinearity can
+be absorbed into the dependent variable. The only local restriction
+in this construction is that the inverse scalar map remain defined.
+
+\begin{proof}[Proof of \cref{thm:conformal-endpoint-positive}]
+Write $q_\circ=g_\circ^{-1}$ and
+$\omega_\circ=\sqrt{|\det g_\circ|}$. Define
+\begin{equation}
+ \mathcal H(z)=\int_0^z\vartheta(r)\dd r,\qquad
+ \Psi=\mathcal H^{-1}:\mathcal H(J)\longrightarrow J.
+ \label{eq:conformal-map}
+\end{equation}
+Both maps take zero to zero, and $\mathcal H'=\vartheta>0$.
+Since $\omega=\vartheta^2\omega_\circ$ and
+$q=\vartheta^{-1}q_\circ$, the exact flux identity is
+\begin{equation}
+ \omega(u)q^{ab}(u)\partial_bu
+ =\omega_\circ q_\circ^{ab}\partial_b\mathcal H(u).
+ \label{eq:conformal-flux}
+\end{equation}
+For smooth fields this gives
+\begin{equation}
+ \Box_{g(u)}u=\vartheta(u)^{-2}\Box_{g_\circ}\mathcal H(u).
+ \label{eq:conformal-linearization}
+\end{equation}
+At endpoint regularity we use \eqref{eq:conformal-flux} and the
+Sobolev chain rule. The transformed problem is
+\begin{equation}
+ \Box_{g_\circ}w=0,\qquad
+ w(0)=\mathcal H(F),\qquad w_t(0)=\vartheta(F)G.
+ \label{eq:conformal-transformed-data}
+\end{equation}
+
+\emph{Endpoint composition.}
+On bounded $H^2(\R^3)$ sets with values in a fixed compact interval,
+composition by a smooth $A$ satisfying $A(0)=0$ is locally Lipschitz
+in $H^2$. Indeed,
+\[
+ \nabla A(f)=A'(f)\nabla f,\qquad
+ \nabla^2A(f)=A'(f)\nabla^2f+A''(f)\nabla f\otimes\nabla f.
+\]
+Use $H^2\hookrightarrow L^\infty$,
+$\nabla f\in H^1\hookrightarrow L^4$, and
+$|A(f)|\le C|f|$. Subtracting these formulas proves the local
+Lipschitz bound, with coefficient derivatives bounded on the chart.
+Also
+\begin{equation}
+ \|ab\|_{H^1}\le C\|a\|_{H^2}\|b\|_{H^1},
+ \label{eq:conformal-product}
+\end{equation}
+because the differentiated product is bounded by
+$\|a\|_\infty\|\nabla b\|_2+\|\nabla a\|_3\|b\|_6$.
+Coefficients such as $\vartheta(F)$ need not themselves lie in
+$H^2$: split off $\vartheta(0)$ before applying this estimate.
+The same applies to $\Psi'(w)$. Consequently the two maps
+\begin{equation}
+ (F,G)\mapsto(\mathcal H(F),\vartheta(F)G),\qquad
+ (w,v)\mapsto(\Psi(w),\Psi'(w)v)
+ \label{eq:conformal-data-maps}
+\end{equation}
+are locally Lipschitz in $H^2\times H^1$ on bounded sets in compact
+charts. Normalization at zero prevents a constant tail at infinity.
+There is no $L^\infty$ assumption on $G$.
+
+\emph{The linear equation with shift.}
+Set
+\begin{equation}
+ c^i=\frac{q_\circ^{0i}}{q_\circ^{00}},\qquad
+ \mathfrak a^{ij}=c^ic^j-\frac{q_\circ^{ij}}{q_\circ^{00}}.
+ \label{eq:conformal-schur}
+\end{equation}
+The Schur complement
+$q_\circ^{ij}-q_\circ^{0i}q_\circ^{0j}/q_\circ^{00}$ is positive
+definite, since the Lorentz matrix has a negative $00$ pivot.
+Thus $\mathfrak a$ is positive definite and, in the original coordinates,
+\[
+ q_\circ^{ab}\partial_{ab}
+ =q_\circ^{00}\bigl((\partial_t+c\cdot\nabla)^2
+                         -\mathfrak a^{ij}\partial_{ij}\bigr).
+\]
+Integration by parts for smooth decaying solutions conserves
+\begin{equation}
+ \mathscr E_1[w]=\frac12\sum_{|I|\le1}\int_{\R^3}
+ \left(|(\partial_t+c\cdot\nabla)\partial_x^Iw|^2
+ +\mathfrak a^{ij}\partial_i\partial_x^Iw\,
+                       \partial_j\partial_x^Iw\right)\dd x.
+ \label{eq:conformal-linear-energy}
+\end{equation}
+This controls $\nabla w$ and $w_t$ in $H^1$; the transport derivative
+differs from $w_t$ by a fixed spatial combination. Recover $\|w(t)\|_2$
+by integrating $\|w_t\|_2$ in time. Fourier solution and completion in
+this energy yield a unique global linear solution, strongly continuous
+in the endpoint topology, and
+\begin{equation}
+ \sup_{0\le t\le T}(\|w(t)\|_{H^2}+\|w_t(t)\|_{H^1})
+ \le C_{g_\circ,T}(\|w(0)\|_{H^2}+\|w_t(0)\|_{H^1}).
+ \label{eq:conformal-linear-bound}
+\end{equation}
+The same estimate holds for differences. Approximation removes the
+decay assumption in the energy calculation. Positivity of the spatial
+block $q_\circ^{ij}$ was not required.
+
+\emph{Range and construction.}
+Solve \eqref{eq:conformal-transformed-data}. Choose a compact interval
+$K_w\Subset\mathcal H(J)$ whose interior contains $\mathcal H(K)$.
+Strong continuity at this fixed datum and $H^2\hookrightarrow L^\infty$
+give $T>0$ such that the range of $w$ on $[0,T]$ lies in $K_w$, with
+a positive margin. Set
+\begin{equation}
+ u=\Psi(w),\qquad u_t=\Psi'(w)w_t=\frac{w_t}{\vartheta(u)}.
+ \label{eq:conformal-inverse}
+\end{equation}
+The estimates above give $u\in\mathcal X_T$ and the required traces.
+For the time chain rule, approximate the linear data smoothly. The
+linear bound gives convergence in $C_tH^2\times C_tH^1$, hence
+uniform convergence of the fields and a common slightly larger compact
+chart. The two compositions in \eqref{eq:conformal-data-maps} converge
+in those spaces, which justifies \eqref{eq:conformal-inverse} as a
+time derivative. The flux identity then proves
+\eqref{eq:scalar-densitized-weak}. No nonlinear weak product is left
+unidentified. In fact $u_{tt}\in C_tL^2$, since $w_{tt}\in C_tL^2$
+and $u_{tt}=\Psi'(w)w_{tt}+\Psi''(w)w_t^2$, with $w_t\in C_tL^4$.
+
+\emph{The prescribed mollifications.}
+Solve the linear equation with data
+\begin{equation}
+ w_\epsilon(0)=\mathcal H(F_\epsilon),\qquad
+ (w_\epsilon)_t(0)=\vartheta(F_\epsilon)G_\epsilon.
+ \label{eq:conformal-mollified-linear}
+\end{equation}
+Nonnegativity of $\rho$ keeps $F_\epsilon$ in $K$, which contains
+zero because $F$ is compactly supported. The transformed data are
+smooth and compactly supported and converge in $H^2\times H^1$.
+Thus $w_\epsilon\to w$ in the endpoint topology on the same $[0,T]$.
+The range margin keeps all sufficiently small $\epsilon$ in a common
+inverse chart. The smooth fields $u_\epsilon=\Psi(w_\epsilon)$ have
+exactly
+\[
+ u_\epsilon(0)=F_\epsilon,\qquad
+ (u_\epsilon)_t(0)
+ =\frac{\vartheta(F_\epsilon)G_\epsilon}{\vartheta(F_\epsilon)}
+ =G_\epsilon.
+\]
+The inverse composition estimate proves
+\eqref{eq:conformal-strong-pa} for the full sufficiently small
+mollification family, and hence $\mathrm{PA}_2$ on every shorter
+compact interval. Mollifying $\mathcal H(F)$ instead would generally
+give different original data; \eqref{eq:conformal-mollified-linear}
+is essential here.
+
+\emph{Uniqueness and dependence.}
+For another endpoint solution in a compact conformal range, the same
+chain rule and flux identity turn $\mathcal H(\widetilde u)$ into a
+linear solution with the data \eqref{eq:conformal-transformed-data}.
+Linear uniqueness gives $\widetilde u=u$. This argument needs no
+approximation property for the competitor. For nearby data, the
+Lipschitz data map and the linear difference estimate keep solutions
+close to this fixed $w$ on $[0,T]$, hence inside a common chart.
+Applying the inverse data map gives
+\[
+ \|u-\widetilde u\|_{\mathcal X_T}
+ \le C(\|F-\widetilde F\|_{H^2}+\|G-\widetilde G\|_{H^1}).
+\]
+This uses continuity at the chosen datum, not uniform strong continuity
+over an arbitrary bounded endpoint ball. The argument also applies to
+noncompact endpoint data with the same range condition, while the term
+``proper'' retains the compact-data definition above. Composition and
+multiplication at integer $r\ge2$, followed by the linear estimate
+at order $r$, give persistence of $H^r\times H^{r-1}$ on this same
+interval.
+
+\emph{Uniform small data.}
+Fix $T_*=1$ and $b>0$ with $[-2b,2b]\Subset\mathcal H(J)$.
+For sufficiently small $M=\|F\|_{H^2}+\|G\|_{H^1}$, the transformed
+data have norm at most $CM$, and
+\[
+ \sup_{0\le t\le T_*}\|w(t)\|_\infty\le C_{g_\circ,T_*,\vartheta}M.
+\]
+Choose $\delta_*$ so that this is at most $b$. All such solutions and
+their prescribed mollifications remain in a common compact chart.
+The constants do not involve the support. This proves the theorem.
+\end{proof}
+
+\begin{proof}[Proof of \cref{cor:conformal-endpoint-characterization}]
+Necessity follows from \cref{c:thm:small,c:cor:conformal} by
+contraposition. Small-data sufficiency is the uniform part of
+\cref{thm:conformal-endpoint-positive}. If $g$ is conformal throughout
+$I$, apply that theorem with $J=I$ to each compact datum. Its time
+may depend on the datum and its range margin; surjectivity of
+$\mathcal H(I)$ onto $\R$ is unnecessary. The fixed-state obstruction
+and cone rigidity give the converse all-data assertion.
+\end{proof}

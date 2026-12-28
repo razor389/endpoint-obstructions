@@ -1,0 +1,63 @@
+# Endpoint obstructions
+
+[Read the draft](build/endpoint-obstructions.pdf) · [Questions for specialists](SPECIALIST.md) · [Review queue](STATUS.md)
+
+The main project is *Endpoint obstructions and nonlinear null
+structure for scalar quasilinear waves*. The draft asks which coefficients
+prevent proper endpoint solvability in two scalar wave equations. Its
+analytic arguments await independent review.
+
+For the two obstructions and the scalar converse, read §§1–18.
+Sections 19–20 illustrate the limits of the gradient criterion.
+Appendices A–C contain the algebra, variational structure and curvature
+estimates. The [separate 2+1 project](2plus1/START.md) has its own
+instructions and skills and is outside the paper and its build.
+
+## Start a review
+
+The [author self-check](notes/author-review.md) separates the
+[review of the October draft](docs/endpoint-review.pdf) from the revised
+argument. Its numbering refers to the [copy before the appendix
+revision](build/pre-appendix-review.zip). The [blind derivation](reviews/c2-cap-v1/report.md) tests
+the classical comparison hypotheses independently of that draft.
+
+For the main proof, use a fresh session with the following prompt.
+
+> Use $eo-referee on reviews/01-comparison-v3/question.md and its frozen
+> inputs only. Independently reconstruct both cap estimates and report
+> the first unsupported step for each claim. Return the report in chat
+> without editing files or delegating.
+
+For the objection to Proposition 10.1 use
+[the correction check](reviews/05-classical-v3/question.md) separately.
+The v1 comparison packet concerns the October paper. The v2 packets
+precede the appendix revision. See the
+[review workflow](docs/REVIEW_WORKFLOW.md) for other assignments.
+The [original PDF](archive/original/build/endpoint-obstructions.pdf)
+remains available for comparison.
+
+## Work on the paper
+
+Edit [the TeX entry point](papers/endpoint-obstructions.tex) and
+[papers/combined/](papers/combined/). The two active bibliographies contain
+the eleven cited works. The [reading map](references/READING_MAP.md) records
+which source passages were previously inspected. The [archive](archive/README.md)
+keeps the standalone papers, proof notes, author checks and original imports.
+
+From this directory, run the commands below. Python 3.10 or newer is needed.
+The full checks use SymPy and mpmath. The PDF uses pdfLaTeX and Biber
+with the packages listed in the manuscript preamble.
+
+| Command | Result |
+|---|---|
+| `python scripts/dev.py audit` | Check the TeX input tree, labels, citations, review records and archived bytes using Python alone |
+| `python scripts/dev.py check` | Also run the proof transfer comparison, finite mathematical checks and workflow tests |
+| `python scripts/dev.py pdf` | Compile just this paper and inspect the final TeX and Biber logs |
+| `python scripts/dev.py bundle` | Rebuild and create [a local ZIP](build/specialist-review.zip) with the PDF and reader questions only |
+| `python scripts/review.py summary` | Look up claim IDs, statuses, assignments and TeX labels |
+
+Make targets `audit`, `check`, `pdf` and `bundle` are equivalent where Make
+is available. Build outputs can be regenerated offline. Nothing here requires
+another checkout, a task server or a network connection to build or test.
+The review ZIP is a local draft. Check the author line, date, scope and
+open objections before circulation.

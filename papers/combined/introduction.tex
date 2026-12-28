@@ -1,0 +1,154 @@
+\section{Introduction}
+\label{sec:introduction}
+
+A small compactly supported wave can be close to a nonzero constant
+state on a ball. Even when the cone variation vanishes to infinite
+order at zero, it may steepen a wave on that ball. This observation
+leads to different coefficient tests for two endpoint problems.
+\begin{align}
+ \Box_{g(\phi)}\phi&=0,
+       &(\phi_0,\phi_1)&\in H^2(\R^3)\times H^1(\R^3),\label{eq:intro-cov}\\
+ q^{ab}(\partial\phi)\partial_{ab}\phi&=0,
+       &(\phi_0,\phi_1)&\in H^3(\R^3)\times H^2(\R^3).\label{eq:intro-der}
+\end{align}
+We work in fixed coordinates with signature $(-+++)$, spacelike
+time slices and general lapse and shift. The first equation includes
+the connection terms. The second is homogeneous and reduced.
+
+\subsection{Solution class and conclusions}
+
+For $k=2,3$ respectively, we ask for a solution in
+$C_tH^k_x\cap C^1_tH^{k-1}_x$ with the prescribed traces and the
+following approximation property $\mathrm{PA}_k$.
+On each $[0,\tau]$ shorter than the existence interval, smooth
+full-space solutions from exact spatial mollifications of both data
+must converge to it in distributions on $(0,\tau)\times\R^3$ along
+some sequence of scales tending to zero. The mollifier is fixed.
+The sequence may depend on $\tau$. The admissible field or gradient
+range and the equation for the solution are specified in
+\cref{c:def:pa,d:def:pa}. We call such solutions \emph{proper}.
+
+\emph{Scalar dependence.}
+Every sufficiently small compactly supported datum for
+\eqref{eq:intro-cov} admits a proper local solution exactly when $g$
+is conformal to $g(0)$ near zero. Solvability for every admissible
+compact datum is equivalent to conformality on the entire coefficient
+interval. A varying characteristic speed at any state yields the
+obstruction. In a conformal chart a change of dependent variable
+gives uniqueness, locally Lipschitz dependence and strong approximation
+by the original mollifications
+(\cref{c:thm:fixed,c:thm:small,thm:conformal-endpoint-positive,cor:conformal-endpoint-characterization}).
+
+\emph{Gradient dependence.}
+For \eqref{eq:intro-der}, universal proper solvability for sufficiently
+small compact data requires
+\begin{equation}
+ \mathcal N(p,\xi):=\partial_{p_\gamma}q^{\alpha\beta}(p)
+                \xi_\alpha\xi_\beta\xi_\gamma=0
+ \quad\text{whenever }q(p)(\xi,\xi)=0
+ \label{eq:intro-null}
+\end{equation}
+at every sufficiently small gradient state $p$
+(\cref{d:thm:fixed,d:cor:small}). This nonlinear null condition appears
+in \cite[Definition 11]{Tataru2003} and
+\cite[Definition 1.2, (1.18)]{AiIfrimTataru2021}.
+It tests the speed only along compatible curves in gradient space.
+The cones can still vary, as they do for timelike minimal graphs.
+We leave sufficiency for general families open.
+
+When the respective condition fails on every neighborhood of zero,
+the obstructing data can be arbitrarily small with support in one fixed
+ball. The obstruction excludes any $\mathrm{PA}_k$ distribution in
+$L^\infty((0,T);H^k)$, even in $L^1((0,T);H^k)$
+(\cref{cor:time-integrability}). Only the \emph{limit} is subject to
+this bound. We use no equation for it. The question for solutions
+without the approximation property remains separate.
+
+\subsection{Lindblad's counterexamples and subsequent work}
+
+Lindblad proved both model endpoint obstructions
+\cite[pp.~605--606, Theorem 1.2, (1.3)--(1.7)]{Lindblad1998}.
+With his sign $\Box_+=\partial_t^2-\Delta$ and
+$D=\partial_{x_1}-\partial_t$, the choices $(k,\ell)=(2,0),(3,1)$ give
+\[
+ \Box_+u=uD^2u,\qquad \Box_+u=(Du)D^2u .
+\]
+He constructs arbitrarily small compact data admitting no proper
+solution on any positive interval with
+$(u,u_t)\in C([0,T];\dot H^k\times\dot H^{k-1})$.
+His Definition~1.1 requires a distributional solution and a weak
+limit of smooth solutions for mollified data. We specify the convergence
+on each shorter slab explicitly and use inhomogeneous norms.
+
+The first model is reduced. In \eqref{eq:intro-cov} the connection
+terms are essential to the simple-wave cancellation. The second model
+fits \eqref{eq:intro-der} directly near zero. In our sign convention
+its symbol is $m^{-1}(\xi,\xi)+(d\cdot p)(d\cdot\xi)^2$, where
+$m$ is Minkowski and $d=(-1,1,0,0)$. Its cubic $(d\cdot\xi)^3$ is
+nonzero at $p=0$, $\xi=(-1,1,0,0)$.
+
+The logarithmic concentration and the comparison on a smooth domain
+of dependence have direct precedents in
+\cite[Lemma 1.7, Theorem 1.8, p.~608, and Appendix I, pp.~618--621]{Lindblad1998}.
+Lindblad obtains an infinite local norm at positive times. Our
+comparison fields have finite norms on each positive-time slice of
+the domain. Their growth as $t\downarrow0$ suffices.
+
+Granowski's dissertation addresses both coefficient classes.
+For perturbations of Minkowski space with a nonzero reference-state
+null contraction, it states instantaneous planar energy blow-up and
+a separate result on smooth truncations and their perturbations
+\cite[Theorem 0.3.1, p.~19, Corollary 0.4.0.1, p.~29]{Granowski2018}.
+For gradient dependence it sketches an $H^3\times H^2$ obstruction
+under a cubic defect at zero, with $g=q^{-1}$, $g(0)=m$ and $q^{00}=-1$
+\cite[pp.~33--34, (0.5.0.4), Corollary 0.5.0.1]{Granowski2018}.
+Indeed, for $L=m^{-1}\xi$, inverse differentiation gives
+$\mathcal N(0,\xi)=-\partial_{p_\gamma}g_{ab}(0)L^aL^b\xi_\gamma$.
+We give a separate comparison and area argument below
+(\cref{c:sec:growth}). We draw no conclusion about stability under
+perturbations of planar data.
+
+Our question concerns a fixed compact datum and a specified selection
+of solutions. The tests range over neighboring states, even when all
+reference-state derivatives vanish. We prove the localization and
+selection statements in the given coordinates, and the converse for
+the covariant class. We claim no priority for the thresholds, the
+concentration mechanism, the reference-state tests or the scalar
+change of variable.
+
+\subsection{Proof strategy}
+
+In \cref{c:sec:algebra,d:sec:simple} the wave state travels with a
+speed depending on that state. In the first equation the state is the
+field. In the second it is a parameter along a curve of gradients.
+\Cref{d:sec:data} integrates this curve to an actual potential with
+both Cauchy traces. Near a varying state we choose a one-sided interval
+of slower speeds. Shrinking this interval first lets one tangent ball
+radius work even for very small speed derivatives. Only then do we
+choose the amplitude.
+
+A logarithmic slope at the tip of the ball costs finite initial
+Sobolev norm. At positive times we invert the characteristic map
+on an outgoing branch. Two volume factors enter the estimate on
+a thin band of labels. The longitudinal Jacobian is small and the
+available transverse area shrinks. Both equations have the same
+inverse-speed remainder in \eqref{c:eq:hessian} and \eqref{d:eq:third}.
+The latter estimate acts on a gradient component, so it controls a
+third derivative of the potential.
+
+In \cref{c:sec:comparison,d:sec:comparison} we take the smooth limit
+on each fixed compact cap, whose base avoids the tip. Only after
+identifying the distribution on the open comparison domain do we take
+time slices and let time tend to zero. The short lifespans in
+\cref{c:prop:persistence,d:prop:persistence} concern separately designed
+smooth data. The scalar converse in \cref{sec:conformal-endpoint-converse}
+is independent of these lifespan arguments.
+
+\Cref{d:sec:exception} compares timelike minimal graphs with an
+affine family. Both escape the obstruction, but their variational
+properties differ. \Cref{sec:outlook} states the open questions.
+The proofs of the obstructions and the conformal converse are
+independent of the appendices. Appendices~\ref{app:null-algebra}
+and~\ref{app:variational} develop the algebra of null families and
+their variational structure. Appendix~\ref{app:curvature} separates
+spatial curvature from characteristic flux.

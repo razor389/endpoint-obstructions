@@ -1,0 +1,85 @@
+The graph representative has a further cancellation: its curvature
+contains no third derivatives of the scalar, even before using the
+equation. We give the coordinate proof to fix the sign and the metric
+to which the statement applies.
+
+\begin{proposition}[Exact connection and curvature]
+\label{prop:graph-curvature}
+Let $h$ be precisely \eqref{eq:graph-family}, evaluated at $p=d\phi$
+for a smooth field. Set
+\begin{equation}
+ S_{\alpha\beta}=\partial_{\alpha\beta}\phi,\qquad
+ b=a+\kappa p,\qquad Z^\alpha=q^{\alpha\beta}b_\beta,
+ \qquad c=\kappa-q(b,b).
+ \label{eq:graph-curvature-data}
+\end{equation}
+Use
+\begin{equation}
+ \begin{split}
+ R^{\mathrm{op}}(X,Y)W&=D_XD_YW-D_YD_XW-D_{[X,Y]}W,\\
+ R(X,Y,Z,W)&=h(R^{\mathrm{op}}(X,Y)W,Z),\qquad
+ \operatorname{Ric}_{\beta\delta}=q^{\alpha\gamma}R_{\alpha\beta\gamma\delta}.
+ \end{split}
+ \label{eq:graph-curvature-convention}
+\end{equation}
+Then
+\begin{equation}
+ \Gamma^\alpha_{\beta\gamma}=Z^\alpha S_{\beta\gamma},\qquad
+ R_{\alpha\beta\gamma\delta}
+ =c\bigl(S_{\alpha\gamma}S_{\beta\delta}
+                       -S_{\alpha\delta}S_{\beta\gamma}\bigr).
+ \label{eq:graph-gauss}
+\end{equation}
+If $q^{\alpha\beta}S_{\alpha\beta}=0$, then
+\begin{equation}
+ q^{\beta\gamma}\Gamma^\alpha_{\beta\gamma}=0,\qquad
+ \Box_h x^\alpha=0,\qquad
+ \operatorname{Ric}_{\beta\delta}
+ =-c\,q^{\alpha\gamma}S_{\alpha\delta}S_{\beta\gamma}.
+ \label{eq:graph-harmonic-ricci}
+\end{equation}
+In particular, on this background $\Box_h v=q^{\alpha\beta}\partial_{\alpha\beta}v$
+for any test scalar $v$.
+\end{proposition}
+
+\begin{proof}
+Differentiating $p=d\phi$ gives
+$\partial_\gamma h_{\alpha\beta}
+=b_\alpha S_{\beta\gamma}+b_\beta S_{\alpha\gamma}$.
+Symmetry of $S$ in the Christoffel formula leaves
+$h_{\alpha\mu}\Gamma^\mu_{\beta\gamma}=b_\alpha S_{\beta\gamma}$.
+The inverse rule and $\partial_\gamma b_\mu=\kappa S_{\mu\gamma}$ give
+\begin{equation}
+ \partial_\gamma Z^\alpha
+ =-Z^\alpha Z^\mu S_{\mu\gamma}+c\,q^{\alpha\mu}S_{\mu\gamma}.
+ \label{eq:graph-Z-derivative}
+\end{equation}
+Our four-slot convention in coordinates is
+\[
+ R_{\alpha\beta\gamma\delta}
+ =h_{\gamma\nu}\bigl(
+ \partial_\alpha\Gamma^\nu_{\beta\delta}
+ -\partial_\beta\Gamma^\nu_{\alpha\delta}
+ +\Gamma^\nu_{\alpha\mu}\Gamma^\mu_{\beta\delta}
+ -\Gamma^\nu_{\beta\mu}\Gamma^\mu_{\alpha\delta}\bigr).
+\]
+The differentiated $S$ terms cancel by symmetry of $\partial^3\phi$;
+the $-ZZS$ terms of \eqref{eq:graph-Z-derivative} cancel the quadratic
+Christoffel terms. What remains is the second identity in
+\eqref{eq:graph-gauss}. Contracting it yields, off the equation,
+\[
+ \operatorname{Ric}_{\beta\delta}
+ =c\bigl((q^{\alpha\gamma}S_{\alpha\gamma})S_{\beta\delta}
+                   -q^{\alpha\gamma}S_{\alpha\delta}S_{\beta\gamma}\bigr).
+\]
+Contracting the connection proves the other assertions.
+\end{proof}
+
+These identities require only a nondegenerate graph metric, not a
+nondegenerate ambient block matrix. The Ricci tensor is generally
+nonzero, so vacuum curvature propagation identities remain unavailable.
+They are also identities of this particular metric: a positive scalar
+multiple of $q$ gives the same reduced equation but a conformally
+different curvature tensor. The distinction will matter for the full
+linearized operator below.
+

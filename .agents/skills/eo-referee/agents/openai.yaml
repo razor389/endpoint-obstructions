@@ -1,0 +1,4 @@
+interface:
+  display_name: "Endpoint Proof Review"
+  short_description: "Audit one frozen wave equation argument"
+  default_prompt: "Use $eo-referee to review the first pending proof packet and report the first unsupported step."

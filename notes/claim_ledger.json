@@ -1,0 +1,1293 @@
+{
+  "version": "1.0",
+  "scope": "Review index for the combined manuscript only. The TeX supplies the precise statements. EO IDs split out existing steps and the extension audit. An unmapped input is unknown. See archive/original/notes/claim_ledger.json for author review narratives.",
+  "statuses": [
+    "identity",
+    "established_source",
+    "conditional",
+    "diagnostic",
+    "principal_ansatz",
+    "target",
+    "disproved"
+  ],
+  "claims": [
+    {
+      "id": "A03",
+      "status": "identity",
+      "claim": "For C2 covariant solutions u,v and w=u-v, Box_g(u) w equals [q(v)-q(u)] Hess(v) - C(u) dv dw - [C(u)-C(v)] dv dv, where C=q'+(log sqrt(abs(det g)))'q=-H.",
+      "file": "papers/combined/covariant.tex",
+      "labels": [
+        "c:lem:difference"
+      ],
+      "assignment": "01"
+    },
+    {
+      "id": "EO01",
+      "status": "conditional",
+      "claim": "On the strict compact caps in Lemma 8.2, smooth solutions on a common interval converge locally smoothly to V given smooth convergence of both initial data on compact subsets of the base.",
+      "file": "papers/combined/covariant.tex",
+      "labels": [
+        "c:lem:comparison"
+      ],
+      "assignment": "01"
+    },
+    {
+      "id": "DD03",
+      "status": "conditional",
+      "claim": "Common-time smooth exact solutions for the derivative-dependent reduced equation converge to a fixed local smooth solution on compact strict causal caps when their initial data converge smoothly on the compact base.",
+      "file": "papers/combined/derivative.tex",
+      "labels": [
+        "d:lem:comparison"
+      ],
+      "assignment": "01"
+    },
+    {
+      "id": "EO08",
+      "status": "conditional",
+      "claim": "Uncommuted cap energy inequality for a C2 scalar in a C1 Lorentz metric with spacelike slices and nonnegative outward flux for future causal vectors.",
+      "file": "papers/combined/covariant.tex",
+      "labels": [
+        "c:eq:cap-energy",
+        "c:eq:stress"
+      ],
+      "assignment": "01"
+    },
+    {
+      "id": "M09",
+      "status": "identity",
+      "claim": "For any smooth one-scalar Lorentz metric with spacelike t-slices, the planar simple-wave equation psi_t+v(psi,e)psi_s=0 solves the full covariant scalar equation when v is a characteristic root; no lapse or shift normalization is required.",
+      "file": "papers/combined/covariant.tex",
+      "labels": [
+        "c:lem:simple"
+      ],
+      "assignment": "02"
+    },
+    {
+      "id": "M01",
+      "status": "identity",
+      "claim": "All-state cone degeneracy forces conformal g(phi).",
+      "file": "papers/combined/covariant.tex",
+      "labels": [
+        "c:lem:rigidity"
+      ],
+      "assignment": "02"
+    },
+    {
+      "id": "EO02",
+      "status": "conditional",
+      "claim": "For the fixed covariant datum, the outgoing branch has local H2 norm at least c lambda ell(t)^(alpha+1) throughout a punctured time interval in Proposition 7.2.",
+      "file": "papers/combined/covariant.tex",
+      "labels": [
+        "c:prop:growth"
+      ],
+      "assignment": "02"
+    },
+    {
+      "id": "DD01",
+      "status": "identity",
+      "claim": "For q(d phi):Hess(phi)=0, the compatible state curve p'=(-v,e) has 2 B V'=N(p,(-v,e)); an explicit potential has gradient p(f(y)) and solves the full reduced homogeneous equation exactly.",
+      "file": "papers/combined/derivative.tex",
+      "labels": [
+        "d:lem:simple"
+      ],
+      "assignment": "03"
+    },
+    {
+      "id": "DD02",
+      "status": "conditional",
+      "claim": "The compatible logarithmic potential has compact H3 x H2 Cauchy data with fixed support, admissible gradient range, and uniform bound C(|p_*|+lambda/m+(1+V_2)lambda^2/m^3).",
+      "file": "papers/combined/derivative.tex",
+      "labels": [
+        "d:eq:normbound"
+      ],
+      "assignment": "03"
+    },
+    {
+      "id": "EO03",
+      "status": "conditional",
+      "claim": "For the fixed compatible potential, the local H3 norm diverges as t decreases to zero and the normalized integral over the Section 16 band has the stated positive limit.",
+      "file": "papers/combined/derivative.tex",
+      "labels": [
+        "d:eq:growth",
+        "d:eq:bandlimit"
+      ],
+      "assignment": "03"
+    },
+    {
+      "id": "M11",
+      "status": "conditional",
+      "claim": "At any admissible state with varying support speed there are compact H2 x H1 data with no PA2 distributional limit in L-infinity((0,T);H2) on any positive interval, hence no proper solution in Definition 2.1.",
+      "file": "papers/combined/covariant.tex",
+      "labels": [
+        "c:thm:fixed"
+      ],
+      "assignment": "04"
+    },
+    {
+      "id": "M12",
+      "status": "conditional",
+      "claim": "If g is not conformal on any neighborhood of zero, M11 data can have arbitrarily small H2 x H1 norm with support in a fixed ball. Hence a PA endpoint existence theory for every sufficiently small datum requires conformality on a neighborhood of zero.",
+      "file": "papers/combined/covariant.tex",
+      "labels": [
+        "c:thm:small",
+        "c:cor:conformal"
+      ],
+      "assignment": "04"
+    },
+    {
+      "id": "EO04",
+      "status": "conditional",
+      "claim": "At a sufficiently small gradient state with nonzero actual-cone defect, Theorem 12.2 gives compact admissible data of size at most C |p_*| + delta, for every delta > 0, with fixed support and no distributional PA3 limit in L-infinity((0,T);H3) for any T > 0.",
+      "file": "papers/combined/derivative.tex",
+      "labels": [
+        "d:thm:fixed"
+      ],
+      "assignment": "04"
+    },
+    {
+      "id": "DD04",
+      "status": "conditional",
+      "claim": "Failure of the all-state nonlinear null condition arbitrarily near zero yields arbitrarily small compact H3 x H2 data with no L-infinity-in-time H3 distributional limit in the explicit PA3 class; the support ball is fixed.",
+      "file": "papers/combined/derivative.tex",
+      "labels": [
+        "d:cor:small"
+      ],
+      "assignment": "04"
+    },
+    {
+      "id": "EO07",
+      "status": "conditional",
+      "claim": "For either constructed datum no distributional PA limit is in L1_t H^k. Common-time admissible smooth solutions for the prescribed mollifications, if available along scales tending to zero, diverge in L1_t H^k on a fixed ball even without convergence.",
+      "file": "papers/combined/derivative.tex",
+      "labels": [
+        "cor:time-integrability",
+        "eq:time-lower"
+      ],
+      "assignment": "04"
+    },
+    {
+      "id": "EO05",
+      "status": "conditional",
+      "claim": "A strong H2 x H1 approximation by smooth compact plateau data has maximal full-space classical (C2 up to the initial slice) lifespans bounded by 1/k_delta tending to zero. No assertion about the PA2 mollifications.",
+      "file": "papers/combined/covariant.tex",
+      "labels": [
+        "c:prop:persistence",
+        "c:eq:classical-difference"
+      ],
+      "assignment": "05"
+    },
+    {
+      "id": "DD06",
+      "status": "conditional",
+      "claim": "A strong H3 x H2 approximation by smooth compact plateau data forces vanishing lifespans of full-space smooth solutions. Even C2 continuation past the displayed collapse time is excluded in the admissible range.",
+      "file": "papers/combined/derivative.tex",
+      "labels": [
+        "d:prop:persistence"
+      ],
+      "assignment": "05"
+    },
+    {
+      "id": "IC01",
+      "status": "identity",
+      "claim": "The conformal covariant scalar equation has exact densitized flux omega(u) q(u) du = omega0 q0 dH(u), H prime=theta, and smooth Box_g(u) u=theta(u)^(-2) Box_g0 H(u).",
+      "file": "papers/combined/conformal-converse.tex",
+      "labels": [
+        "eq:conformal-flux"
+      ],
+      "assignment": "06"
+    },
+    {
+      "id": "IC02",
+      "status": "conditional",
+      "claim": "With initial compact range in a conformal chart containing zero, compact H2 x H1 data have local endpoint solutions, unique within compact subintervals of that chart, with locally Lipschitz dependence, higher persistence and strong common-time convergence for the prescribed mollifications.",
+      "file": "papers/combined/conformal-converse.tex",
+      "labels": [
+        "eq:conformal-strong-pa"
+      ],
+      "assignment": "06"
+    },
+    {
+      "id": "IC03",
+      "status": "conditional",
+      "claim": "Conformality near zero is equivalent to universal small compact-data proper endpoint solvability; conformality throughout I is equivalent to universal admissible compact-data solvability.",
+      "file": "papers/combined/conformal-statements.tex",
+      "labels": [
+        "cor:conformal-endpoint-characterization"
+      ],
+      "assignment": "06"
+    },
+    {
+      "id": "NF01",
+      "status": "identity",
+      "claim": "The all-state null cubic is a unique smooth linear multiple of the cone polynomial, with coefficient one-half of the four-dimensional metric contraction of the symmetric state derivative.",
+      "file": "papers/combined/null-algebra.tex",
+      "labels": [
+        "prop:null-divisibility"
+      ],
+      "assignment": "07"
+    },
+    {
+      "id": "NF02",
+      "status": "identity",
+      "claim": "Constant exterior-product quadratic forms Q0(xi)+B(xi,p wedge xi)+C(p wedge xi,p wedge xi) with admissible Q0 give admissible-near-zero polynomial null families with zero cubic for every xi.",
+      "file": "papers/combined/null-algebra.tex",
+      "labels": [
+        "prop:wedge-null"
+      ],
+      "assignment": "07"
+    },
+    {
+      "id": "CP04",
+      "status": "identity",
+      "claim": "Constant affine coefficient families with completely symmetric derivative tensor zero have identically vanishing nonlinear null cubic, including the anisotropic matrix in the combined paper.",
+      "file": "papers/combined/examples.tex",
+      "labels": [
+        "prop:affine-null",
+        "eq:affine-null-example"
+      ],
+      "assignment": "07"
+    },
+    {
+      "id": "NF03",
+      "status": "diagnostic",
+      "claim": "The actual affine changing-cone example has no smooth nonvanishing scalar multiplier making it a gradient-only Lagrangian Hessian.",
+      "file": "papers/combined/affine-variational.tex",
+      "labels": [
+        "prop:affine-no-multiplier"
+      ],
+      "assignment": "07"
+    },
+    {
+      "id": "CP01",
+      "status": "identity",
+      "claim": "For h(p)=G+a tensor p+p tensor a+kappa p tensor p, the nonlinear null cubic of q=h^{-1} equals -2 q(a+kappa p,xi) q(xi,xi); rescaling by lambda>0 adds D_xi log lambda to the quotient and preserves nullity.",
+      "file": "papers/combined/null-families.tex",
+      "labels": [
+        "prop:graph-family"
+      ],
+      "assignment": "07"
+    },
+    {
+      "id": "CP02",
+      "status": "identity",
+      "claim": "Within q(p)=A(s)m^{-1}+B(s)p-sharp tensor p-sharp, A>0, the all-state nonlinear null condition is equivalent to B/A=-kappa/(1+kappa s) on the attained state interval.",
+      "file": "papers/combined/null-families.tex",
+      "labels": [
+        "prop:rank-one"
+      ],
+      "assignment": "07"
+    },
+    {
+      "id": "NF04",
+      "status": "identity",
+      "claim": "Admissible gradient-only Hessian symbols satisfying nullity have the determinant quotient and a zero-cubic normalization; the full variational linearization is Box_hhat for hhat=abs(det qL)^(1/2) qL^(-1).",
+      "file": "papers/combined/variational-families.tex",
+      "labels": [
+        "prop:variational-linearization"
+      ],
+      "assignment": "07"
+    },
+    {
+      "id": "NF05",
+      "status": "identity",
+      "claim": "Admissible Hessians of square roots of quadratic radicands have null quotient -3 DQ/(2Q), and Q^(3/2) qL is a zero-cubic polynomial representative.",
+      "file": "papers/combined/variational-families.tex",
+      "labels": [
+        "prop:square-root-null"
+      ],
+      "assignment": "07"
+    },
+    {
+      "id": "NF06",
+      "status": "identity",
+      "claim": "Near an admissible origin with tau>0 each graph inverse metric has a positive variational multiplier: a square-root Lagrangian for nonzero ambient Schur complement and a rational Lagrangian when it vanishes; every admissible square-root quadratic near zero has such a graph representative.",
+      "file": "papers/combined/variational-families.tex",
+      "labels": [
+        "prop:graph-lagrangian",
+        "cor:square-root-graph"
+      ],
+      "assignment": "07"
+    },
+    {
+      "id": "NF08",
+      "status": "identity",
+      "claim": "The regular Lorentz-invariant gradient-only Lagrangian ansatz satisfies all-state nullity exactly when ell prime times ell triple-prime equals three times ell double-prime squared; solutions are affine or the stated square roots.",
+      "file": "papers/combined/lorentz-lagrangians.tex",
+      "labels": [
+        "cor:lorentz-lagrangian"
+      ],
+      "assignment": "07"
+    },
+    {
+      "id": "NF09",
+      "status": "identity",
+      "claim": "The displayed Chaplygin potential has an admissible Hessian on Q>0, flux (n,nu), pressure -1/n, and an explicit positive-multiplier identification with G=m, a=-dt, kappa=0 in the graph family.",
+      "file": "papers/combined/variational-families.tex",
+      "labels": [
+        "eq:chaplygin-graph"
+      ],
+      "assignment": "07"
+    },
+    {
+      "id": "DD05",
+      "status": "identity",
+      "claim": "The timelike minimal graph metric has N(p,xi)=-2(p raised with Minkowski dot xi)/(1+p^2) times q(p)(xi,xi), so its compatible simple-wave speeds are constant at all timelike states although the cones change.",
+      "file": "papers/combined/examples.tex",
+      "labels": [
+        "d:eq:minimalnull"
+      ],
+      "assignment": "08"
+    },
+    {
+      "id": "NF07",
+      "status": "identity",
+      "claim": "For the specified graph metric, Gamma=Z times the coordinate Hessian and R=c times its alternating quadratic square off shell; c=delta/Qh. On shell contracted Gamma vanishes and Ric is the displayed generally nonzero Hessian square.",
+      "file": "papers/combined/graph-curvature.tex",
+      "labels": [
+        "prop:graph-curvature"
+      ],
+      "assignment": "08"
+    },
+    {
+      "id": "NF10",
+      "status": "identity",
+      "claim": "Minimal graphs combine all-state cubic nullity, the stronger alignment G_LL^gamma=2(L phi)L^gamma, trace-free second form, and exact Gauss curvature; the divergence linearization metric is D^(-1)g, not g.",
+      "file": "papers/combined/minimal-structure.tex",
+      "labels": [
+        "sec:minimal-structure",
+        "app:linearization",
+        "eq:graph-versus-linear-metric"
+      ],
+      "assignment": "08"
+    },
+    {
+      "id": "NF11",
+      "status": "conditional",
+      "claim": "Admissible minimal-graph slice H11/4 x H7/4 regularity controls spatial L2 graph curvature. On a controlled null hypersurface, H3/4 second-form control or the displayed mixed L4 product supplies the corresponding curvature flux.",
+      "file": "papers/combined/minimal-structure.tex",
+      "labels": [
+        "prop:minimal-conditional-flux"
+      ],
+      "assignment": "08"
+    },
+    {
+      "id": "NF13",
+      "status": "identity",
+      "claim": "On smooth graph solutions, conjugating the linearization of q_h:Hess(phi) by exp(A) yields Box_h - Scal_h for A one half log Q_h. This uses the graph inverse representative.",
+      "file": "papers/combined/minimal-structure.tex",
+      "labels": [
+        "eq:graph-conjugation"
+      ],
+      "assignment": "08"
+    },
+    {
+      "id": "L01",
+      "status": "established_source",
+      "claim": "Lindblad 1998 Theorem 1.2 is a proper-solution counterexample for its stated model family; its undifferentiated quasilinear case exhibits characteristic concentration with a positive Jacobian at each positive label.",
+      "file": "papers/combined/introduction.tex",
+      "labels": [
+        "sec:introduction"
+      ],
+      "assignment": "09"
+    },
+    {
+      "id": "L02",
+      "status": "established_source",
+      "claim": "Speck's classical null criterion is a reference-state condition; the associated global-existence discussion concerns sufficiently regular small data, not arbitrary data small only in H2 x H1.",
+      "file": "papers/combined/covariant.tex",
+      "labels": [
+        "c:eq:referencenull"
+      ],
+      "assignment": "09"
+    },
+    {
+      "id": "L03",
+      "status": "established_source",
+      "claim": "A fixed bounded smooth domain has a compactly supported extension operator simultaneously bounded on H1, H2 and every Ck, as needed to preserve smooth cap data.",
+      "file": "papers/combined/covariant.tex",
+      "labels": [
+        "c:eq:extension"
+      ],
+      "assignment": "09"
+    },
+    {
+      "id": "EO06",
+      "status": "target",
+      "claim": "Check the simultaneous W^{3,2}, W^{2,2} and smooth extension used for the potential and velocity against the precise Lu–Yao statement, including the separate uniform translation argument.",
+      "file": "papers/combined/derivative.tex",
+      "labels": [
+        "d:eq:extension"
+      ],
+      "assignment": "09"
+    },
+    {
+      "id": "CP03",
+      "status": "established_source",
+      "claim": "Ai-Ifrim-Tataru give fixed-graph timelike LWP for s>11/4 in three space dimensions and uniqueness as smooth limits. Moschidis-Rodnianski give near-flat parametrized T3 existence for s>8/3 and local geometric uniqueness modulo reparametrization with additional frame and gauge conditions.",
+      "file": "papers/combined/examples.tex",
+      "labels": [
+        "d:sec:exception",
+        "sec:positive-results"
+      ],
+      "assignment": "09"
+    },
+    {
+      "id": "NF12",
+      "status": "established_source",
+      "claim": "Line-complex, planar complete-exceptionality and Chaplygin/Born-Infeld literature supplies the stated narrow structural context, not a general fixed-coordinate endpoint theorem.",
+      "file": "papers/combined/null-algebra.tex",
+      "labels": [
+        "prop:wedge-null",
+        "cor:lorentz-lagrangian",
+        "eq:chaplygin-fluid"
+      ],
+      "assignment": "09"
+    },
+    {
+      "id": "L04",
+      "status": "established_source",
+      "claim": "Granowski (2018) states scalar planar and smooth perturbation results and sketches a reference-state gradient obstruction. The comparison of optical label and displacement needs more than the speed error alone.",
+      "file": "papers/combined/introduction.tex",
+      "labels": [
+        "sec:introduction",
+        "c:par:speed-error"
+      ],
+      "assignment": "09"
+    }
+  ],
+  "review_tracking": {
+    "schema_version": 1,
+    "default_state": "legacy_untracked",
+    "preservation": {
+      "manifest": "archive/manifest.json",
+      "status": "active"
+    },
+    "claims": {
+      "A03": {
+        "state": "pending",
+        "dependencies": null,
+        "dependency_scope": "unmapped",
+        "input_files": [
+          "papers/endpoint-obstructions.tex",
+          "papers/combined/conformal-weak.tex",
+          "papers/combined/conformal-statements.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "identity",
+        "evidence": []
+      },
+      "EO01": {
+        "state": "pending",
+        "dependencies": [
+          "A03",
+          "EO08"
+        ],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/endpoint-obstructions.tex",
+          "papers/combined/conformal-weak.tex",
+          "papers/combined/conformal-statements.tex"
+        ],
+        "bootstrap_inputs": [
+          "Small high order cap energy and small C0 field difference, improved by continuity for each fixed cap."
+        ],
+        "hypotheses": [
+          {
+            "statement": "Strict flux margin on a fixed compact cap and smooth comparison field",
+            "supplier": "additional_assumption",
+            "status": "assumed"
+          },
+          {
+            "statement": "Common-time smooth solutions and local smooth convergence on the initial base",
+            "supplier": "additional_assumption",
+            "status": "assumed"
+          }
+        ],
+        "estimate_role": "necessary_for_argument",
+        "evidence": []
+      },
+      "DD03": {
+        "state": "pending",
+        "dependencies": [
+          "EO08"
+        ],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/endpoint-obstructions.tex",
+          "papers/combined/covariant.tex"
+        ],
+        "bootstrap_inputs": [
+          "Z_m <= kappa on moving balls, with kappa chosen for admissibility and lateral flux."
+        ],
+        "hypotheses": [
+          {
+            "statement": "Compact cap with admissible gradient margin, common smooth lifetime and smooth convergence on the base",
+            "supplier": "additional_assumption",
+            "status": "assumed"
+          }
+        ],
+        "estimate_role": "necessary_for_argument",
+        "evidence": []
+      },
+      "EO08": {
+        "state": "pending",
+        "dependencies": [],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "necessary_for_argument",
+        "evidence": []
+      },
+      "M09": {
+        "state": "pending",
+        "dependencies": null,
+        "dependency_scope": "unmapped",
+        "input_files": [
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "identity",
+        "evidence": []
+      },
+      "M01": {
+        "state": "pending",
+        "dependencies": null,
+        "dependency_scope": "unmapped",
+        "input_files": [
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "identity",
+        "evidence": []
+      },
+      "EO02": {
+        "state": "pending",
+        "dependencies": [
+          "M09"
+        ],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [
+          {
+            "statement": "Fixed admissible state and direction with nonzero speed derivative, selected amplitude, logarithmic exponent strictly between zero and one half.",
+            "status": "assumed",
+            "supplier": "additional_assumption"
+          }
+        ],
+        "estimate_role": "necessary_for_argument",
+        "evidence": []
+      },
+      "DD01": {
+        "state": "pending",
+        "dependencies": null,
+        "dependency_scope": "unmapped",
+        "input_files": [
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "identity",
+        "evidence": []
+      },
+      "DD02": {
+        "state": "pending",
+        "dependencies": [
+          "DD01",
+          "EO06"
+        ],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/endpoint-obstructions.tex",
+          "references/references.bib",
+          "papers/combined/covariant.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [
+          {
+            "statement": "Simultaneous H3, H2 and all smooth orders on a fixed smooth ball by Lu-Yao v1, Theorem 26(ii). Translation and the cutoff are local arguments.",
+            "status": "established_source",
+            "supplier": "additional_assumption"
+          }
+        ],
+        "estimate_role": "necessary_for_argument",
+        "evidence": []
+      },
+      "EO03": {
+        "state": "pending",
+        "dependencies": [
+          "DD01"
+        ],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/endpoint-obstructions.tex",
+          "papers/combined/covariant.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [
+          {
+            "statement": "Nonzero compatible speed derivative on the chosen one-sided window and fixed datum before the time limit.",
+            "status": "assumed",
+            "supplier": "additional_assumption"
+          }
+        ],
+        "estimate_role": "necessary_for_argument",
+        "evidence": []
+      },
+      "M11": {
+        "state": "pending",
+        "dependencies": [
+          "EO01",
+          "EO02",
+          "L03"
+        ],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/combined/conformal-converse.tex",
+          "papers/combined/conformal-statements.tex",
+          "papers/combined/conformal-weak.tex",
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [
+          {
+            "statement": "Definition 2.1 with exactly mollified Cauchy data and distributional convergence on each compact time interval",
+            "supplier": "additional_assumption",
+            "status": "assumed"
+          }
+        ],
+        "estimate_role": "statement",
+        "evidence": []
+      },
+      "M12": {
+        "state": "pending",
+        "dependencies": [
+          "M11",
+          "M01"
+        ],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/combined/conformal-converse.tex",
+          "papers/combined/conformal-statements.tex",
+          "papers/combined/conformal-weak.tex",
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "statement",
+        "evidence": []
+      },
+      "EO04": {
+        "state": "pending",
+        "dependencies": [
+          "DD02",
+          "EO03",
+          "DD03"
+        ],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/endpoint-obstructions.tex",
+          "references/references.bib"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [
+          {
+            "statement": "Definition 12.1 with gradients in the prescribed ball for the common-time smooth solutions",
+            "supplier": "additional_assumption",
+            "status": "assumed"
+          }
+        ],
+        "estimate_role": "statement",
+        "evidence": []
+      },
+      "DD04": {
+        "state": "pending",
+        "dependencies": [
+          "EO04"
+        ],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "statement",
+        "evidence": []
+      },
+      "EO07": {
+        "state": "pending",
+        "dependencies": [
+          "M11",
+          "EO04",
+          "EO01",
+          "DD03"
+        ],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/endpoint-obstructions.tex",
+          "papers/combined/covariant.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "statement",
+        "evidence": []
+      },
+      "EO05": {
+        "state": "pending",
+        "dependencies": [
+          "M09",
+          "A03",
+          "EO08",
+          "L03"
+        ],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [
+          {
+            "statement": "Zero-data agreement at C2 on each closed cap before collapse using the reference metric. Proposed repair for the objection on p. 3 awaits an independent check.",
+            "supplier": "scalar_energy",
+            "status": "proved_in_candidate"
+          }
+        ],
+        "estimate_role": "statement",
+        "evidence": []
+      },
+      "DD06": {
+        "state": "pending",
+        "dependencies": [
+          "DD01",
+          "DD02",
+          "EO08"
+        ],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/endpoint-obstructions.tex",
+          "references/references.bib",
+          "papers/combined/covariant.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "statement",
+        "evidence": []
+      },
+      "IC01": {
+        "state": "pending",
+        "dependencies": null,
+        "dependency_scope": "unmapped",
+        "input_files": [
+          "papers/combined/conformal-statements.tex",
+          "papers/combined/conformal-weak.tex",
+          "papers/combined/covariant.tex",
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "identity",
+        "evidence": []
+      },
+      "IC02": {
+        "state": "pending",
+        "dependencies": [
+          "IC01"
+        ],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/combined/conformal-statements.tex",
+          "papers/combined/conformal-weak.tex",
+          "papers/combined/covariant.tex",
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [
+          {
+            "statement": "Positive conformal factor and compact field range inside the chart",
+            "supplier": "additional_assumption",
+            "status": "assumed"
+          }
+        ],
+        "estimate_role": "statement",
+        "evidence": []
+      },
+      "IC03": {
+        "state": "pending",
+        "dependencies": [
+          "IC02",
+          "M11",
+          "M12"
+        ],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/combined/conformal-converse.tex",
+          "papers/combined/conformal-weak.tex",
+          "papers/combined/covariant.tex",
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "statement",
+        "evidence": []
+      },
+      "NF01": {
+        "state": "pending",
+        "dependencies": null,
+        "dependency_scope": "unmapped",
+        "input_files": [
+          "papers/combined/derivative.tex",
+          "papers/combined/examples.tex",
+          "papers/combined/null-families.tex",
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "identity",
+        "evidence": []
+      },
+      "NF02": {
+        "state": "pending",
+        "dependencies": null,
+        "dependency_scope": "unmapped",
+        "input_files": [
+          "papers/combined/derivative.tex",
+          "papers/combined/examples.tex",
+          "papers/combined/null-families.tex",
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "identity",
+        "evidence": []
+      },
+      "CP04": {
+        "state": "pending",
+        "dependencies": null,
+        "dependency_scope": "unmapped",
+        "input_files": [
+          "papers/combined/derivative.tex",
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "identity",
+        "evidence": []
+      },
+      "NF03": {
+        "state": "pending",
+        "dependencies": [
+          "CP04"
+        ],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/combined/derivative.tex",
+          "papers/combined/examples.tex",
+          "papers/combined/null-families.tex",
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "diagnostic",
+        "evidence": []
+      },
+      "CP01": {
+        "state": "pending",
+        "dependencies": null,
+        "dependency_scope": "unmapped",
+        "input_files": [
+          "papers/combined/derivative.tex",
+          "papers/combined/examples.tex",
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "identity",
+        "evidence": []
+      },
+      "CP02": {
+        "state": "pending",
+        "dependencies": null,
+        "dependency_scope": "unmapped",
+        "input_files": [
+          "papers/combined/derivative.tex",
+          "papers/combined/examples.tex",
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "identity",
+        "evidence": []
+      },
+      "NF04": {
+        "state": "pending",
+        "dependencies": [
+          "NF01"
+        ],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/combined/derivative.tex",
+          "papers/combined/examples.tex",
+          "papers/combined/null-families.tex",
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "identity",
+        "evidence": []
+      },
+      "NF05": {
+        "state": "pending",
+        "dependencies": null,
+        "dependency_scope": "unmapped",
+        "input_files": [
+          "papers/combined/derivative.tex",
+          "papers/combined/examples.tex",
+          "papers/combined/null-families.tex",
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "identity",
+        "evidence": []
+      },
+      "NF06": {
+        "state": "pending",
+        "dependencies": [
+          "CP01",
+          "NF05"
+        ],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/combined/derivative.tex",
+          "papers/combined/examples.tex",
+          "papers/combined/null-families.tex",
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "identity",
+        "evidence": []
+      },
+      "NF08": {
+        "state": "pending",
+        "dependencies": [
+          "CP02"
+        ],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/combined/derivative.tex",
+          "papers/combined/examples.tex",
+          "papers/combined/null-families.tex",
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "identity",
+        "evidence": []
+      },
+      "NF09": {
+        "state": "pending",
+        "dependencies": null,
+        "dependency_scope": "unmapped",
+        "input_files": [
+          "papers/combined/derivative.tex",
+          "papers/combined/examples.tex",
+          "papers/combined/null-families.tex",
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "identity",
+        "evidence": []
+      },
+      "DD05": {
+        "state": "pending",
+        "dependencies": null,
+        "dependency_scope": "unmapped",
+        "input_files": [
+          "papers/combined/derivative.tex",
+          "papers/combined/null-families.tex",
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "identity",
+        "evidence": []
+      },
+      "NF07": {
+        "state": "pending",
+        "dependencies": [
+          "CP01"
+        ],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/combined/derivative.tex",
+          "papers/combined/examples.tex",
+          "papers/combined/null-families.tex",
+          "papers/combined/variational-families.tex",
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "identity",
+        "evidence": []
+      },
+      "NF10": {
+        "state": "pending",
+        "dependencies": [
+          "DD05",
+          "NF07",
+          "NF04",
+          "NF06"
+        ],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/combined/derivative.tex",
+          "papers/combined/examples.tex",
+          "papers/combined/null-families.tex",
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "identity",
+        "evidence": []
+      },
+      "NF11": {
+        "state": "pending",
+        "dependencies": [
+          "NF10"
+        ],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/combined/derivative.tex",
+          "papers/combined/examples.tex",
+          "papers/combined/null-families.tex",
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [
+          {
+            "statement": "On the null hypersurface use dt dA, a bounded adapted frame and either the scalar embedding and component trace bounds or the two mixed L4 inputs in Proposition C.2.",
+            "supplier": "additional_assumption",
+            "status": "assumed"
+          }
+        ],
+        "estimate_role": "sufficient",
+        "evidence": []
+      },
+      "NF13": {
+        "state": "pending",
+        "dependencies": [
+          "NF07",
+          "NF06"
+        ],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/endpoint-obstructions.tex",
+          "papers/combined/null-families.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "identity",
+        "evidence": []
+      },
+      "L01": {
+        "state": "pending",
+        "dependencies": null,
+        "dependency_scope": "unmapped",
+        "input_files": [
+          "papers/combined/affine-variational.tex",
+          "papers/combined/conformal-converse.tex",
+          "papers/combined/conformal-statements.tex",
+          "papers/combined/conformal-weak.tex",
+          "papers/combined/covariant.tex",
+          "papers/combined/derivative.tex",
+          "papers/combined/discussion.tex",
+          "papers/combined/examples.tex",
+          "papers/combined/graph-curvature.tex",
+          "papers/combined/lorentz-lagrangians.tex",
+          "papers/combined/minimal-structure.tex",
+          "papers/combined/null-algebra.tex",
+          "papers/combined/null-families.tex",
+          "papers/combined/variational-families.tex",
+          "papers/endpoint-obstructions.tex",
+          "references/READING_MAP.md",
+          "references/combined.bib",
+          "references/manifest.json",
+          "references/references.bib"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "source",
+        "evidence": []
+      },
+      "L02": {
+        "state": "pending",
+        "dependencies": null,
+        "dependency_scope": "unmapped",
+        "input_files": [
+          "papers/combined/affine-variational.tex",
+          "papers/combined/conformal-converse.tex",
+          "papers/combined/conformal-statements.tex",
+          "papers/combined/conformal-weak.tex",
+          "papers/combined/derivative.tex",
+          "papers/combined/discussion.tex",
+          "papers/combined/examples.tex",
+          "papers/combined/graph-curvature.tex",
+          "papers/combined/introduction.tex",
+          "papers/combined/lorentz-lagrangians.tex",
+          "papers/combined/minimal-structure.tex",
+          "papers/combined/null-algebra.tex",
+          "papers/combined/null-families.tex",
+          "papers/combined/variational-families.tex",
+          "papers/endpoint-obstructions.tex",
+          "references/READING_MAP.md",
+          "references/combined.bib",
+          "references/manifest.json",
+          "references/references.bib"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "source",
+        "evidence": []
+      },
+      "L03": {
+        "state": "pending",
+        "dependencies": null,
+        "dependency_scope": "unmapped",
+        "input_files": [
+          "papers/endpoint-obstructions.tex",
+          "references/references.bib",
+          "references/READING_MAP.md",
+          "references/manifest.json"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "source",
+        "evidence": []
+      },
+      "EO06": {
+        "state": "pending",
+        "dependencies": null,
+        "dependency_scope": "unmapped",
+        "input_files": [
+          "papers/combined/affine-variational.tex",
+          "papers/combined/conformal-converse.tex",
+          "papers/combined/conformal-statements.tex",
+          "papers/combined/conformal-weak.tex",
+          "papers/combined/covariant.tex",
+          "papers/combined/discussion.tex",
+          "papers/combined/examples.tex",
+          "papers/combined/graph-curvature.tex",
+          "papers/combined/introduction.tex",
+          "papers/combined/lorentz-lagrangians.tex",
+          "papers/combined/minimal-structure.tex",
+          "papers/combined/null-algebra.tex",
+          "papers/combined/null-families.tex",
+          "papers/combined/variational-families.tex",
+          "papers/endpoint-obstructions.tex",
+          "references/READING_MAP.md",
+          "references/combined.bib",
+          "references/manifest.json",
+          "references/references.bib"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "target",
+        "evidence": []
+      },
+      "CP03": {
+        "state": "pending",
+        "dependencies": null,
+        "dependency_scope": "unmapped",
+        "input_files": [
+          "papers/combined/affine-variational.tex",
+          "papers/combined/conformal-converse.tex",
+          "papers/combined/conformal-statements.tex",
+          "papers/combined/conformal-weak.tex",
+          "papers/combined/covariant.tex",
+          "papers/combined/derivative.tex",
+          "papers/combined/discussion.tex",
+          "papers/combined/graph-curvature.tex",
+          "papers/combined/introduction.tex",
+          "papers/combined/lorentz-lagrangians.tex",
+          "papers/combined/minimal-structure.tex",
+          "papers/combined/null-algebra.tex",
+          "papers/combined/null-families.tex",
+          "papers/combined/variational-families.tex",
+          "papers/endpoint-obstructions.tex",
+          "references/READING_MAP.md",
+          "references/combined.bib",
+          "references/manifest.json",
+          "references/references.bib"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "source",
+        "evidence": []
+      },
+      "NF12": {
+        "state": "pending",
+        "dependencies": null,
+        "dependency_scope": "unmapped",
+        "input_files": [
+          "papers/combined/affine-variational.tex",
+          "papers/combined/conformal-converse.tex",
+          "papers/combined/conformal-statements.tex",
+          "papers/combined/conformal-weak.tex",
+          "papers/combined/covariant.tex",
+          "papers/combined/derivative.tex",
+          "papers/combined/discussion.tex",
+          "papers/combined/examples.tex",
+          "papers/combined/graph-curvature.tex",
+          "papers/combined/introduction.tex",
+          "papers/combined/lorentz-lagrangians.tex",
+          "papers/combined/minimal-structure.tex",
+          "papers/combined/null-families.tex",
+          "papers/combined/variational-families.tex",
+          "papers/endpoint-obstructions.tex",
+          "references/READING_MAP.md",
+          "references/combined.bib",
+          "references/manifest.json",
+          "references/references.bib"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "source",
+        "evidence": []
+      },
+      "L04": {
+        "state": "pending",
+        "dependencies": [
+          "EO02"
+        ],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/endpoint-obstructions.tex",
+          "papers/combined/covariant.tex",
+          "references/combined.bib",
+          "references/READING_MAP.md",
+          "references/manifest.json"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "source",
+        "evidence": []
+      }
+    }
+  },
+  "incoming_review": {
+    "file": "docs/endpoint-review.pdf",
+    "sha256": "0b18225a2d0269d4dd7c1c0758efdd6929202c136efd6ea365887401b927f5af",
+    "intake": "notes/review-intake.md",
+    "standing": "Prior feedback on the dated draft. Independence unknown. Author repair of EO05 at C2 awaits a correction check. No formal passes."
+  }
+}

@@ -1,0 +1,159 @@
+\section{Algebra of the nonlinear null condition}
+\label{app:null-algebra}
+
+The examples of \cref{d:sec:exception} suggest two questions. How does
+the cubic depend on the choice of scalar representative? When can
+we choose a representative whose cubic vanishes even off the cone?
+
+\subsection{Scalar representatives and divisibility}
+The condition in \eqref{eq:intro-null} is unchanged if $q(p)$ is
+multiplied by a smooth positive function of $p$. Indeed, for
+$\widetilde q=cq$,
+\begin{equation}
+ \widetilde{\mathcal N}(p,\xi)
+   =c(p)\mathcal N(p,\xi)
+      +(\partial_pc(p)\cdot\xi)\,q(p)(\xi,\xi).
+ \label{eq:conformal-null}
+\end{equation}
+The homogeneous reduced equations themselves are equivalent.
+In particular $q(p)=c(p)Q$, with $Q$ a constant Lorentz matrix,
+is a fixed-cone, linear example after division by $c$.
+
+\input{papers/combined/null-algebra}
+
+\subsection{Lorentz-invariant rank-one symbols}
+\label{app:rank-one}
+
+In the next proposition all raised indices use $m$.
+\begin{proposition}[Rank-one ansatz]
+\label{prop:rank-one}
+Let
+\begin{equation}
+ q^{\alpha\beta}(p)=A(s)m^{\alpha\beta}
+                     +B(s)p^\alpha p^\beta,\qquad
+ s=m^{\alpha\beta}p_\alpha p_\beta,\quad A(s)>0,
+ \label{eq:rank-one}
+\end{equation}
+on a gradient ball about zero, with smooth $A,B$ and Lorentzian $q$.
+The all-state nonlinear null condition holds if and only if, on the
+attained interval of $s$,
+\begin{equation}
+ \frac{B(s)}{A(s)}=-\frac{\kappa}{1+\kappa s}
+ \label{eq:rank-solution}
+\end{equation}
+for a constant $\kappa\in\R$. The denominator is positive on the
+component containing zero.
+\end{proposition}
+
+\begin{proof}
+Divide by $A$ and set $f=B/A$, $Q=m^{-1}+f(s)p^\sharp\otimes p^\sharp$.
+For $k=p^\alpha\xi_\alpha$ and
+$r=m^{\alpha\beta}\xi_\alpha\xi_\beta$, direct differentiation gives
+\begin{equation}
+ D_pQ[\xi](\xi,\xi)
+  =2k(fr+f'k^2)
+  =2fk\,Q(\xi,\xi)+2(f'-f^2)k^3 .
+ \label{eq:rank-cubic}
+\end{equation}
+For each nonzero $p$, there is a $Q(p)$-null covector with
+$p^\alpha\xi_\alpha\ne0$: otherwise the entire null cone would lie
+in one hyperplane, which is impossible for a nondegenerate Lorentz
+form. The null condition therefore implies $f'=f^2$ at every
+attained $s$ represented by nonzero $p$, and at the remaining value
+by continuity. Solving this ordinary differential equation with
+$f(0)=-\kappa$ gives \eqref{eq:rank-solution}. Conversely,
+\eqref{eq:rank-cubic} then vanishes on the null cone. Smoothness and
+the value $1$ of the denominator at zero give the stated sign.
+\end{proof}
+
+Direct multiplication gives $(m+\kappa p\otimes p)^{-1}
+=m^{-1}-\kappa(1+\kappa s)^{-1}p^\sharp\otimes p^\sharp$
+and the symbol is $A$ times this inverse. After division by $A$,
+$\kappa=0$ gives the linear wave equation. For $\kappa>0$ the rescaling
+$\psi=\sqrt\kappa\,\phi$ gives the timelike minimal-graph equation.
+For $\kappa<0$ the algebra still gives nullity near zero. We draw
+no conclusion about well-posedness in this case.
+This proposition does not classify arbitrary maps $p\mapsto q(p)$.
+
+\input{papers/combined/lorentz-lagrangians}
+
+\section{Graph metrics and variational structure}
+\label{app:variational}
+
+\subsection{Inverse metrics of graphs}
+
+Replace the ambient form of the minimal graph by a constant symmetric
+form with mixed entries. We compute the cubic for the inverse graph
+metric and then construct a Hessian representative near an admissible
+origin. The ambient form may be degenerate.
+
+\begin{proposition}[A family of inverse metrics]
+\label{prop:graph-family}
+Let $G$ be a constant Lorentz matrix, $a$ a constant covector, and
+$\kappa\in\R$. On any open state set where
+\begin{equation}
+ h_{\alpha\beta}(p)=G_{\alpha\beta}
+       +a_\alpha p_\beta+p_\alpha a_\beta+\kappa p_\alpha p_\beta
+ \label{eq:graph-family}
+\end{equation}
+is Lorentzian and $q^{00}<0$, with $q=h^{-1}$, the all-state nonlinear
+null condition holds. More precisely,
+\begin{equation}
+ \mathcal N(p,\xi)
+   =-2q(p)(a+\kappa p,\xi)\,q(p)(\xi,\xi).
+ \label{eq:graph-factor}
+\end{equation}
+Positive scalar multiples satisfy the same on-cone null condition.
+\end{proposition}
+
+\begin{proof}
+In the state direction $\xi$,
+\[
+ D_ph(p)[\xi]=(a+\kappa p)\otimes\xi+
+                                  \xi\otimes(a+\kappa p).
+\]
+Differentiating the inverse gives $D_pq[\xi]=-q(D_ph[\xi])q$.
+Contracting with $\xi$ twice yields \eqref{eq:graph-factor}.
+For $\widetilde q=\lambda(p)q$, $\lambda>0$, the quotient multiplying
+$\widetilde q(\xi,\xi)$ is
+$-2q(a+\kappa p,\xi)+D_\xi\log\lambda$ by
+\eqref{eq:conformal-null}. The precise factor in
+\eqref{eq:graph-factor} belongs to $h^{-1}$.
+\end{proof}
+
+For $G=m$, $a=0$ we recover the inverse in \cref{prop:rank-one},
+including \eqref{d:eq:minimal} at $\kappa=1$. The field rescaling
+there for $\kappa>0$ preserves the Sobolev index and coordinates.
+In general \eqref{eq:graph-family} is the pullback of the block matrix
+with entries $G,a,a^T,\kappa$ by $x\mapsto(x,\phi(x))$.
+Its ambient signature need not be Lorentzian. This representation
+alone gives no transfer of a minimal-surface existence theorem.
+
+\input{papers/combined/variational-families}
+
+\paragraph{Relations among the examples.}
+The same reduced equation can occur in several rows. Conditions on
+a particular representative, such as vanishing of the cubic off the
+cone, need to be checked again after scalar multiplication.
+\begin{center}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.22\textwidth}
+ >{\raggedright\arraybackslash}p{0.34\textwidth}
+ >{\raggedright\arraybackslash}p{0.36\textwidth}@{}}
+\toprule
+Construction & Structure & Relation to other families\\
+\midrule
+$c(p)Q_0$ with $c>0$ & Fixed cone, linear after division & Baseline conformal class\\
+\addlinespace
+Exterior-product polynomials & Identically zero cubic & Includes the affine example and polynomial graph representatives\\
+\addlinespace
+Affine example \eqref{eq:affine-null-example} & Changing cones, no variational scalar multiplier & Nonvariational polynomial example\\
+\addlinespace
+Graph inverse metrics & Gauss identity and a local variational representative & Square-root and rational ($\delta=0$) branches\\
+\addlinespace
+Square-root quadratics & Variational flux and full divergence-form linearization & Graph near an admissible origin, including Chaplygin\\
+\addlinespace
+Timelike minimal graphs & Trace-free second fundamental form and fixed-graph theory & Lorentz-invariant case of \eqref{eq:graph-family}\\
+\bottomrule
+\end{tabular}
+\end{center}

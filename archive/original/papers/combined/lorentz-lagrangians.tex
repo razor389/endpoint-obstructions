@@ -1,0 +1,46 @@
+The rank-one calculation also describes the regular Lorentz-invariant
+Lagrangian subcase. For $\mathscr L(p)=\ell(s)$ with
+$s=m^{-1}(p,p)$, its Hessian is
+\[
+ q_{\mathscr L}^{\alpha\beta}
+ =2\ell'(s)m^{\alpha\beta}+4\ell''(s)p^\alpha p^\beta.
+\]
+Assume the admissible nondegenerate branch near zero, with
+$\ell'(0)>0$.
+
+\begin{corollary}[Regular Lorentz-invariant Lagrangians]
+\label{cor:lorentz-lagrangian}
+Within this ansatz the all-state null condition is equivalent to
+\begin{equation}
+ \ell'\ell'''=3(\ell'')^2.
+ \label{eq:lorentz-lagrangian-ode}
+\end{equation}
+Its solutions on the attained interval are $\ell(s)=\ell_0+a_0s$
+or
+\begin{equation}
+ \ell(s)=\ell_0+\frac{2a_0}{\kappa}
+                  \bigl(\sqrt{1+\kappa s}-1\bigr),
+ \qquad a_0>0,\quad\kappa\ne0,
+ \label{eq:lorentz-lagrangian-solution}
+\end{equation}
+on the admissible component where $1+\kappa s>0$.
+\end{corollary}
+
+\begin{proof}
+The ratio in \cref{prop:rank-one} is $f=2\ell''/\ell'$.
+Its equation $f'=f^2$ is exactly \eqref{eq:lorentz-lagrangian-ode}.
+Thus $\ell'=a_0(1+\kappa s)^{-1/2}$, whose integral gives the
+displayed families, with the affine limit at $\kappa=0$.
+\end{proof}
+
+The canonical and square-root alternatives also occur in the
+planar-simple-wave analysis of Mukohyama--Namba--Watanabe
+\cite[Section III, (26)--(29); Appendix A]{MukohyamaNambaWatanabe2016}.
+Their criterion concerns that restricted wave class. The corollary
+above is an algebraic calculation in our convention for $s$, not a
+multidimensional regularity theorem attributed to that source.
+The expression $\sqrt{|s|}$ is excluded: where smooth, it is homogeneous
+of degree one in $p$, so its Hessian annihilates $p$; it is also not
+smooth at zero. Neither this corollary nor \cref{prop:rank-one}
+classifies arbitrary gradient-only Lagrangians or arbitrary null families.
+

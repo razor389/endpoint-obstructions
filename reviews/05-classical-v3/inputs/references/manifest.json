@@ -1,0 +1,403 @@
+{
+  "checked_date": "2026-09-29",
+  "scope": "Historical inspection records for the ten works cited at extraction. The local Lindblad scan remains in the source project. Fresh verification is pending.",
+  "derivative_extension_review": {
+    "checked": "2026-09-30",
+    "scope": "Targeted primary statements for the separate derivative-dependent extension; earlier reference entries and bibliography remain unchanged.",
+    "comparison_localization_followup": {
+      "checked": "2026-09-30",
+      "reference_key": "LuYao2022",
+      "version": "arXiv:2211.15567v1",
+      "url": "https://arxiv.org/pdf/2211.15567v1",
+      "locations": "Theorem 26(ii), Lemma 27(i), printed p. 15, and bounded-domain construction (37), p. 16.",
+      "use": "Primary text reopened to check simultaneous W^{3,2}, W^{2,2}, C^k bounds and compact support in a fixed neighborhood. Direction-uniform constants in our construction follow by translating a fixed operator. No full source-proof audit or source PDF download."
+    },
+    "sources": [
+      {
+        "reference_key": "Lindblad1998",
+        "version": "Published MRL 5 (1998), 605-622; user-supplied scan",
+        "locations": "Definition 1.1 and Theorem 1.2, p. 606, visually re-read; k=3, ell=1 is the derivative-dependent proper-solution counterexample. Opposite flat wave sign is recorded.",
+        "use": "Solution-class context and existing model counterexample; no general coefficient theorem imported."
+      },
+      {
+        "reference_key": "LuYao2022",
+        "version": "arXiv:2211.15567v1",
+        "url": "https://arxiv.org/pdf/2211.15567v1",
+        "locations": "Theorem 26(ii), Lemma 27(i), printed p. 15; bounded-domain construction (37), p. 16.",
+        "use": "Rechecked universal compact extension at W^{3,2}, W^{2,2}, and C^k; full source proof not audited."
+      },
+      {
+        "reference_key": "AiIfrimTataru2021",
+        "version": "arXiv:2110.15296v2, 4 November 2021",
+        "url": "https://arxiv.org/html/2110.15296v2",
+        "locations": "Definition 1.2/(1.18); Theorem 1.3/(1.20); metric formulas (1.4)-(1.6), targeted Section 3 identities.",
+        "use": "All-state nonlinear null definition, minimal graph coefficients, and fixed-graph LWP for s>11/4 in dimension three; proof estimates not imported."
+      },
+      {
+        "title": "Nonlinear Wave Equations",
+        "author": "Daniel Tataru",
+        "version": "arXiv:math/0304397v1, 24 April 2003",
+        "url": "https://arxiv.org/pdf/math/0304397",
+        "locations": "Definition 11, printed p. 218 (PDF index 9).",
+        "use": "Original nonlinear null condition; linked directly in the extension, not added to the unchanged bibliography. No modern sufficiency theorem inferred from Conjecture 12."
+      }
+    ]
+  },
+  "references": [
+    {
+      "key": "KRS2014",
+      "title": "The Bounded {$L^2$} Curvature Conjecture",
+      "authors": "Klainerman, Sergiu and Rodnianski, Igor and Szeftel, Jeremie",
+      "year": "2014",
+      "arxiv": "1204.1767",
+      "url": "https://arxiv.org/abs/1204.1767",
+      "pdf_url": "https://arxiv.org/pdf/1204.1767",
+      "checked": "2026-09-29",
+      "verification": "targeted_full_text",
+      "priority": 1,
+      "notes": "Use v3 (2014). Sections 5.3 and 9.1; inspect vacuum and gauge assumptions at every transfer."
+    },
+    {
+      "key": "Speck2014",
+      "title": "Shock Formation in Small-Data Solutions to {$3D$} Quasilinear Wave Equations",
+      "authors": "Speck, Jared",
+      "year": "2014",
+      "arxiv": "1407.6320",
+      "url": "https://arxiv.org/abs/1407.6320",
+      "pdf_url": "https://arxiv.org/pdf/1407.6320",
+      "checked": "2026-09-29",
+      "verification": "targeted_full_text",
+      "priority": 0,
+      "notes": "Introduction and covariant scalar class: reference-state null condition; do not extend to arbitrary added N without checking.",
+      "version_checked": "arXiv:1407.6320v1; margin 23 July 2014; title page 24 July 2014",
+      "first_session_notes": "First-session Section 1.4: (1.4.1a)-(1.4.1c), (1.4.4), Remark 1.4.2. Reference-state covariant null condition including semilinear terms; no extension to arbitrary N.",
+      "construction_review_locations": "Section 1.4, Remarks 1.4.1-1.4.2, printed pp. 8-10 (PDF indices 15-17); introductory high-regularity discussion, p. 2 (index 9); Definition 11.2.1/(11.2.1), p. 127 (index 134), checked separately as shock norms. Supports L02; our model applicability calculation is in notes/01-construction-audit.md.",
+      "notation_check_locations": "Same v1, targeted primary PDF text: (1.2.4), p. 5, unit lapse; Definition 1.3.1/(1.3.3), p. 8, metric derivative; (2.1.1), p. 44, initial data; Definitions 2.2.4-2.2.6, pp. 45-46, induced geometry; Definitions 2.3.1-2.3.4 and Lemmas 2.3.1-2.3.2, (2.3.1)-(2.3.13), pp. 46-48, null and transversal fields; Definition 2.8.1/(2.8.1), p. 54, G_LL; Lemma 2.17.1/(2.17.1), pp. 60-61, auxiliary map. Text extraction inspected; requested source screenshots failed. The notation edition was discarded at the user's request (D019); these source observations are retained. General-lapse formulas checked during the experiment were local derivations, not claims of the book. No PDF downloaded."
+    },
+    {
+      "key": "AiIfrimTataru2021",
+      "title": "The time-like minimal surface equation in {Minkowski} space: low regularity solutions",
+      "authors": "Ai, Albert and Ifrim, Mihaela and Tataru, Daniel",
+      "year": "2021",
+      "arxiv": "2110.15296",
+      "url": "https://arxiv.org/abs/2110.15296",
+      "pdf_url": "https://arxiv.org/pdf/2110.15296",
+      "checked": "2026-09-29",
+      "verification": "abstract_metadata",
+      "priority": 3,
+      "notes": "Different derivative-dependent metric class; energy structure context only."
+    },
+    {
+      "key": "MoschidisRodnianski2025",
+      "title": "On well-posedness for the timelike minimal surface equation",
+      "authors": "Moschidis, Georgios and Rodnianski, Igor",
+      "year": "2025",
+      "arxiv": "2504.01244",
+      "url": "https://arxiv.org/abs/2504.01244",
+      "pdf_url": "https://arxiv.org/pdf/2504.01244",
+      "checked": "2026-09-29",
+      "verification": "abstract_metadata",
+      "priority": 3,
+      "notes": "Different geometric parametrization; not a fixed graph-gauge or g(phi) transfer."
+    },
+    {
+      "key": "Lindblad1998",
+      "title": "Counterexamples to local existence for quasilinear wave equations",
+      "authors": "Hans Lindblad",
+      "year": "1998",
+      "url": null,
+      "pdf_url": "https://intlpress.com/api/bgcloud-front/resource/pdf/volume/1806606978543677441-1806606978543677441-ba1fabe086d6a6a52111a96453d7a87e.pdf",
+      "verification": "targeted_full_text",
+      "checked": "2026-09-29",
+      "priority": 0,
+      "notes": "User supplied published 18-page PDF. Visually read pp. 605-612 and 618-622: Definition 1.1, Theorem 1.2/(1.7), Definition 1.6, Lemma 1.7 and proof, Theorem 1.8, Proposition 2.1/(2.9), and (2.16). No automatic theorem transfer to the covariant model; intermediate pp. 613-617 not audited.",
+      "first_session_notes": "Historical: publisher PDF opening failed; this entry was bibliography-only before the user supplied the local copy.",
+      "local_user_file": "../geometric-wave-endpoint/lindblad_quasilinear_counterexamples.pdf",
+      "local_sha256": "bff0df14613dc11515bf9e5bad777c22ba7fe918e0cd7444493cbd74571d0516",
+      "version": "Published MRL 5 (1998), 605-622; received August 31, 1998; 18 pages",
+      "followup_claims": [
+        "L01",
+        "M04",
+        "M05",
+        "M06",
+        "M11",
+        "M12"
+      ],
+      "proper_obstruction_review": "User-supplied published scan re-read visually at pp. 606, 608, and 618-621: Definition 1.1, Lemma 1.7, Theorem 1.8, Appendix I including (3.6)-(3.8) and quasilinear comparison. PA in notes/01-proper-obstruction.md is explicitly defined in inhomogeneous endpoint norms; the general covariant comparison proof is supplied independently. Lindblad's infinite-at-positive-time norm conclusion is not identified with our divergence as t tends to zero."
+    },
+    {
+      "key": "LuYao2022",
+      "title": "On Seeley-type Universal Extension Operators for Upper Half Space",
+      "authors": "Haowen Lu and Liding Yao",
+      "year": "2022",
+      "arxiv": "2211.15567v1",
+      "url": "https://arxiv.org/abs/2211.15567v1",
+      "pdf_url": "https://arxiv.org/pdf/2211.15567v1",
+      "version_checked": "arXiv:2211.15567v1; 28 November 2022; 17 pages",
+      "checked": "2026-09-29",
+      "verification": "targeted_full_text",
+      "priority": 0,
+      "notes": "L03 and the standalone obstruction manuscript: Theorem 26(ii), Lemma 27(i), printed p. 15, and construction (37), p. 16; Theorem 1(ii), p. 1. Statements and bounded-domain reduction checked previously; full half-space proof not independently audited. No new source retrieval."
+    }
+  ],
+  "construction_review_sources": [
+    {
+      "id": "LuYao2022_extension",
+      "title": "On Seeley-type Universal Extension Operators for Upper Half Space",
+      "authors": "Haowen Lu and Liding Yao",
+      "version_checked": "arXiv:2211.15567v1; 28 November 2022; 17 pages",
+      "url": "https://arxiv.org/abs/2211.15567v1",
+      "pdf_url": "https://arxiv.org/pdf/2211.15567v1",
+      "checked": "2026-09-29",
+      "verification": "targeted_full_text",
+      "locations": "Theorem 1(ii), printed p. 1; Theorem 26(ii) and Lemma 27(i), p. 15; bounded-domain construction (37), p. 16.",
+      "use": "L03: simultaneous compactly supported Sobolev/smooth extension. Full half-space proof not audited. Now cited in the standalone manuscript under bibliography key LuYao2022; no PDF downloaded."
+    }
+  ],
+  "combined_references": [
+    {
+      "key": "Tataru2003",
+      "title": "Nonlinear Wave Equations",
+      "authors": "Daniel Tataru",
+      "version": "arXiv:math/0304397v1; 24 April 2003",
+      "url": "https://arxiv.org/abs/math/0304397v1",
+      "pdf_url": "https://arxiv.org/pdf/math/0304397v1",
+      "verification": "targeted_full_text",
+      "checked": "2026-09-30",
+      "locations": "Definition 11 and Conjecture 12, printed p. 218 (PDF page 10).",
+      "use": "Historical all-state nonlinear null definition; Conjecture 12 is not a theorem."
+    },
+    {
+      "key": "FerapontovMoss2012",
+      "title": "Linearly degenerate PDEs and quadratic line complexes",
+      "authors": "E. V. Ferapontov and J. Moss",
+      "version": "arXiv:1204.2777v1; 12 April 2012",
+      "url": "https://arxiv.org/abs/1204.2777v1",
+      "pdf_url": "https://arxiv.org/pdf/1204.2777v1",
+      "locations": "Introduction, printed pp. 2-3, (3) and following dimension statement; Section 2.3, Theorem 1, printed p. 7.",
+      "use": "Structural line-complex context. Eleven-type classification is for three independent variables; no four-variable fixed-coordinate Sobolev theorem or exhaustive local classification claimed here.",
+      "checked": "2026-10-01",
+      "verification": "targeted_full_text"
+    },
+    {
+      "key": "MukohyamaNambaWatanabe2016",
+      "title": "Is the DBI scalar field as fragile as other k-essence fields?",
+      "authors": "Shinji Mukohyama, Ryo Namba and Yota Watanabe",
+      "version": "arXiv:1605.06418v2",
+      "url": "https://arxiv.org/abs/1605.06418v2",
+      "pdf_url": "https://arxiv.org/pdf/1605.06418v2",
+      "locations": "Section III, (26)-(29), printed pp. 6-7; Appendix A, (A1) and surrounding equivalence, printed p. 10.",
+      "use": "Planar-simple-wave/complete-exceptionality context only. The Lorentz-invariant Lagrangian ODE is derived locally with our s convention. No multidimensional regularity theorem attributed.",
+      "checked": "2026-10-01",
+      "verification": "targeted_full_text"
+    },
+    {
+      "key": "JackiwPolychronakos1999",
+      "title": "Fluid Dynamical Profiles and Constants of Motion from d-Branes",
+      "authors": "R. Jackiw and A. P. Polychronakos",
+      "version": "arXiv:hep-th/9902024v1; 2 February 1999 (header of the unversioned PDF inspected)",
+      "url": "https://arxiv.org/abs/hep-th/9902024v1",
+      "pdf_url": "https://arxiv.org/pdf/hep-th/9902024",
+      "locations": "Section III, (3.5)-(3.9), p. 9; (3.16)-(3.17), p. 10; (3.36)-(3.37), pp. 13-14; Section IV, pp. 15-16, including (4.4)-(4.5).",
+      "use": "Chaplygin, scalar Born-Infeld and Nambu-Goto context. Our normalized flux, pressure law and graph identification are independent calculations; no fixed-coordinate Cauchy theorem transferred.",
+      "checked": "2026-10-01",
+      "verification": "targeted_full_text"
+    },
+    {
+      "key": "Granowski2018",
+      "authors": "Ross Granowski",
+      "title": "Asymptotically Stable Ill-Posedness of Geometric Quasilinear Wave Equations",
+      "version": "Princeton PhD dissertation, June 2018",
+      "url": "https://theses-dissertations.princeton.edu/items/05ca5f47-c542-4499-88c2-6db43d55028e",
+      "checked": "2026-12-27",
+      "verification": "targeted_full_text",
+      "locations": "pp. 7–9, Thm 0.1.1 and §0.2.1, pp. 19–24, Thm 0.3.1 and (0.3.0.24)–(0.3.0.28), (0.3.0.35)–(0.3.0.38), pp. 26, 29, 33–34, Thm 0.4.1, Cor. 0.4.0.1, (0.5.0.1)–(0.5.0.4), Cor. 0.5.0.1, §0.7.1 pp. 39–40",
+      "use": "Prior scalar planar and smooth truncation statements and a gradient sketch at a normalized reference state. Cite the statements. The bound used at (0.3.0.26) alone is insufficient for (0.3.0.27). No PA implication or perturbative theorem imported."
+    }
+  ],
+  "combined_paper_review": {
+    "checked": "2026-09-30",
+    "scope": "Primary statements supporting the combined paper; no source PDF downloaded.",
+    "sources": [
+      {
+        "reference_key": "Lindblad1998",
+        "version": "Published MRL 5 (1998), 605-622, user-supplied scan",
+        "locations": "Definition 1.1 and Theorem 1.2/(1.7), p. 606, visually re-read; prior review of Lemma 1.7/Theorem 1.8, p. 608, and comparison proof pp. 618-621 retained.",
+        "use": "k=2,ell=0 and k=3,ell=1 supply the pre-existing model endpoint obstructions. General coefficient/background extension is distinguished from a new threshold or mechanism."
+      },
+      {
+        "reference_key": "AiIfrimTataru2021",
+        "version": "arXiv:2110.15296v2; 4 November 2021",
+        "url": "https://arxiv.org/html/2110.15296v2",
+        "locations": "Definition 1.2/(1.18); Theorem 1.3/(1.20); Theorem 1.4; timelike condition (1.12).",
+        "use": "Fixed graph, spatial n=3, s>11/4, with smooth-limit uniqueness. No threshold equality claimed."
+      },
+      {
+        "reference_key": "MoschidisRodnianski2025",
+        "version": "arXiv:2504.01244v1; 1 April 2025",
+        "url": "https://arxiv.org/pdf/2504.01244v1",
+        "locations": "Theorem 1.1 printed p. 5; Theorems 3.2/3.3 printed pp. 17-18; remark after Theorem 3.3.",
+        "use": "Geometric small near-flat parametrized data on T3 at s>8/3; uniqueness modulo reparametrization in the stated auxiliary class. Authors' remark discusses small asymptotically flat R3 extension. No fixed-graph regularity transfer asserted."
+      },
+      {
+        "reference_key": "KRS2014",
+        "version": "arXiv:1204.1767v3; 10 October 2014",
+        "url": "https://arxiv.org/pdf/1204.1767v3",
+        "locations": "Section 2, Steps B-C, printed pp. 13-15, (2.19)-(2.22), C1-C4.",
+        "use": "Methodological separation of geometry, parametrix/error, and multilinear estimates; no vacuum theorem imported for scalar metrics."
+      }
+    ]
+  },
+  "import_integration_review": {
+    "checked": "2026-10-01",
+    "scope": "Three user-imported handoffs checked and integrated; targeted primary-text inspection, no source PDF downloaded.",
+    "sources": [
+      {
+        "key": "FerapontovMoss2012",
+        "title": "Linearly degenerate PDEs and quadratic line complexes",
+        "authors": "E. V. Ferapontov and J. Moss",
+        "version": "arXiv:1204.2777v1; 12 April 2012",
+        "url": "https://arxiv.org/abs/1204.2777v1",
+        "pdf_url": "https://arxiv.org/pdf/1204.2777v1",
+        "locations": "Introduction, printed pp. 2-3, (3) and following dimension statement; Section 2.3, Theorem 1, printed p. 7.",
+        "use": "Structural line-complex context. Eleven-type classification is for three independent variables; no four-variable fixed-coordinate Sobolev theorem or exhaustive local classification claimed here.",
+        "checked": "2026-10-01",
+        "verification": "targeted_full_text"
+      },
+      {
+        "key": "MukohyamaNambaWatanabe2016",
+        "title": "Is the DBI scalar field as fragile as other k-essence fields?",
+        "authors": "Shinji Mukohyama, Ryo Namba and Yota Watanabe",
+        "version": "arXiv:1605.06418v2",
+        "url": "https://arxiv.org/abs/1605.06418v2",
+        "pdf_url": "https://arxiv.org/pdf/1605.06418v2",
+        "locations": "Section III, (26)-(29), printed pp. 6-7; Appendix A, (A1) and surrounding equivalence, printed p. 10.",
+        "use": "Planar-simple-wave/complete-exceptionality context only. The Lorentz-invariant Lagrangian ODE is derived locally with our s convention. No multidimensional regularity theorem attributed.",
+        "checked": "2026-10-01",
+        "verification": "targeted_full_text"
+      },
+      {
+        "key": "JackiwPolychronakos1999",
+        "title": "Fluid Dynamical Profiles and Constants of Motion from d-Branes",
+        "authors": "R. Jackiw and A. P. Polychronakos",
+        "version": "arXiv:hep-th/9902024v1; 2 February 1999 (header of the unversioned PDF inspected)",
+        "url": "https://arxiv.org/abs/hep-th/9902024v1",
+        "pdf_url": "https://arxiv.org/pdf/hep-th/9902024",
+        "locations": "Section III, (3.5)-(3.9), p. 9; (3.16)-(3.17), p. 10; (3.36)-(3.37), pp. 13-14; Section IV, pp. 15-16, including (4.4)-(4.5).",
+        "use": "Chaplygin, scalar Born-Infeld and Nambu-Goto context. Our normalized flux, pressure law and graph identification are independent calculations; no fixed-coordinate Cauchy theorem transferred.",
+        "checked": "2026-10-01",
+        "verification": "targeted_full_text"
+      },
+      {
+        "reference_key": "KRS2014",
+        "version": "arXiv:1204.1767v3; 10 October 2014",
+        "url": "https://arxiv.org/pdf/1204.1767v3",
+        "locations": "Section 5.2, Definition 5.3, (5.1)-(5.2), printed p. 36; Section 5.3, (5.3)-(5.4), printed p. 37.",
+        "use": "R dot L flux and weak null geometry; their normalization g(L,T)=-1 corresponds to our L/n when Lt=1. The H3/4 characteristic product is our conditional proposition, not supplied by KRS or scalar slice regularity."
+      },
+      {
+        "reference_key": "AiIfrimTataru2021",
+        "version": "arXiv:2110.15296v2",
+        "url": "https://arxiv.org/html/2110.15296v2",
+        "locations": "Prior targeted inspection retained: Definition 1.2/(1.18), Theorem 1.3/(1.20), Section 3.1, (3.1), (3.8)-(3.13).",
+        "use": "Strict fixed-graph s>11/4 context retained. Their notation for a rescaled inverse metric is not identified with our densitized-linearization metric without its determinant factor."
+      }
+    ]
+  },
+  "audits": [
+    {
+      "checked": "2026-12-27",
+      "scope": "Author check of specified passages in the supplied scan and indexed primary texts. Full proof audits and priority remain open. Historical records above refer to earlier drafts.",
+      "sources": [
+        {
+          "key": "Lindblad1998",
+          "labels": "L01, sec:introduction, c:def:pa, d:def:pa, c:sec:comparison",
+          "edition": "Published MRL 5 (1998), 605–622",
+          "locations": "pp. 605–608, 610–612 and 618–621, (1.3)–(1.7), Definition 1.1, Theorem 1.2, Lemma 1.7, Theorem 1.8, Proposition 2.1, (2.9), (2.16), Appendix I",
+          "use": "Both model obstructions, mollified data, smooth comparison and stronger positive-time singularity. Use the printed sign and homogeneous norms. The weak-limit wording does not specify our precise shorter-slab topology.",
+          "disposition": "supported within the stated scope"
+        },
+        {
+          "key": "Granowski2018",
+          "labels": "L04, sec:introduction, c:par:speed-error",
+          "edition": "Princeton PhD dissertation, June 2018",
+          "locations": "pp. 7–9, Thm 0.1.1 and §0.2.1, pp. 19–24, Thm 0.3.1 and (0.3.0.24)–(0.3.0.28), (0.3.0.35)–(0.3.0.38), pp. 26, 29, 33–34, Thm 0.4.1, Cor. 0.4.0.1, (0.5.0.1)–(0.5.0.4), Cor. 0.5.0.1, §0.7.1 pp. 39–40",
+          "use": "Prior scalar planar and smooth truncation statements and a gradient sketch at a normalized reference state. Cite the statements. The bound used at (0.3.0.26) alone is insufficient for (0.3.0.27). No PA implication or perturbative theorem imported.",
+          "disposition": "supported within the stated scope"
+        },
+        {
+          "key": "LuYao2022",
+          "labels": "L03, EO06, c:eq:extension, d:eq:extension",
+          "edition": "arXiv:2211.15567v1",
+          "locations": "Thm 26(ii) and Lemma 27(i) p. 15, (37) p. 16",
+          "use": "A single operator for a smooth bounded domain, support compact in a prescribed bounded open neighborhood, simultaneous W^{k,2} and C^k bounds. Use orders 1–3 and every smooth order. Zero extension, fixed cutoffs and translating one ball operator are local steps.",
+          "disposition": "supported within the stated scope"
+        },
+        {
+          "key": "Speck2014",
+          "labels": "L02, c:eq:referencenull",
+          "edition": "arXiv:1407.6320v1",
+          "locations": "p. 2 and §1.4 pp. 8–10, (1.4.1a–c), (1.4.4), Remarks 1.4.1–2",
+          "use": "Reference-state contraction in the normalized scalar setting. The high-regularity smallness hypotheses do not follow from the endpoint norm.",
+          "disposition": "supported within the stated scope"
+        },
+        {
+          "key": "Tataru2003",
+          "labels": "sec:introduction, d:eq:cubic",
+          "edition": "arXiv:math/0304397v1",
+          "locations": "Definition 11 and Conjecture 12",
+          "use": "Actual-cone nonlinear null condition. No sufficiency theorem used.",
+          "disposition": "supported within the stated scope"
+        },
+        {
+          "key": "AiIfrimTataru2021",
+          "labels": "CP03, d:eq:cubic, sec:positive-results",
+          "edition": "arXiv:2110.15296v2",
+          "locations": "(1.11)–(1.12), Definition 1.2 (1.18), Thm 1.3 (1.20)",
+          "use": "Timelike fixed graph, three spatial dimensions, strict s>11/4, uniqueness as smooth limits.",
+          "disposition": "supported within the stated scope"
+        },
+        {
+          "key": "MoschidisRodnianski2025",
+          "labels": "CP03, sec:positive-results",
+          "edition": "arXiv:2504.01244v1",
+          "locations": "Thm 1.1 p. 5, Thms 3.2–3.3, (3.7)–(3.10) and following remark pp. 17–18",
+          "use": "Small near-flat parametrized data on T³ at s>8/3, local geometric uniqueness up to C¹ reparametrization under the matching frame and gauge assumptions. The small asymptotically flat R³ discussion is a remark.",
+          "disposition": "supported within the stated scope"
+        },
+        {
+          "key": "KRS2014",
+          "labels": "NF11, prop:minimal-conditional-flux, sec:outlook",
+          "edition": "arXiv:1204.1767v3",
+          "locations": "§2 Steps B and C, §§5.2–5.3, Definition 5.3, (5.1)–(5.5)",
+          "use": "Spatial curvature and R contracted with a null generator, controlled geometry and connection estimates. With Lt=1 use L/n to have g(L/n,T)=−1. Analogy only. No vacuum estimate or scalar trace inferred.",
+          "disposition": "supported within the stated scope"
+        },
+        {
+          "key": "FerapontovMoss2012",
+          "labels": "NF12, prop:wedge-null",
+          "edition": "arXiv:1204.2777v1",
+          "locations": "Introduction (3) and dimension discussion, §2.3 Thm 1, §3 Thm 2",
+          "use": "Quadratic line complex context. The eleven normal forms concern three independent variables. No four-variable classification deduced here.",
+          "disposition": "supported within the stated scope"
+        },
+        {
+          "key": "MukohyamaNambaWatanabe2016",
+          "labels": "NF12, cor:lorentz-lagrangian",
+          "edition": "arXiv:1605.06418v2",
+          "locations": "§III (26)–(29) and Appendix A",
+          "use": "Planar simple waves, complete exceptionality and the canonical and DBI alternatives. The invariant ODE here is a separate calculation.",
+          "disposition": "supported within the stated scope"
+        },
+        {
+          "key": "JackiwPolychronakos1999",
+          "labels": "NF12, eq:chaplygin-fluid",
+          "edition": "arXiv:hep-th/9902024v1",
+          "locations": "Printed §III (3.5)–(3.9), (3.16)–(3.17), (3.36)–(3.37), pp. 9–10 and 13–14, §IV pp. 15–16",
+          "use": "Chaplygin, Born–Infeld and Nambu–Goto context. Printed equation numbers differ from the HTML rendering. Flux and pressure normalization are derived here.",
+          "disposition": "supported within the stated scope"
+        }
+      ]
+    }
+  ]
+}

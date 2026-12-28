@@ -1,0 +1,32 @@
+{
+  "date": "2026-10-01",
+  "authorization": "User: continue with your recommendation, following the import review and three-paper plan.",
+  "historical_task11_baseline_verified": true,
+  "historical_combined_hashes": {
+    "papers/endpoint-obstructions.tex": "165ed6f66f9c4da9e24c05c785c368a722785da8e88dba2a0cf76bed4211530d",
+    "build/endpoint-obstructions.pdf": "cd06e4126b49148cf96458e1836fe7596d16376db4cb717bd07b69892de59207",
+    "references/combined.bib": "8b4f7c7bad24788245a8f095e2fbf823a22c4d9b9e79143637d3d89114823d34",
+    "papers/combined/covariant.tex": "2f405aaf7fc9ec63469633c0c5a80838fbddff8232db2a1bd5f4cb9bd2665a48",
+    "papers/combined/derivative.tex": "20fa0adea6e8c293b3813a1a13514f01ef04b1a28b0ea8cec37ee184a75f7e0f",
+    "papers/combined/discussion.tex": "e3273db7dfb54a10d842a6e692a0ee63e3b98f6b55bf3eaae662d1c646795a27",
+    "papers/combined/examples.tex": "0464411aecab55247f9609e2144aeeac22931ef1d8caafd89271b52906a704f1",
+    "papers/combined/introduction.tex": "0808f7624236aca4804a2f45153b047985f66f3ea651a06e9e775e99a69bd0c0",
+    "papers/combined/null-families.tex": "bed1e6d75d2f9b59c2fd7f655327088d13564f8f21e3abef6dfd0668a0d34128"
+  },
+  "preserved_this_task": {
+    "main.tex": "bc7c9fbd851a847757c0bcd3509ae1d1c9a22c63bfb27d6641db0cfcc80ac6cf",
+    "build/research-notes.pdf": "590a74ecdd0ad4ff3bf21eb8f7b7c90da889fd5503d2ddabeb8726c4f0ec88ac",
+    "conformal_converse_agent_handoff.md": "2c0e91339997a7b2f960f00174459f0c7c722eb9a3522ee0687b387bf3e2c3ce",
+    "inverse_metric_curvature_note.md": "1a077a3b7791ca14665901e571f48316beb341dcf06656364d22e272ece811ab",
+    "nonlinear_null_families_agent_handoff.md": "217e708e9f5e74549f398fa9d70bcaaa26e2480e3a401ef3811ca3c2fa540b79",
+    "tex/derivative/01_equations.tex": "1299c6161028f69af11e4f784d180f96d5d51a38a3e40fd5d72b3f473bf1b1bd",
+    "tex/derivative/02_curvature.tex": "61b416d595c1c9d180529aa7990e41e2a400655cda796b2e382ae43ed03f1a3a",
+    "tex/derivative/03_null_geometry.tex": "a56f2a3f6ed0a1131c135fef9fc081b6d2eb9a9df5da25ae6745aa7bab7d1b6e",
+    "tex/derivative/04_energy.tex": "7b00df5ec6f00bd7911572d9745dd3a802e23ad4986cda519fbd72a79529aff2",
+    "tex/derivative/05_null_gain.tex": "29bc9bb05c4ad3f951a7e4ca032ca84d1a8cf3e7f435fb7b7e47096b25d26c76",
+    "tex/derivative/06_parametrix.tex": "4278a6cc5b1337781553ac0e2897c9135984fb92d563f8e20becfaf8b9f7574d",
+    "tex/derivative/07_mass_aspect.tex": "21d87fe40039a1111dd19597e2d82f961fe36bb2655fe83d86b8d12f6c061067",
+    "tex/derivative/08_energy_bulk.tex": "e0c24c0c120d6729b6b7d6b343c70919689b9b5c0bcdfc388bcef9aad42b72b6"
+  },
+  "policy": "Task 11 combined hashes are historical after authorized task 12 additions. Original standalone artifacts and all 180 transferred mathematical units remain protected by combined_preservation.py. Task 12 does not edit the workbook or import packets."
+}

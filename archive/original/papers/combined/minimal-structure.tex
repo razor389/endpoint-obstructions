@@ -1,0 +1,170 @@
+\subsection{Why timelike minimal graphs are a distinguished null family}
+\label{sec:minimal-structure}
+
+Minimal graphs combine several structures that should be kept distinct.
+The actual-cone cancellation \eqref{d:eq:minimalnull} holds at every
+admissible gradient, so localization near a nonzero affine background
+does not recover the obstruction. A positive representative even has
+zero cubic off the cone, as \eqref{eq:minimal-wedge} shows. That last
+property alone is not the special geometric gain: the nonvariational
+affine example has it too, and it depends on the scalar representative.
+For minimal graphs, nullity is accompanied by a variational flux, a
+stronger metric-derivative alignment, and an exact Gauss identity.
+
+Here write $g=m+d\phi\otimes d\phi$, $X=m^{-1}(d\phi,d\phi)$,
+$D=1+X>0$, and $q=g^{-1}$. For any null vector $L$,
+\begin{equation}
+ G_{LL}^{\gamma}:=
+ L^\alpha L^\beta\partial_{p_\gamma}g_{\alpha\beta}
+       =2(L\phi)L^\gamma.
+ \label{eq:minimal-alignment}
+\end{equation}
+Indeed $\partial_{p_\gamma}g_{\alpha\beta}
+=\delta_\alpha^\gamma p_\beta+p_\alpha\delta_\beta^\gamma$.
+For a general null family, inverse differentiation only shows
+$G_{LL}^{\gamma}k_\gamma=0$ when $L=qk$ and $q(k,k)=0$:
+$\mathcal N=-G_{LL}^{\gamma}k_\gamma$.
+This says that $G_{LL}$ is tangent to the null hypersurface; it need
+not be parallel to $L$. Formula \eqref{eq:minimal-alignment} supplies
+the stronger alignment. The same computation for the graph family
+replaces $L\phi$ by $(a+\kappa p)(L)$.
+
+For the unit spacelike normal of the graph, choose the sign so that
+its second fundamental form is
+\begin{equation}
+ \mathrm{II}_{\alpha\beta}=D^{-1/2}\partial_{\alpha\beta}\phi.
+ \label{eq:minimal-second-form}
+\end{equation}
+Thus the equation is $\operatorname{tr}_g\mathrm{II}=0$.
+\Cref{prop:graph-curvature}, with $c=D^{-1}$, gives
+\begin{equation}
+ R_{\alpha\beta\gamma\delta}[g]
+ =\mathrm{II}_{\alpha\gamma}\mathrm{II}_{\beta\delta}
+       -\mathrm{II}_{\alpha\delta}\mathrm{II}_{\beta\gamma},
+ \qquad
+ \operatorname{Ric}_{\beta\delta}[g]
+ =-q^{\alpha\gamma}\mathrm{II}_{\alpha\delta}\mathrm{II}_{\beta\gamma}.
+ \label{eq:minimal-gauss}
+\end{equation}
+The connection contracts to zero on solutions. These properties remove
+the generic term linear in $\partial^3\phi$ from graph curvature and
+make the original graph coordinates harmonic. They do not make the
+metric vacuum.
+
+There are nevertheless two different geometric operators in play.
+For the graph-family Lagrangian of \cref{prop:graph-lagrangian},
+\cref{prop:variational-linearization} gives
+\begin{equation}
+ q_{\mathscr L}=\mathcal Q_h^{-1/2}q_h,
+ \qquad
+ \widehat h=|\det G|^{-1/2}\mathcal Q_h^{-1}h.
+ \label{eq:graph-versus-linear-metric}
+\end{equation}
+To check the factor, $\det q_{\mathscr L}=(\det G)^{-1}\mathcal Q_h^{-3}$.
+For minimal graphs, $\widehat g=D^{-1}g$. Its covariant wave equation
+is the full variational linearization, whereas $\Box_g$ is its
+principal operator on a solution background. Conformal curvature
+corrections involve second derivatives of $\log D$, and hence
+generically third derivatives of $\phi$. The Gauss formula
+\eqref{eq:minimal-gauss} applies to $g$ and cannot be assigned unchanged
+to $\widehat g$. A proof using the favorable graph geometry must
+still estimate the complete linearized equation.
+
+\subsection{The \texorpdfstring{$11/4$}{11/4} count and a conditional curvature-flux bound}
+\label{sec:minimal-curvature-count}
+
+The graph Gauss identity gives a concrete reason to examine $11/4$.
+On a three-dimensional manifold with controlled Sobolev geometry,
+\begin{equation}
+ H^{3/4}\hookrightarrow L^4,
+ \qquad L^4\cdot L^4\hookrightarrow L^2,
+ \qquad \frac{11}{4}=2+\frac34.
+ \label{eq:curvature-regularity-count}
+\end{equation}
+This is an exact product count for curvature quadratic in second
+derivatives. Its application on a characteristic hypersurface requires
+a trace estimate, rather than just the corresponding spatial norm.
+
+\begin{proposition}[Spatial curvature and conditional characteristic flux]
+\label{prop:minimal-conditional-flux}
+Let $\phi$ be a smooth minimal-graph solution on an admissible compact
+gradient range, with $D$ bounded below. On a fixed time slice, set
+$E_s=\|\phi\|_{H^s(\R^3)}+\|\phi_t\|_{H^{s-1}(\R^3)}$.
+For $s=11/4$ and $E_s\le M$,
+\begin{equation}
+ \|\mathrm{II}\|_{H^{3/4}(\Sigma_t)}\le C_M E_s,
+ \qquad \|R[g]\|_{L^2(\Sigma_t)}\le C_M E_s^2.
+ \label{eq:minimal-spatial-curvature}
+\end{equation}
+The constants include the admissible range and equivalence of the
+slice measure with $\dd x$; tensor norms use a fixed positive norm.
+
+Let $\mathcal H$ be a smooth null hypersurface with sections $S_t$,
+measure $\dd t\dd A_{S_t}$, and a bounded adapted frame. Suppose a
+positive auxiliary geometry on $\mathcal H$ provides the componentwise
+embedding $H^{3/4}(\mathcal H)\hookrightarrow L^4(\mathcal H)$ with
+constant $C_{\mathcal H}$. Then
+\begin{align}
+ \|R[g]\|_{L^2(\mathcal H)}
+ &\le C C_{\mathcal H}^2
+                         \|\mathrm{II}\|_{H^{3/4}(\mathcal H)}^2,
+ \label{eq:minimal-full-conditional-flux}\\
+ \|R[g]\cdot L\|_{L^2(\mathcal H)}
+ &\le C\|\mathrm{II}\|_{L^4(\mathcal H)}
+                    \|\mathrm{II}(L,\cdot)\|_{L^4(\mathcal H)}.
+ \label{eq:minimal-mixed-flux}
+\end{align}
+Here $R\cdot L$ denotes all frame components with at least one slot
+equal to $L$; the second bound needs only the stated two $L^4$ norms.
+\end{proposition}
+
+\begin{proof}
+On a slice, $p\in H^{7/4}$, the spatial Hessian and mixed time-space
+derivatives lie in $H^{3/4}$, and the solved equation gives
+\[
+ \phi_{tt}=-(q^{00})^{-1}
+          (2q^{0i}\phi_{ti}+q^{ij}\phi_{ij}).
+\]
+Smooth functions of $p$ on the compact admissible range belong to
+a constant plus $H^{7/4}$. Since $7/4>3/2$, the fractional product
+estimate makes them bounded multipliers on $H^{3/4}$, with constants
+controlled by $M$ and the range. This bounds all components of
+$\partial^2\phi$ and then \eqref{eq:minimal-second-form} in
+$H^{3/4}$. The spatial embedding and Gauss formula prove
+\eqref{eq:minimal-spatial-curvature}.
+On $\mathcal H$, apply the assumed embedding and H\"older's inequality
+to \eqref{eq:minimal-gauss}. For the last assertion use
+\[
+ R(A,B,C,L)
+ =\mathrm{II}(A,C)\mathrm{II}(B,L)
+                  -\mathrm{II}(A,L)\mathrm{II}(B,C).
+\]
+Curvature symmetries cover any other placement of $L$.
+\end{proof}
+
+The slice estimate is supplied by the scalar regularity and equation.
+The null-hypersurface norms and Sobolev constants in the second part
+are additional hypotheses. An ordinary bulk or slice bound cannot be
+restricted uniformly to a characteristic hypersurface for free, and
+the null induced metric itself is degenerate. A prospective proof
+must construct the optical geometry and justify the characteristic
+products, uniformly under smooth approximation. The mixed estimate
+\eqref{eq:minimal-mixed-flux} may be a more useful target than imposing
+isotropic $H^{3/4}(\mathcal H)$ control on every component of
+$\mathrm{II}$.
+
+This matches the derivative count of a curvature input in KRS, not
+the complete hypotheses of their theorem. Their bootstrap requires
+spatial $L^2$ curvature and $L^2(\mathcal H)$ control of
+$R\cdot L$, together with a regular null geometry and further
+connection and product bounds
+\cite[Section 5.2, Definition 5.3; Section 5.3, (5.3)--(5.4)]{KRS2014}.
+To compare normalizations, use here
+$Lt=1$, $g(L,U)=-2$, and lapse $n=(-q^{00})^{-1/2}$.
+For the future slice unit normal $T$, $g(L,T)=-n$, so
+$L_{\mathrm{KRS}}=n^{-1}L$ has their normalization $g(L_{\mathrm{KRS}},T)=-1$.
+Bounded lapse makes the corresponding component norms comparable.
+The scalar Ricci source in \eqref{eq:minimal-gauss} must be retained.
+The count \eqref{eq:curvature-regularity-count} therefore motivates
+the fixed-graph $11/4$ endpoint problem; it does not prove its required
+null flux or an endpoint existence theorem.

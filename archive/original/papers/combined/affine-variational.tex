@@ -1,0 +1,34 @@
+The example \eqref{eq:affine-null-example} is obtained from
+\eqref{eq:wedge-null} with $\mathfrak C=0$ and
+$\mathfrak B(\xi,\Omega)=-2\xi_0\Omega_{01}$. Its nullity does not
+come from a gradient-only variational principle, even after a scalar
+rescaling of the equation.
+
+\begin{proposition}[Failure of a variational scalar multiplier]
+\label{prop:affine-no-multiplier}
+On a neighborhood of zero, the matrix in
+\eqref{eq:affine-null-example} admits no smooth nonvanishing scalar
+$a(p)$ and smooth function $\mathscr L(p)$ with
+$a(p)q^{\alpha\beta}(p)=\partial_{p_\alpha p_\beta}\mathscr L(p)$.
+\end{proposition}
+
+\begin{proof}
+Hessian compatibility requires
+$\partial_{p_\gamma}(a q^{\alpha\beta})
+=\partial_{p_\alpha}(a q^{\gamma\beta})$.
+The entry $q^{22}=1$ and zero off-diagonal entries in row $2$ give
+$\partial_{p_\gamma}a=0$ for $\gamma\ne2$.
+Row $3$ similarly gives $\partial_{p_2}a=0$, so $a$ is constant.
+The remaining compatibility relation
+$\partial_{p_1}(a q^{00})=\partial_{p_0}(a q^{10})$
+then says $2a=-a$, a contradiction.
+\end{proof}
+
+At $p=(0,b,0,0)$ its outgoing $e_1$ speed is $(1-2b)^{-1/2}$.
+Thus arbitrary cone variation and compatible self-steepening really
+are different, even for affine coefficients. The proposition excludes
+only the stated scalar-multiplier representation, not formulations
+with auxiliary variables or transformations of the Cauchy problem.
+
+\subsection{Graph inverse metrics}
+

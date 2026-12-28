@@ -1,0 +1,4 @@
+interface:
+  display_name: "Endpoint Source Audit"
+  short_description: "Check a citation against its primary text"
+  default_prompt: "Use $eo-source-audit to check the paper’s use of the primary result, including solution class and quantifiers."

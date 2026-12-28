@@ -1,0 +1,7 @@
+# Frozen packet fingerprints and inherited mixed-line-ending TeX use original bytes.
+/archive/** -text
+/reviews/** -text
+/papers/** -text
+/references/** -text
+*.pdf binary
+*.zip binary

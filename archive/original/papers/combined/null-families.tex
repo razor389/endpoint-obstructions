@@ -1,0 +1,212 @@
+\subsection{The null condition and its scalar representatives}
+
+The condition in \eqref{eq:intro-null} is unchanged if $q(p)$ is
+multiplied by a smooth positive function of $p$. Indeed, for
+$\widetilde q=cq$,
+\begin{equation}
+ \widetilde{\mathcal N}(p,\xi)
+   =c(p)\mathcal N(p,\xi)
+      +(\partial_pc(p)\cdot\xi)\,q(p)(\xi,\xi).
+ \label{eq:conformal-null}
+\end{equation}
+The homogeneous reduced equations themselves are equivalent.
+In particular $q(p)=c(p)Q$, with $Q$ a constant Lorentz matrix,
+is a fixed-cone, linear example after division by $c$.
+
+\input{papers/combined/null-algebra}
+
+The affine subcase gives particularly simple changing cones.
+
+\begin{proposition}[Affine null families]
+\label{prop:affine-null}
+Let $q_0$ be a constant Lorentz matrix and let
+$C^{\alpha\beta\gamma}=C^{\beta\alpha\gamma}$ be constant with
+$C^{(\alpha\beta\gamma)}=0$. Then
+\[
+ q^{\alpha\beta}(p)=q_0^{\alpha\beta}+C^{\alpha\beta\gamma}p_\gamma
+\]
+satisfies $\mathcal N(p,\xi)=0$ for every $\xi$, on every admissible
+state set. For example, near $p=0$ the matrix
+\begin{equation}
+ q(p)=
+ \begin{pmatrix}
+  -1+2p_1&-p_0&0&0\\
+  -p_0&1&0&0\\
+  0&0&1&0\\
+  0&0&0&1
+ \end{pmatrix}
+ \label{eq:affine-null-example}
+\end{equation}
+has changing cones and satisfies the all-state condition.
+\end{proposition}
+
+\begin{proof}
+The cubic is $C^{\alpha\beta\gamma}\xi_\alpha\xi_\beta\xi_\gamma$,
+so only the completely symmetric part of $C$ contributes.
+For \eqref{eq:affine-null-example} it is
+$2\xi_0^2\xi_1-2\xi_0\xi_1\xi_0=0$.
+The matrix is Lorentzian with $q^{00}<0$ near zero by continuity,
+and its off-diagonal entry changes its cone.
+\end{proof}
+
+\input{papers/combined/affine-variational}
+
+\begin{proposition}[A family of inverse metrics]
+\label{prop:graph-family}
+Let $G$ be a constant Lorentz matrix, $a$ a constant covector, and
+$\kappa\in\R$. On any open state set where
+\begin{equation}
+ h_{\alpha\beta}(p)=G_{\alpha\beta}
+       +a_\alpha p_\beta+p_\alpha a_\beta+\kappa p_\alpha p_\beta
+ \label{eq:graph-family}
+\end{equation}
+is Lorentzian and $q^{00}<0$, with $q=h^{-1}$, the all-state nonlinear
+null condition holds. More precisely,
+\begin{equation}
+ \mathcal N(p,\xi)
+   =-2q(p)(a+\kappa p,\xi)\,q(p)(\xi,\xi).
+ \label{eq:graph-factor}
+\end{equation}
+Positive scalar multiples of this $q$ have the same property.
+\end{proposition}
+
+\begin{proof}
+In the state direction $\xi$,
+\[
+ D_ph(p)[\xi]=(a+\kappa p)\otimes\xi+
+                                  \xi\otimes(a+\kappa p).
+\]
+Differentiating the inverse gives $D_pq[\xi]=-q(D_ph[\xi])q$.
+Contracting with $\xi$ twice yields \eqref{eq:graph-factor}.
+The last assertion follows from \eqref{eq:conformal-null}.
+\end{proof}
+
+For $a=0$, $G=m$, and $\kappa=1$, this is the minimal-graph metric
+\eqref{d:eq:minimal}. For $G=m$, $\kappa>0$, and $a=0$, the constant
+rescaling $\psi=\sqrt{\kappa}\phi$ reduces the equation to that
+same minimal-graph equation in the original coordinates.
+The rescaling preserves the Sobolev index. For general $a,\kappa$,
+\eqref{eq:graph-family} is algebraically the induced graph metric of
+the constant ambient block matrix with entries $G,a,a^T,\kappa$.
+That ambient matrix need not have the signature required for the
+usual timelike minimal-surface problem. We use
+\cref{prop:graph-family} as an algebraic family, without transferring
+a positive theorem by an unverified coordinate or geometric equivalence.
+
+\input{papers/combined/graph-curvature}
+\input{papers/combined/variational-families}
+
+\subsection{A classification within the Lorentz-invariant rank-one ansatz}
+
+The minimal-graph form is singled out inside a useful restricted class.
+In the next proposition all raised indices use $m$, not $q$.
+
+\begin{proposition}[Rank-one ansatz]
+\label{prop:rank-one}
+Let
+\begin{equation}
+ q^{\alpha\beta}(p)=A(s)m^{\alpha\beta}
+                     +B(s)p^\alpha p^\beta,\qquad
+ s=m^{\alpha\beta}p_\alpha p_\beta,\quad A(s)>0,
+ \label{eq:rank-one}
+\end{equation}
+on a gradient ball about zero, with smooth $A,B$ and Lorentzian $q$.
+The all-state nonlinear null condition holds if and only if, on the
+attained interval of $s$,
+\begin{equation}
+ \frac{B(s)}{A(s)}=-\frac{\kappa}{1+\kappa s}
+ \label{eq:rank-solution}
+\end{equation}
+for a constant $\kappa\in\R$. The denominator is positive on the
+component containing zero.
+\end{proposition}
+
+\begin{proof}
+Divide by $A$ and set $f=B/A$, $Q=m^{-1}+f(s)p^\sharp\otimes p^\sharp$.
+For $k=p^\alpha\xi_\alpha$ and
+$r=m^{\alpha\beta}\xi_\alpha\xi_\beta$, direct differentiation gives
+\begin{equation}
+ D_pQ[\xi](\xi,\xi)
+  =2k(fr+f'k^2)
+  =2fk\,Q(\xi,\xi)+2(f'-f^2)k^3 .
+ \label{eq:rank-cubic}
+\end{equation}
+For each nonzero $p$, there is a $Q(p)$-null covector with
+$p^\alpha\xi_\alpha\ne0$: otherwise the entire null cone would lie
+in one hyperplane, which is impossible for a nondegenerate Lorentz
+form. The null condition therefore implies $f'=f^2$ at every
+attained $s$ represented by nonzero $p$, and at the remaining value
+by continuity. Solving this ordinary differential equation with
+$f(0)=-\kappa$ gives \eqref{eq:rank-solution}. Conversely,
+\eqref{eq:rank-cubic} then vanishes on the null cone. Smoothness and
+the value $1$ of the denominator at zero give the stated sign.
+\end{proof}
+
+Thus this ansatz gives, up to a scalar factor, the inverse metrics
+$m+\kappa p\otimes p$. The cases $\kappa=0$ and $\kappa>0$
+are respectively linear and reducible by constant field rescaling
+to timelike minimal graphs. The case $\kappa<0$ is also an algebraic
+null family near zero, but no positive theorem for it is deduced here.
+This proposition does not classify arbitrary maps $p\mapsto q(p)$.
+
+\input{papers/combined/lorentz-lagrangians}
+\input{papers/combined/minimal-structure}
+
+\subsection{What is known in the positive direction}
+
+For the timelike minimal-graph equation in fixed graph coordinates,
+Ai--Ifrim--Tataru prove local well-posedness in $H^s\times H^{s-1}$
+in three spatial dimensions for
+\[
+                         s>\frac{11}{4}.
+\]
+The result covers admissible data satisfying the strict timelike
+condition; it includes continuous dependence, persistence of
+regularity, and uniqueness in the class of smooth solution limits
+\cite[Theorem 1.3, (1.20)]{AiIfrimTataru2021}.
+This provides a positive result below $H^3$ for an important
+surviving family.
+The strict threshold $11/4$ is not asserted to be attained.
+
+Moschidis--Rodnianski obtain a further geometric regularity
+improvement for timelike minimal submanifolds of arbitrary
+codimension in spatial dimension three, at
+\[
+                         s>\frac{8}{3}.
+\]
+Their near-flat existence theorem is stated for parametrized
+initial submanifolds on $\mathbb T^3$, with uniqueness modulo
+reparametrization and additional gauge-dependent bounds
+\cite[Theorems 1.1, 3.2, and 3.3]{MoschidisRodnianski2025}.
+The remark after Theorem~3.3 explains the finite-propagation
+extension to small asymptotically flat data on $\R^3$.
+This is a geometric result; identifying its solution topology with
+a prescribed fixed-graph Sobolev topology requires a separate
+coordinate-composition argument. We do not substitute its
+$8/3$ threshold for the preceding fixed-graph statement, or
+claim the $8/3$ endpoint.
+
+These results show that the derivative-dependent obstruction has
+substantive exceptions. They do not establish well-posedness for
+every coefficient family satisfying \eqref{eq:intro-null}.
+
+The constructions above overlap. The following table records those
+overlaps and the distinct structures available for further analysis;
+it is neither an exhaustive catalogue nor a list of inequivalent classes.
+\begin{center}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.22\textwidth}
+ >{\raggedright\arraybackslash}p{0.34\textwidth}
+ >{\raggedright\arraybackslash}p{0.36\textwidth}@{}}
+\toprule
+Construction & Structure & Relation to the others\\
+\midrule
+$c(p)Q_0$ & Fixed cone; reduced equation linear after division & Baseline conformal class\\[4pt]
+Exterior-product polynomials & Identically zero cubic & Contains the affine examples and polynomial graph representatives\\[4pt]
+Affine example \eqref{eq:affine-null-example} & Changing cones; no variational scalar multiplier & A nonvariational member of the polynomial construction\\[4pt]
+Graph inverse metrics & Exact Gauss curvature; variational representative & Square-root branch and rational $\delta=0$ branch\\[4pt]
+Square-root quadratics & Variational flux; full divergence-form linearization & Locally within the graph family up to a positive multiplier; includes Chaplygin\\[4pt]
+Timelike minimal graphs & Alignment \eqref{eq:minimal-alignment}; mean-zero second form; fixed-graph positive theory & Distinguished Lorentz-invariant graph family\\
+\bottomrule
+\end{tabular}
+\end{center}

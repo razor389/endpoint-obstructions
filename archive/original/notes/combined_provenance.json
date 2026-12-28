@@ -1,0 +1,30 @@
+{
+  "date": "2026-09-30",
+  "protected": {
+    "papers/covariant-obstruction.tex": "645fc8eaccef9d106c50e529a699238b8050bbdafd3bff67d0d427d87b473286",
+    "build/covariant-obstruction.pdf": "e8dc065f208ff4d79b20853d182e7e022b86874716b4fc84553dc7b237740398",
+    "papers/derivative-obstruction.tex": "b0df4dc3a02070ef1da7c994f2c24cb21cd7e6a05d4a24d3ec8f47b209c054ea",
+    "build/derivative-obstruction.pdf": "35e1ca70d479751490d7383da7766394cd7e788e15e95010c40bba04e3047ba7",
+    "references/references.bib": "61b1390f7dfb16aeaf46a1972017da9e9adb17fd61a25b8a9273860db7ee3303"
+  },
+  "archived_workbook": {
+    "papers/scalar-workbook.tex": "54802f4063985d8869fcfaf38127367f33cfa4f8e97773d3bc3ac5d60049161e",
+    "build/scalar-workbook.pdf": "d8489488671a1d3816bf493e0ef4ff7094bbe6d56289b8f7bc0d9e1295973f70",
+    "tex/macros.tex": "24fb228f7ea7564e69c70b6358fe18d4f3ee0f4a90e491c91d71cb2eea236bec",
+    "tex/sections/01_problem.tex": "ab442ba2ab040f0e83c68cb8ce2a4a46ecd359bdaa4d9e0c6a0d401c0f71da39",
+    "tex/sections/02_coordinate_algebra.tex": "c7f4fbf26c3bf6794f97e7e812497adcfe6bfed42ed45f7a91f68aa9b147eea4",
+    "tex/sections/03_curvature.tex": "ef0e5da503ac7a5d92725efaa2bfe10e7cf4b6ec410aab6afabfe589911a0123",
+    "tex/sections/04_null_geometry.tex": "d8570fb7808219398c3ebb4369359bcd396617e48966e1835a5add720ffef9d8",
+    "tex/sections/05_renormalization.tex": "8bfca6a90c6218b5425de671d089b2047e4e51888520b4d15d9277980b7124de",
+    "tex/sections/06_energy.tex": "affd4bfb3c248399e40438355665fd919b1d87e08552c2f7a7aa70bd87ae91c1",
+    "tex/sections/07_parametrix.tex": "aa086ec029460b8efcd0840fe514c34e7d01e4f4ab988c220e82221c48da74bb",
+    "tex/sections/08_assumption_program.tex": "31c34f924584a44a1edb9b5c2b95c32f02da924d1de24e89edaa43fac06ae115",
+    "tex/sections/09_below_endpoint.tex": "5eef8061610d3d247f565e42f47b911e3ca423026ea37cfd09ffdac959204dea",
+    "tex/sections/10_reference_map.tex": "2deea51a253f1805c39d6f9bfea0bdd9fb8302ef9da4f372dec88c11b17b1d1f",
+    "tex/appendices/flux_diagnostic.tex": "42da84f11d5710cb92c1052aaa61486daf57d5b4130b4a199262a38685c3285e",
+    "tex/appendices/rigidity.tex": "63b76de9271a5e8df022bca67dba8586e9e3d652042e105d692ca770958ac1ab",
+    "tex/appendices/verification.tex": "ab935e7cb9131fc0062f3684039b99ec59c0e2abaad3c505f0b165e5680644f5"
+  },
+  "transfer": "All 99 covariant and 81 derivative statement/proof/display units are unchanged modulo label namespaces and whitespace.",
+  "verification": "checks/combined_preservation.py; this checks source preservation, not mathematical correctness."
+}

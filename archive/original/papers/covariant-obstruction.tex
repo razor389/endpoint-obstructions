@@ -1,0 +1,1128 @@
+\documentclass[11pt,oneside]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{slashed}
+\usepackage{microtype,enumitem,booktabs,xcolor,fancyhdr}
+\usepackage[backend=biber,style=numeric,sorting=nyt,giveninits=true]{biblatex}
+\addbibresource{references/references.bib}
+\AtEveryBibitem{\iffieldequalstr{eprinttype}{arxiv}{\clearfield{url}\clearfield{urlyear}\clearfield{urlmonth}\clearfield{urlday}}{}}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage[nameinlink,noabbrev]{cleveref}
+\hypersetup{pdftitle={An H2 x H1 obstruction for covariant scalar waves with changing characteristic cones},pdfsubject={Standalone proof draft; explicit smooth-approximation solution class}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb R}
+\newcommand{\pa}{\mathrm{PA}}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\snabla}{\slashed{\nabla}}
+\DeclareMathOperator{\diam}{diam}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator*{\esssup}{ess\,sup}
+\numberwithin{equation}{section}
+\setlength{\emergencystretch}{2em}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Covariant scalar waves with changing cones}
+\fancyhead[R]{\small Proof draft}
+\fancyfoot[C]{\thepage}
+\title{An $H^2\times H^1$ obstruction for covariant scalar waves\newline
+with changing characteristic cones}
+\author{}
+\date{29 September 2026}
+
+\begin{document}
+\maketitle
+\vspace{-1.5em}
+\begin{center}
+\small Research draft. The arguments below await independent mathematical review.
+\end{center}
+\begin{abstract}
+We give a proposed obstruction for the covariant equation
+$\Box_{g(\phi)}\phi=0$ in $3+1$ dimensions, where the Lorentz metric
+depends smoothly on the undifferentiated scalar and the original time
+slices are spacelike. At any scalar state where a characteristic support
+speed varies, we construct compactly supported $H^2\times H^1$ data
+admitting no $L^\infty_tH^2_x$ distributional limit of smooth solutions
+with mollified initial data. The solution meaning is specified explicitly;
+no continuity of a flow map is assumed. The proof combines exact covariant
+simple waves, a tangent enclosing causal cone, a logarithmic profile, and
+smooth comparison on compact spacelike caps. If the metric family is not
+conformal on any neighborhood of zero, the obstructing data can be
+arbitrarily small and supported in one fixed ball. This includes families
+satisfying the classical null condition at zero. The mechanism is
+characteristic concentration. The argument does not exclude arbitrary
+distributional solutions lacking the stated approximation property.
+\end{abstract}
+{\small\tableofcontents}
+\clearpage
+
+\section{Equation, solution meaning, and main statements}
+\label{sec:statements}
+
+Let $I\subset\R$ be an open interval containing zero. In fixed coordinates
+$(t,x)\in\R\times\R^3$, let $g(z)$ be a smooth family of symmetric
+Lorentz matrices of signature $(-+++)$, for $z\in I$. Write
+$q(z)=g(z)^{-1}$, and assume
+\begin{equation}
+ q^{00}(z)<0\quad(z\in I).
+ \label{eq:slices}
+\end{equation}
+Thus the original time slices are spacelike. The coordinate vector
+$\partial_t$ need not be timelike. All derivatives, supports, and Sobolev
+norms below refer to these original coordinates. We consider precisely
+\begin{equation}
+ \Box_{g(\phi)}\phi
+ =|\det g(\phi)|^{-1/2}\partial_a
+ \bigl(|\det g(\phi)|^{1/2}q^{ab}(\phi)\partial_b\phi\bigr)=0.
+ \label{eq:main}
+\end{equation}
+Indices $a,b$ run from $0$ to $3$ and spatial indices $i,j$ from $1$ to $3$.
+In particular there is no additional quadratic source. Replacing
+\eqref{eq:main} by its homogeneous reduced principal part changes the
+problem.
+
+For a Euclidean unit spatial covector $e$, identified with a vector using
+the fixed Euclidean structure, let $v(z,e)$ be the larger root in $v$ of
+\begin{equation}
+ P(z,v;e)=q^{00}(z)v^2-2q^{0i}(z)e_i v+q^{ij}(z)e_i e_j=0.
+ \label{eq:characteristic}
+\end{equation}
+The roots are distinct under \eqref{eq:slices}; the larger one is the
+support speed of the future causal velocity ellipsoid in direction $e$.
+It can have either sign when there is shift. We retain the full lapse and
+shift throughout the argument.
+
+\begin{definition}[Smooth-approximation property]
+\label{def:pa}
+Fix compactly supported data $(F,G)\in H^2(\R^3)\times H^1(\R^3)$
+and $T>0$. Fix a nonnegative smooth compactly supported spatial mollifier
+$\rho$ of integral one, and put $\rho_\epsilon(x)=\epsilon^{-3}
+\rho(x/\epsilon)$. A distribution $u$ on $(0,T)\times\R^3$ has
+property $\pa$ for these data if, for every $0<\tau<T$, there are
+$\epsilon_j\downarrow0$ and smooth solutions $u_j$ of \eqref{eq:main}
+on $[0,\tau]\times\R^3$, taking values in $I$, such that
+\begin{equation}
+ (u_j,\partial_tu_j)|_{t=0}
+   =(\rho_{\epsilon_j}*F,\rho_{\epsilon_j}*G),\qquad
+ u_j\longrightarrow u\quad\hbox{in }\mathcal D'((0,\tau)\times\R^3).
+ \label{eq:pa}
+\end{equation}
+The sequence may depend on $\tau$. No uniform higher Sobolev bound is
+assumed for the approximating solutions.
+
+A \emph{proper endpoint solution} in this manuscript is a solution of
+\eqref{eq:main} in the distributional sense, taking values in $I$, with
+the prescribed initial traces and
+\begin{equation}
+ u\in C([0,T];H^2(\R^3))\cap C^1([0,T];H^1(\R^3)),
+ \label{eq:endpoint}
+\end{equation}
+which also has property $\pa$.
+\end{definition}
+
+This convention is motivated by Lindblad's proper solutions
+\cite[Definition 1.1, p.~606]{Lindblad1998}, but all approximation
+requirements needed here are stated in \cref{def:pa}. The proof also works
+for any initial approximations converging in every smooth seminorm on
+compact sets where both $F$ and $G$ are smooth. Mollifications have this
+property. The common compact time interval in \eqref{eq:pa} is essential.
+We do not infer $\pa$ from distributional solvability or endpoint regularity.
+
+\begin{theorem}[Obstruction at a state with varying speed]
+\label{thm:fixed}
+Suppose that, for some $a\in I$ and $e\in S^2$,
+\begin{equation}
+                         \partial_zv(a,e)\ne0.
+ \label{eq:varying}
+\end{equation}
+There are compactly supported data $(F,G)\in H^2(\R^3)\times H^1(\R^3)$,
+with $F(\R^3)$ contained in a compact subinterval of $I$, such that no
+distribution with property $\pa$ belongs to $L^\infty((0,T);H^2(\R^3))$
+for any $T>0$. In particular these data admit no proper endpoint solution.
+\end{theorem}
+
+\begin{theorem}[Arbitrarily small data with fixed support]
+\label{thm:small}
+Suppose that there is no open interval $J\subset I$ containing zero on
+which $g(z)=\vartheta(z)g(0)$ for a smooth positive scalar $\vartheta$.
+There is a ball $B_*\subset\R^3$, depending only on a fixed neighborhood
+of zero in the coefficient family, such that for every $\varepsilon>0$
+the data of \cref{thm:fixed} can be chosen to satisfy
+\begin{equation}
+ \supp F\cup\supp G\subset B_*,\qquad
+ \|F\|_{H^2}+\|G\|_{H^1}<\varepsilon.
+ \label{eq:small}
+\end{equation}
+No finite-order nonvanishing assumption on the derivatives of $g$ at zero
+is required.
+\end{theorem}
+
+\begin{corollary}[Necessary conformality]
+\label{cor:conformal}
+If every sufficiently small admissible $H^2\times H^1$ datum admits a
+proper endpoint solution, then $g$ is conformal to $g(0)$ on some
+neighborhood of zero. If every compactly supported admissible datum admits
+such a solution, then $g$ is conformal to $g(0)$ on all of $I$.
+\end{corollary}
+
+The proof will exclude even bounded-$H^2$ approximation limits, without
+using a nonlinear equation for the limit. Thus it involves no unidentified
+quadratic weak limit. It also assumes no curvature flux, optical
+parametrix, or endpoint Strichartz estimate. The only comparison estimates
+used are at high smooth regularity on fixed compact subsets.
+
+\section{Covariant simple waves and cone rigidity}
+\label{sec:algebra}
+
+Set
+\begin{equation}
+ \sigma(z)=\frac{\mathrm d}{\mathrm dz}\log\sqrt{|\det g(z)|},\qquad
+ C^{ab}(z)=q'^{ab}(z)+\sigma(z)q^{ab}(z).
+ \label{eq:C}
+\end{equation}
+Expanding the divergence in \eqref{eq:main} gives
+\begin{equation}
+ \Box_{g(\phi)}\phi
+   =q^{ab}(\phi)\partial_{ab}\phi
+        +C^{ab}(\phi)\partial_a\phi\partial_b\phi.
+ \label{eq:expanded}
+\end{equation}
+In the workbook notation $C^{ab}=-H^{ab}$, where $H$ is the
+contracted-Christoffel coefficient. This is a scalar operator; no tensor
+wave equation for the components of $g$ is used.
+
+\begin{lemma}[Exact simple-wave cancellation]
+\label{lem:simple}
+Fix $e\in S^2$ and write $v(z)=v(z,e)$. If a smooth function
+$\psi(t,s)$ with values in $I$ satisfies
+\begin{equation}
+                    \psi_t+v(\psi)\psi_s=0,
+ \label{eq:transport}
+\end{equation}
+then $\phi(t,x)=\psi(t,e\cdot x)$ solves \eqref{eq:main} on its domain.
+\end{lemma}
+\begin{proof}
+Write $r=\psi_s$ and $h=\psi_{ss}$. Direct differentiation gives
+\[
+ \psi_{ts}=-vh-v'r^2,\qquad
+ \psi_{tt}=v^2h+2vv'r^2.
+\]
+The principal second derivative contributes $Ph+P_vv'r^2$. With
+$\xi=(-v,e)$, the quadratic term in \eqref{eq:expanded} contributes
+$(P_z+\sigma P)r^2$, where $P_z$ holds $v$ fixed. Consequently
+\begin{equation}
+ \Box_{g(\phi)}\phi
+       =P h+(P_vv'+P_z+\sigma P)r^2=0,
+ \label{eq:cancellation}
+\end{equation}
+because $P(z,v(z);e)=0$ and its total $z$ derivative vanishes. In
+particular the connection terms are part of the cancellation.
+\end{proof}
+
+\begin{samepage}
+\begin{lemma}[Infinitesimal cone rigidity]
+\label{lem:rigidity}
+At a fixed state $a$, the following are equivalent:
+\begin{enumerate}[label=(\roman*)]
+\item $\partial_zv(a,e)=0$ for every $e\in S^2$;
+\item $q'(a)=\kappa q(a)$ for a scalar $\kappa$;
+\item $g'(a)=-\kappa g(a)$ for a scalar $\kappa$.
+\end{enumerate}
+If these conditions hold at every state of an interval, the family is
+conformal to any one of its members on that interval.
+\end{lemma}
+\end{samepage}
+\begin{proof}
+Implicit differentiation of \eqref{eq:characteristic} gives
+\begin{equation}
+ v'(a,e)=-\frac{q'^{ab}(a)\xi_a\xi_b}
+                    {2(q^{00}(a)v(a,e)-q^{0i}(a)e_i)}.
+ \label{eq:rootderivative}
+\end{equation}
+The denominator is nonzero. The covectors $\xi=(-v(a,e),e)$ and their
+positive multiples exhaust one sheet of the nonzero null cone; changing
+sign covers the other. Thus (i) says that the quadratic form $q'(a)$
+vanishes on the null cone of $q(a)$.
+
+For completeness, a symmetric form $B$ vanishing on the null cone of a
+Lorentz form is proportional to that form. Choose a basis of the single
+cotangent space in which the Lorentz form is $\operatorname{diag}(-1,1,1,1)$.
+Testing $B$ on $(1,\omega)$ and $(1,-\omega)$ for $|\omega|=1$ gives
+$B_{0i}=0$ and $B_{ij}\omega_i\omega_j=-B_{00}$. Evaluating on coordinate
+vectors and their pairwise normalized sums gives
+$B_{ij}=-B_{00}\delta_{ij}$. This is an algebraic basis choice, not a
+change of the coordinates or unknown in the PDE. It proves (i)$\Rightarrow$(ii).
+The converse follows from \eqref{eq:rootderivative}, and differentiation
+of $qg=\mathrm{Id}$ gives (ii)$\Leftrightarrow$(iii).
+
+On an interval, $\kappa=(q^{00})'/q^{00}$ is smooth, so the matrix ODE
+$q'=\kappa q$ integrates to a positive scalar multiple of a fixed matrix.
+Taking inverses proves the final assertion.
+\end{proof}
+
+\section{A tangent enclosing cone with general lapse and shift}
+\label{sec:cone}
+
+Let $h(z)=(g_{ij}(z))$, which is positive definite by \eqref{eq:slices}, and
+define
+\begin{equation}
+ \beta=-h^{-1}(g_{0i}),\qquad
+ \nu^2=-g_{00}+g_{0i}(h^{-1})^{ij}g_{0j},\qquad A=\nu h^{-1/2}.
+ \label{eq:adm}
+\end{equation}
+Here $\nu>0$. The velocities of future causal vectors with $dt=1$ form
+\begin{equation}
+ K(z)=\{w:g(z)((1,w),(1,w))\le0\}
+       =\beta(z)+A(z)\overline{B(0,1)}.
+ \label{eq:ellipsoid}
+\end{equation}
+Their support speed and unique support point in direction $e$ are
+\begin{equation}
+ \begin{split}
+ v(z,e)&=e\cdot\beta+\nu\sqrt{e\cdot h^{-1}e},\\
+ w(z,e)&=\beta+\frac{\nu h^{-1}e}{\sqrt{e\cdot h^{-1}e}}.
+ \end{split}
+ \label{eq:support}
+\end{equation}
+In particular $e\cdot w(z,e)=v(z,e)$; the full velocity is generally not
+$v(z,e)e$.
+
+Assume \eqref{eq:varying}. Choose a short closed one-sided interval $I_a$
+with endpoint $a$, contained in $I$, on which
+\begin{equation}
+ |v'(z,e)|\ge m>0,\qquad v(z,e)\le v_a:=v(a,e).
+ \label{eq:window}
+\end{equation}
+Then $v_a-v(z,e)\ge m|z-a|$. Let $d_a=\diam I_a$, and choose bounds
+\begin{equation}
+ C_0=\sup_{z\in I_a}\frac{2\|A(z)\|^2}{|A(z)^Te|},\qquad
+ M\ge\sup_{z\in I_a}|\partial_z w(z,e)|.
+ \label{eq:coneconstants}
+\end{equation}
+
+\begin{lemma}[Tangent ball]
+\label{lem:tangent}
+If $R\ge1$ and
+\begin{equation}
+                2R\ge\max\{2C_0,\,2M^2d_a/m\},
+ \label{eq:radius}
+\end{equation}
+then, with $b=w(a,e)-Re$,
+\begin{equation}
+ K(z)\subset\overline{B(b,R)}\quad(z\in I_a),\qquad e\cdot b+R=v_a.
+ \label{eq:tangent}
+\end{equation}
+\end{lemma}
+\begin{proof}
+For $w=\beta+Au$ with $|u|\le1$, put $u_0=A^Te/|A^Te|$. The inequalities
+$|u-u_0|^2\le2(1-u\cdot u_0)$ and
+$v(z,e)-e\cdot w=|A^Te|(1-u\cdot u_0)$ show that
+\[
+ |w-w(z,e)|^2\le C_0[v(z,e)-e\cdot w].
+\]
+The squared triangle inequality and \eqref{eq:window} then give
+\begin{equation}
+ |w-w(a,e)|^2
+ \le 2C_0[v(z,e)-e\cdot w]
+       +\frac{2M^2d_a}{m}[v_a-v(z,e)].
+ \label{eq:tangentestimate}
+\end{equation}
+Both brackets are nonnegative. Hence the right side is at most
+$2R(v_a-e\cdot w)$. Expanding the square gives
+$|w-b|^2-R^2=|w-w(a,e)|^2-2R(v_a-e\cdot w)\le0$.
+\end{proof}
+
+Fix such an $R,b$, and define
+\begin{equation}
+ \Omega=B(Re,R),\qquad
+ D=\{(t,x):0\le t<T_0,\ |x-Re-bt|<R(1-t)\},\quad T_0<\tfrac12.
+ \label{eq:domain}
+\end{equation}
+The left support plane of $D_t$ is $s=e\cdot x=v_at$. If a field takes
+values in $I_a$, every one of its causal velocities satisfies
+$|\dot x-b|\le R$. For a backward causal curve ending inside $D_t$, at
+time $s<t$ the triangle inequality gives
+\[
+ |x(s)-Re-bs|
+ \le |x(t)-Re-bt|+R(t-s)<R(1-s).
+\]
+Thus the curve remains inside $D$ and reaches $\Omega$ at time zero.
+The exact tangency in \eqref{eq:tangent} places the singular tip on the
+correct support plane; a generic larger speed bound would not do so.
+
+\section{The logarithmic datum and its compact extension}
+\label{sec:data}
+
+Fix $0<\alpha<1/2$, $K>4$, and a smooth nonincreasing cutoff $\chi$ on
+$[0,\infty)$, equal to one on $[0,1/4]$ and zero on $[1/2,\infty)$.
+Define, using the logarithm only on the cutoff support,
+\begin{equation}
+ b_0(y)=\chi(y)[\log(K/y)]^\alpha,\qquad
+ h_0(y)=\int_0^y b_0(r)\dd r\quad(y>0),\qquad h_0(0)=0.
+ \label{eq:profile}
+\end{equation}
+Then $b_0$ is nonnegative and nonincreasing, strictly decreasing near zero.
+Its primitive is bounded. Choose a fixed positive amplitude $\lambda$
+small enough that $\lambda\|h_0\|_\infty<m d_a$, and define
+\begin{equation}
+                 f(y)=v^{-1}(v_a-\lambda h_0(y)),\qquad f(0)=a.
+ \label{eq:f}
+\end{equation}
+The inverse is the one on $I_a$. The function $f$ is smooth for $y>0$,
+has values in $I_a$, and satisfies
+\begin{equation}
+ f'=-\frac{\lambda b_0}{v'(f)},\qquad
+ f''=-\frac{\lambda b_0'}{v'(f)}
+             -\frac{v''(f)\lambda^2b_0^2}{v'(f)^3}.
+ \label{eq:fderivatives}
+\end{equation}
+
+\begin{lemma}[Endpoint initial regularity]
+\label{lem:data}
+The planar pair $f(e\cdot x),-v(f(e\cdot x))f'(e\cdot x)$ belongs to
+$H^2(\Omega)\times H^1(\Omega)$ and is smooth on the open ball $\Omega$.
+It has a compactly supported extension $(F,G)$ in
+$H^2(\R^3)\times H^1(\R^3)$ with $F$ valued in a compact subinterval of
+$I$, after decreasing $\lambda$ if necessary.
+\end{lemma}
+\begin{proof}
+The transverse section of $\Omega$ at $e\cdot x=y$ has Euclidean area
+\begin{equation}
+                    A_0(y)=\pi(2Ry-y^2),\qquad 0<y<2R.
+ \label{eq:initialarea}
+\end{equation}
+In particular $A_0(y)\le2\pi R y$. The crucial integrals are
+\begin{equation}
+ \int_0^{2R} y\bigl(b_0^2+b_0^4+|b_0'|^2\bigr)\dd y<\infty,
+ \qquad
+ \int_0^{1/4}y|b_0'|^2\dd y
+   =\alpha^2\int_{\log(4K)}^\infty L^{2\alpha-2}\dd L<\infty.
+ \label{eq:weighted}
+\end{equation}
+The last condition is exactly where $\alpha<1/2$ enters. The first two
+terms are integrable for every fixed positive $\alpha$.
+Equations \eqref{eq:fderivatives} and
+\[
+                    (vf')'=v'(f)(f')^2+v(f)f''
+\]
+now give the required norms. All lower derivatives are integrable on the
+bounded ball. These classical derivatives are also the weak derivatives
+there, since the only singular tip is on the boundary of the open ball.
+
+Use one linear extension operator $E$ for the fixed smooth ball, with
+support in a fixed larger ball, simultaneously bounded on $H^1$ and $H^2$
+and preserving smooth functions on the closure. Such an operator is supplied
+by \cite[Theorem 26(ii), p.~15, and (37), p.~16]{LuYao2022}; it can be
+chosen bounded at every integer smooth and Sobolev order. Choose a smooth
+compactly supported $\chi_0$, equal to one near $\overline\Omega$, with
+$0\le\chi_0\le1$, and set
+\begin{equation}
+           F=a\chi_0+E(f-a),\qquad G=E(-v(f)f').
+ \label{eq:extension}
+\end{equation}
+Here the arguments of $E$ mean their restrictions to $\Omega$.
+The norm of $F-a\chi_0$ in $H^2$ tends to zero with $\lambda$.
+Since $H^2(\R^3)$ embeds in $L^\infty$ and the closed segment between
+$0$ and $a$ lies in $I$, small enough $\lambda$ makes all values of $F$
+stay in a compact subinterval of $I$. This localizes the background;
+there is no nonzero constant background at spatial infinity.
+\end{proof}
+
+The extension need not be positivity preserving. Only its Sobolev bounds
+and the preceding range argument are used. Inside $\Omega$, the extended
+data are smooth on every compact subset, as required for comparison with
+mollifications.
+
+\section{The outgoing inverse branch and optical normalization}
+\label{sec:branch}
+
+The characteristic map associated with \eqref{eq:f} is
+\begin{equation}
+ X(t,y)=y+t v(f(y))=v_at+y-\lambda t h_0(y),\qquad
+ J(t,y)=\partial_yX=1-\lambda t b_0(y).
+ \label{eq:map}
+\end{equation}
+For $t>0$ it is not globally invertible. We use only a specified outgoing
+branch. Since $h_0(y)/y$ is strictly decreasing from infinity to zero, there
+is a unique $r(t)>0$ such that
+\begin{equation}
+                       r(t)=\lambda t h_0(r(t)).
+ \label{eq:return}
+\end{equation}
+Indeed $(h_0/y)'=(yb_0-h_0)/y^2<0$: the average of $b_0$ on $[0,y]$
+strictly exceeds its endpoint value for every $y>0$. Therefore
+\[
+ J(t,r(t))=1-\frac{r(t)b_0(r(t))}{h_0(r(t))}>0.
+\]
+The monotonicity of $b_0$ gives $J(t,y)>0$ for all $y\ge r(t)$. On that
+interval $X$ is a bijection onto $[v_at,\infty)$. Let $y(t,s)$ be this
+inverse and define
+\begin{equation}
+                         \Phi(t,x)=f(y(t,e\cdot x)).
+ \label{eq:localfield}
+\end{equation}
+At $t=0,s>0$ set $y=s$. For every positive initial label, the implicit
+function theorem extends the inverse smoothly across $t=0$. Thus $\Phi$
+is smooth on the relative open domain $D$ in \eqref{eq:domain}, including
+its initial slice $\Omega$. It is smooth up to the boundary of each fixed
+positive-time slice for sufficiently small $T_0$, though the resulting
+bounds are not uniform as $t\downarrow0$. It solves \eqref{eq:transport}
+and hence \eqref{eq:main}, has the data \eqref{eq:extension} on $\Omega$,
+and takes values in $I_a$. The causal argument of \cref{sec:cone} therefore
+applies to its actual metric.
+
+Here is the relation to the optical conventions. With
+$u_{\mathrm{opt}}=-y(t,e\cdot x)$ and $\xi=(-v(f),e)$, one has
+\begin{equation}
+ \partial_a u_{\mathrm{opt}}=-\frac{\xi_a}{J},\qquad
+ B(f,e)=-q^{00}(f)v(f)+q^{0i}(f)e_i>0,
+ \qquad \mu=(-q^{0a}\partial_a u_{\mathrm{opt}})^{-1}=\frac{J}{B(f,e)}.
+ \label{eq:mu}
+\end{equation}
+The normalized null generator is
+\begin{equation}
+             L=-\mu q^{ab}\partial_b u_{\mathrm{opt}}\partial_a
+               =\frac{q^{ab}\xi_b}{B(f,e)}\partial_a,
+             \qquad Lt=1,
+ \label{eq:L}
+\end{equation}
+with spatial velocity $w(f,e)$ from \eqref{eq:support}. To complete a
+time-slice adapted null pair, let $N$ be the future unit normal to the
+time slices and $T=L/\nu-N$. Then $T$ is a unit spatial vector and
+$U=\nu^{-1}(N-T)$ satisfies $g(L,U)=-2$. This fixes the normalization
+without requiring unit lapse.
+
+The full generator map, with transverse initial coordinate $z_\perp$, is
+\begin{equation}
+ (y,z_\perp)\longmapsto
+ X(t,y)e+z_\perp+t\bigl(w(f(y),e)-v(f(y),e)e\bigr).
+ \label{eq:generatormap}
+\end{equation}
+Its spatial determinant is $J$, since the transverse columns are the
+identity and its longitudinal derivative is $J$. Thus transverse drift
+does not remove the concentration. No generator coordinate is an angular
+parameter indexing different optical functions.
+
+The zero of $J$ on the folded part of \eqref{eq:map} is outside the branch
+used here. The proof does not assert an interior caustic in $D$. It uses
+positive but increasingly small $J$ near the initial tip.
+
+\section{The exact Hessian and both volume factors}
+\label{sec:growth}
+
+For $0<y\le1/4$, put $L_y=\log(K/y)$. Substitution $r=ye^{-z}$ in
+\eqref{eq:profile} gives the exact formula
+\begin{equation}
+ \frac{h_0(y)}y=\mathcal A_\alpha(L_y),\qquad
+ \mathcal A_\alpha(L)=\int_0^\infty e^{-z}(L+z)^\alpha\dd z.
+ \label{eq:moment}
+\end{equation}
+Taylor's formula, with
+$|\partial_z^2(L+z)^\alpha|\le C_\alpha L^{\alpha-2}$ for $z\ge0$, yields
+\begin{equation}
+ \mathcal A_\alpha(L)=L^\alpha+\alpha L^{\alpha-1}
+                              +O_\alpha(L^{\alpha-2}).
+ \label{eq:momentasymptotic}
+\end{equation}
+The error follows after integrating $z^2e^{-z}$ and is uniform for large
+$L$. Let
+\begin{equation}
+ \ell(t)=\log(K/r(t));\qquad
+ \lambda t\mathcal A_\alpha(\ell(t))=1,\qquad
+ \ell(t)\longrightarrow\infty\quad(t\downarrow0).
+ \label{eq:ell}
+\end{equation}
+Decrease $T_0$ so that $3r(t)<1/4$ throughout the times in question.
+
+\begin{lemma}[Concentration band]
+\label{lem:band}
+Uniformly for $y=\rho r(t)$, $2\le\rho\le3$, as $t\downarrow0$,
+\begin{equation}
+ \begin{split}
+ J(t,y)&=\frac{\alpha(1+\log\rho)}{\ell}+O(\ell^{-2}),\\
+ \frac{X(t,y)-v_at}{y}
+       &=\frac{\alpha\log\rho}{\ell}+O(\ell^{-2}).
+ \end{split}
+ \label{eq:band}
+\end{equation}
+In particular $J\asymp\ell^{-1}$ and
+$d:=X(t,y)-v_at\asymp y/\ell>0$ on this band.
+\end{lemma}
+\begin{proof}
+The exact formulas are
+\[
+ J=1-\frac{(\ell-\log\rho)^\alpha}{\mathcal A_\alpha(\ell)},\qquad
+ \frac d y=1-\frac{\mathcal A_\alpha(\ell-\log\rho)}
+                         {\mathcal A_\alpha(\ell)}.
+\]
+Insert \eqref{eq:momentasymptotic} and expand in the bounded quantity
+$\log\rho$. The two numerators respectively give the coefficients
+$\alpha(1+\log\rho)$ and $\alpha\log\rho$. Both are bounded above and
+away from zero on $[2,3]$.
+\end{proof}
+
+\begin{proposition}[Divergence of the local endpoint norm]
+\label{prop:growth}
+For the fixed datum and its local solution constructed above, there are
+$c>0$ and $t_0>0$ such that
+\begin{equation}
+ \|\Phi(t)\|_{H^2(D_t)}^2
+           \ge c\lambda^2\ell(t)^{2\alpha+2}\log(3/2)
+                       \quad(0<t<t_0).
+ \label{eq:normgrowth}
+\end{equation}
+In particular these norms tend to infinity as $t\downarrow0$, although
+each fixed positive-time norm is finite.
+\end{proposition}
+\begin{proof}
+Since $\Phi_s=f'/J$ and $\partial_s=J^{-1}\partial_y$, differentiating
+the Jacobian, rather than treating it as constant, gives
+\begin{equation}
+ \begin{split}
+ \Phi_{ss}
+ &=\frac{f''-t v''(f)(f')^3}{J^3}\\
+ &=-\frac{\lambda b_0'}{v'(f)J^3}
+       -\frac{v''(f)\lambda^2 b_0^2}{v'(f)^3J^2}.
+ \end{split}
+ \label{eq:hessian}
+\end{equation}
+For example the first equality follows from
+$J_y=t(v''(f)(f')^2+v'(f)f'')$; the $tv'f'f''$ terms cancel in
+$f''J-f'J_y$. The second equality uses \eqref{eq:fderivatives} and
+$1-\lambda t b_0=J$.
+
+On the band of \cref{lem:band},
+$|b_0'|=\alpha L_y^{\alpha-1}/y$ and $b_0=L_y^\alpha$.
+The first term in the last line of \eqref{eq:hessian} has absolute value
+at least $c\lambda\ell^{\alpha+2}/y$, whereas the second is at most
+$C\lambda^2\ell^{2\alpha+2}$. Their ratio is at most
+$C\lambda y\ell^\alpha$, which tends to zero uniformly on the band.
+All coefficient bounds here are fixed before $t\downarrow0$, including
+the positive lower bound for $|v'|$. Decreasing $t_0$ therefore gives
+\begin{equation}
+                  |\Phi_{ss}|\ge c\lambda\ell^{\alpha+2}/y.
+ \label{eq:hessianlower}
+\end{equation}
+This remains valid when $v''=0$, because $b_0'$ is nonzero.
+
+The Euclidean transverse area of $D_t$ at $s=X(t,y)$ is exactly
+\begin{equation}
+ A_t(X)=\pi\bigl(2R(1-t)d-d^2\bigr)\ge c_R y/\ell,
+ \qquad ds=J\dd y\ge c\ell^{-1}\dd y.
+ \label{eq:evolvedarea}
+\end{equation}
+The area bound follows from $t<1/2$ and $d\to0$. This band lies inside
+the slice because $0<d<2R(1-t)$. As $e$ is a unit vector, its directional
+Hessian is controlled by the full original-coordinate spatial Hessian.
+Using both factors in \eqref{eq:evolvedarea},
+\begin{align*}
+ \|\Phi(t)\|_{H^2(D_t)}^2
+ &\ge c\int_{2r(t)}^{3r(t)}
+ \frac{\lambda^2\ell^{2\alpha+4}}{y^2}
+                 \frac y\ell\frac{\dd y}\ell\\
+ &=c\lambda^2\ell^{2\alpha+2}\log(3/2).
+\end{align*}
+This proves the assertion. The calculation uses spatial volume directly;
+there is no ray restriction of a bulk norm or frequency summation.
+\end{proof}
+
+\section{Smooth comparison on compact spacelike caps}
+\label{sec:comparison}
+
+We prove the precise local agreement needed for $\pa$. This is a smooth
+stability argument with constants depending on a fixed compact cap. It is
+not an endpoint difference estimate. The role of this argument parallels
+\cite[Lemma 1.7, p.~608; Appendix I, pp.~618--621]{Lindblad1998}, but the
+operator and the cone geometry below are derived for \eqref{eq:main}.
+
+\begin{lemma}[Complete covariant difference identity]
+\label{lem:difference}
+If $U$ and $V$ are smooth solutions of \eqref{eq:main}, then $w=U-V$
+satisfies
+\begin{equation}
+ \begin{split}
+ \Box_{g(U)}w={}&[q(V)-q(U)]^{ab}\partial_{ab}V
+       -C^{ab}(U)\partial_aV\partial_bw\\
+ &\hspace{1.5em}-[C(U)-C(V)]^{ab}\partial_aV\partial_bV.
+ \end{split}
+ \label{eq:difference}
+\end{equation}
+\end{lemma}
+\begin{proof}
+Subtract \eqref{eq:expanded} for $U,V$. The reduced quadratic difference
+is $-C(U)(2\,dV\,dw+dw\,dw)-[C(U)-C(V)]dV\,dV$.
+For a test scalar $w$ in the metric $g(U)$,
+\[
+          \Box_{g(U)}w=q^{ab}(U)\partial_{ab}w
+                       +C^{ab}(U)\partial_aU\partial_bw.
+\]
+Adding this connection term cancels one $dV\,dw$ and all $dw\,dw$,
+which proves \eqref{eq:difference}.
+\end{proof}
+
+\begin{lemma}[Local convergence of smooth solutions]
+\label{lem:comparison}
+Let $V$ be a smooth solution on the relative open domain $D$ in
+\eqref{eq:domain}, taking values in $I_a$. Let $U_j$ be smooth solutions
+on a common interval $[0,\tau]\times\R^3$. Suppose their two initial
+data converge to those of $V$ in every smooth seminorm on compact subsets
+of $\Omega$. Then
+\begin{equation}
+        U_j\longrightarrow V\quad\hbox{in }C^\infty_{\mathrm{loc}}
+             (D\cap\{0\le t<\tau\}).
+ \label{eq:localconvergence}
+\end{equation}
+\end{lemma}
+\begin{proof}
+Fix $t_*<\min(T_0,\tau)$ and an interior point $x_*$ of $D_{t_*}$.
+Let $\gamma=R(1-t_*)-|x_*-Re-bt_*|>0$. Choose $r_*,\delta>0$ with
+$r_*+\delta t_*<\gamma$. On $0\le s\le t_*$ define
+\begin{equation}
+ B_s=B\bigl(x_*+b(s-t_*),\ r_*+(R+\delta)(t_*-s)\bigr).
+ \label{eq:cap}
+\end{equation}
+The closed balls are compactly contained in $D_s$ with a uniform margin:
+their center minus $Re+bs$ is independent of $s$, and their radius exceeds
+$r_*$ but uses less than the available margin. Their initial base is a
+compact subset of $\Omega$. Every derivative of the fixed $V$ is bounded
+on this closed cap.
+
+At a lateral boundary point let $n$ be its Euclidean outward unit spatial
+normal. The outward spacetime conormal is
+\begin{equation}
+             \eta=(R+\delta-b\cdot n,n).
+ \label{eq:conormal}
+\end{equation}
+For every causal velocity $w_c\in K(V)$, \eqref{eq:tangent} implies
+\begin{equation}
+                    \eta(1,w_c)=R+\delta+n\cdot(w_c-b)\ge\delta.
+ \label{eq:strictflux}
+\end{equation}
+Thus the lateral hypersurface is strictly spacelike, with the orientation
+giving outgoing flux. Uniform continuity of the causal ellipsoids on a
+compact field range preserves a lower bound $\delta/2$ for $g(U_j)$
+whenever $\|U_j-V\|_{C^0}$ on the cap is sufficiently small. This condition
+will follow from a high-regularity bootstrap; no bound outside the cap is
+used.
+
+Put $w_j=U_j-V$, choose an integer $m\ge5$, and commute
+\eqref{eq:difference} with spatial Cartesian derivatives $D_x^I$,
+$|I|\le m$. For a scalar $\psi$ use the massive stress tensor
+\begin{equation}
+ Q_{ab}[\psi]=\partial_a\psi\partial_b\psi
+  -\tfrac12 g_{ab}(U_j)
+       \bigl(q^{cd}(U_j)\partial_c\psi\partial_d\psi+\psi^2\bigr).
+ \label{eq:stress}
+\end{equation}
+Its covariant divergence is
+$(\Box_{g(U_j)}\psi-\psi)\partial_b\psi$.
+Let $N_j$ be the future unit normal to the original time slices.
+The current $-Q[\psi]^a{}_bN_j^b$ is future causal, so its contraction
+with \eqref{eq:conormal} is nonnegative under the preceding bootstrap.
+This holds also for the mass term. It avoids requiring the coordinate
+vector $\partial_t$ to be timelike.
+
+Sum the slice energies $\int_{B_s}Q[D_x^Iw_j](N_j,N_j)\dd V_{g(U_j),s}$
+over $|I|\le m$ and call the result $E_m(s)$. On a compact field range
+with uniform spacelike-slice constants it is uniformly equivalent to
+\begin{equation}
+ \mathcal E_m(s)=\|w_j(s)\|_{H^{m+1}(B_s)}^2
+                         +\|\partial_tw_j(s)\|_{H^m(B_s)}^2.
+ \label{eq:highenergy}
+\end{equation}
+The mass term controls the zero-order part as well. The radii of $B_s$
+lie in a fixed compact subinterval of $(0,\infty)$, so Sobolev and product
+constants on these balls are uniform.
+
+Here are the derivative counts for the energy inequality. The right side
+$S$ of \eqref{eq:difference} is linear in $(w_j,dw_j)$, with coefficients
+smooth in $(U_j,V)$ and derivatives of $V$ through order two: use, for
+example, $q(U_j)-q(V)=w_j\int_0^1 q'(V+\theta w_j)\dd\theta$.
+Under $\mathcal E_m\le1$ and a sufficiently small field-range bootstrap,
+the usual integer Leibniz estimates and Sobolev embedding give
+\begin{equation}
+                  \|S\|_{H^m(B_s)}\le C\mathcal E_m(s)^{1/2}.
+ \label{eq:sourcebound}
+\end{equation}
+The constant depends on $V$ through order $m+2$ and on fixed coefficient
+bounds, not on higher norms of $U_j$.
+
+The commutators of $D_x^I$ with $\Box_{g(U_j)}$ are sums of
+\begin{equation}
+ \begin{split}
+ &(D_x^{I_1}q(U_j))\,\partial^2D_x^{I_2}w_j,\\
+ &D_x^{I_1}(C(U_j)dU_j)\,\partial D_x^{I_2}w_j,
+       \qquad I_1+I_2=I,\quad |I_1|\ge1.
+ \end{split}
+ \label{eq:commutators}
+\end{equation}
+In the first line $|I_2|\le m-1$; the only apparently uncounted term is a
+second time derivative. Solve \eqref{eq:difference} for
+$\partial_t^2w_j$ using the uniformly nonzero $q^{00}(U_j)$. Leibniz
+estimates then give
+\begin{equation}
+                \|\partial_t^2w_j\|_{H^{m-1}(B_s)}
+                         \le C\mathcal E_m(s)^{1/2}.
+ \label{eq:ttbound}
+\end{equation}
+Every spatial or mixed derivative is already counted in
+\eqref{eq:highenergy}. In the second line of \eqref{eq:commutators}, at
+most $m+1$ derivatives fall on $U_j=V+w_j$, with at most one time
+derivative. These are again counted in \eqref{eq:highenergy}. For the
+products, put a factor with few derivatives in $L^\infty$ and use the
+integer Sobolev product inequality for the intervening orders. Since
+$m\ge5$, it also controls the $L^\infty$ norms of the low second
+derivatives appearing after \eqref{eq:ttbound}. Thus the total commutator
+$L^2$ norm is at most $C\mathcal E_m^{1/2}$.
+
+Apply the divergence theorem to these currents on the cap. The lateral
+flux is nonnegative by \eqref{eq:strictflux}. The interior terms are the
+commuted equation paired with $N_jD_x^Iw_j$, the harmless mass term, and
+$Q^{ab}[D_x^Iw_j]\nabla_a(N_j)_b$. The last coefficient depends only on
+first derivatives of $U_j$ and the metric family; it is bounded by the
+same bootstrap. Consequently
+\begin{equation}
+             E_m(s)\le C E_m(0)+C\int_0^s E_m(r)\dd r.
+ \label{eq:gronwall}
+\end{equation}
+All constants are uniform in $j$ while the bootstrap holds. They may
+depend on the fixed cap, its margin $\delta$, $m$, and the smooth $V$.
+
+The initial smooth convergence on the compact base implies $E_m(0)\to0$.
+Gronwall gives a bound strictly improving any fixed sufficiently small
+bootstrap threshold for large $j$. Continuity and existence of the smooth
+$U_j$ on the full interval extend the bound through $s=t_*$. Hence
+$E_m\to0$ on this cap. Repeating at every finite order gives all spatial
+and first-time derivative convergence; solving the equation recursively
+for higher time derivatives gives full smooth convergence. Covering
+compact targets by finitely many such caps proves
+\eqref{eq:localconvergence}.
+\end{proof}
+
+\section{Proofs of the obstruction theorems}
+\label{sec:proofs}
+
+\begin{proof}[Proof of \cref{thm:fixed}]
+Construct $(F,G)$ by \cref{lem:data}. Suppose a distribution $u$ has
+property $\pa$ and belongs to $L^\infty((0,T);H^2(\R^3))$ for some $T>0$.
+Choose $0<\tau<\min(T,T_0)$ and its approximating solutions from
+\cref{def:pa}. On compact subsets of $\Omega$, convolution of the data
+converges in every smooth seminorm to the data of $\Phi$. Indeed, for
+sufficiently small smoothing scales the convolution samples only a
+neighborhood on which both data are smooth. By \cref{lem:comparison},
+$u_j\to\Phi$ smoothly on compact subsets of $D\cap\{t<\tau\}$.
+Uniqueness of distributional limits therefore gives
+\begin{equation}
+                   u=\Phi\quad\hbox{as distributions on }D\cap\{t<\tau\}.
+ \label{eq:agreement}
+\end{equation}
+
+Both sides are locally integrable. By a countable compact exhaustion and
+Fubini, their equality holds on almost every time slice. On such a slice,
+the restriction of $u(t)\in H^2(\R^3)$ equals $\Phi(t)$ on $D_t$, and
+their weak spatial derivatives there agree. Hence \cref{prop:growth} gives
+\[
+ \|u(t)\|_{H^2(\R^3)}\ge\|\Phi(t)\|_{H^2(D_t)}
+                  \ge c\lambda\ell(t)^{\alpha+1}
+\]
+for almost every sufficiently small $t>0$. Since this lower bound tends
+to infinity throughout a punctured time interval, it contradicts the
+essential $L^\infty$ bound. This uses no equation for $u$ and no passage
+of a nonlinear product to a weak limit.
+\end{proof}
+
+\begin{proof}[Proof of \cref{thm:small}]
+Fix a compact interval $J_0\Subset I$ containing a neighborhood of zero.
+On $J_0$, the coefficient and hyperbolicity bounds are uniform. In
+\eqref{eq:coneconstants} we may bound $C_0$ and $M$ uniformly for every
+$z\in J_0$ and $e\in S^2$. Let $V_2$ be a uniform bound for $|v''(z,e)|$.
+At any interior state $a$ and direction $e$ with $v'(a,e)\ne0$, put
+$m=|v'(a,e)|/2$. Choose the one-sided interval in \eqref{eq:window} short
+enough that
+\begin{equation}
+                       d_a\le \frac{m}{1+M^2}.
+ \label{eq:uniformwindow}
+\end{equation}
+Then $2M^2d_a/m\le2$, so a single
+$R\ge\max(C_0,1)$ satisfies \eqref{eq:radius} for every selected state
+and direction, however small $m$ is. The translating velocities $b$ are
+uniformly bounded. All initial balls have radius $R$ and centers $Re$.
+Translating one fixed ball extension and one fixed cutoff supplies
+extension constants independent of $a,e$, with all supports in one ball
+$B_*$ about the origin. No rescaling by $m$ is made in space.
+
+The weighted integrals \eqref{eq:weighted} and
+\eqref{eq:fderivatives} now imply the uniform estimate
+\begin{equation}
+ \|F\|_{H^2}+\|G\|_{H^1}
+   \le C\left(|a|+\frac{\lambda}{m}
+                         +(1+V_2)\frac{\lambda^2}{m^3}\right).
+ \label{eq:uniformdata}
+\end{equation}
+For the zero-order profile use $|f-a|\le\lambda\|h_0\|_\infty/m$.
+The additional differentiated velocity term is
+$v'(f)(f')^2=\lambda^2 b_0^2/v'(f)$; its cost $C\lambda^2/m$ is absorbed
+by \eqref{eq:uniformdata}, since $m$ is uniformly bounded above on
+$J_0\times S^2$. The coefficient $C$ is independent of the selected
+$a,e,m,d_a,\lambda$. The value range is ensured by
+$\lambda\|h_0\|_\infty<m d_a$ and by a sufficiently small global
+$H^2$ perturbation in \eqref{eq:extension}.
+
+The hypothesis and \cref{lem:rigidity} imply there are $a_n\to0$ and
+$e_n\in S^2$ with $v'(a_n,e_n)\ne0$. Otherwise all speed derivatives
+would vanish throughout some neighborhood of zero, forcing conformality
+there. If a speed already varies at zero, a constant sequence $a_n=0$
+is allowed. Choose $m_n,d_n$ as above. With $H_0=\|h_0\|_\infty>0$, one
+explicit permissible amplitude choice is
+\begin{equation}
+ 0<\lambda_n\le\min\left\{
+       \frac{m_nd_n}{2H_0},\ \frac{m_n}{n},\ \frac{m_n^{3/2}}{n}
+                       \right\}.
+ \label{eq:amplitudes}
+\end{equation}
+It ensures $\lambda_n/m_n\to0$ and
+$\lambda_n^2/m_n^3\to0$ regardless of the rate at which $m_n$ tends to
+zero. Formula \eqref{eq:uniformdata} proves that the norms tend to zero.
+The supports lie in $B_*$. For each fixed $n$, \cref{thm:fixed} excludes
+a bounded-$H^2$ $\pa$ limit. The constants in that proof are fixed before
+its $t\downarrow0$ limit; no uniform singular time in $n$ is needed.
+Discarding finitely many terms secures the common compact field range
+near zero and gives \eqref{eq:small} for any specified $\varepsilon$.
+\end{proof}
+
+\begin{proof}[Proof of \cref{cor:conformal}]
+The first assertion is the contrapositive of \cref{thm:small}. For the
+second, \cref{thm:fixed} implies that every speed derivative vanishes at
+every state, and \cref{lem:rigidity} integrates this condition on $I$.
+\end{proof}
+
+\section{Smooth approximations and classical lifespan}
+\label{sec:persistence}
+
+There is a related obstruction to a common-time theory that preserves
+smoothness for smooth initial data. It uses a particular strongly
+convergent smooth approximation; it is distinct from assuming that a
+rough solution satisfies $\pa$.
+
+\begin{proposition}[Smooth persistence obstruction]
+\label{prop:persistence}
+The amplitudes in the preceding construction can be chosen so that its
+datum $(F,G)$ is the strong $H^2\times H^1$ limit of compactly supported
+smooth data $(F_\epsilon,G_\epsilon)$ with the following property. Every
+full-space classical solution for these smooth data has maximal forward
+classical lifespan at most
+\begin{equation}
+ T_\epsilon\le k_\epsilon^{-1},\qquad
+ k_\epsilon=\lambda[\log(K/\epsilon)]^\alpha\longrightarrow\infty.
+ \label{eq:lifespan}
+\end{equation}
+Thus there is no neighborhood of $(F,G)$ on which an endpoint existence
+theory has one positive common time and smooth persistence on that entire
+time interval for every smooth datum in the neighborhood.
+\end{proposition}
+\begin{proof}
+Choose a positive smooth function $p$ on $[0,\infty)$ equal to $1$ on
+$[0,1]$ and to its argument on $[2,\infty)$, with $p\ge1$ and bounded
+derivative. Define
+\begin{equation}
+ \begin{aligned}
+ b_\epsilon(y)&=\chi(y)
+       \left[\log\frac{K}{\epsilon p(y/\epsilon)}\right]^\alpha,
+       & B_\epsilon&=[\log(K/\epsilon)]^\alpha,\\
+ h_\epsilon(y)&=\int_0^y b_\epsilon(r)\dd r,
+       & f_\epsilon(y)&=v^{-1}(v_a-\lambda h_\epsilon(y)).
+ \end{aligned}
+ \label{eq:regularization}
+\end{equation}
+The logarithmic expression is evaluated only on the cutoff support and
+$b_\epsilon$ is zero elsewhere. Take $\epsilon$ small. These functions
+are smooth on $[0,2R]$;
+$0\le b_\epsilon\le B_\epsilon$, $b_\epsilon=B_\epsilon$ for
+$0\le y\le\epsilon$, and $b_\epsilon=b_0$ for $y\ge2\epsilon$.
+Their primitives are uniformly bounded and converge uniformly to $h_0$.
+Choose the initial $\lambda$ with enough margin that all values in
+\eqref{eq:regularization} remain in $I_a$.
+
+To check strong convergence at the endpoint, the only changing region is
+$0<y<2\epsilon$. For each finite $p_0$, the weighted integral of
+$|b_\epsilon-b_0|^{p_0}$ tends to zero against $y\dd y$, by the
+exponential integrability of logarithmic powers. On $[0,\epsilon]$,
+$b_\epsilon'=0$; the omitted derivative tail has squared weighted norm
+$O([\log(K/\epsilon)]^{2\alpha-1})$. On $[\epsilon,2\epsilon]$,
+\[
+ |b_\epsilon'|+|b_0'|
+       \le C\epsilon^{-1}[\log(K/\epsilon)]^{\alpha-1},
+\]
+so its squared weighted norm is
+$O([\log(K/\epsilon)]^{2\alpha-2})$. Both tend to zero. Hence
+\begin{equation}
+ b_\epsilon\to b_0\text{ in }L^2(y\dd y)\cap L^4(y\dd y),\qquad
+ b_\epsilon'\to b_0'\text{ in }L^2(y\dd y).
+ \label{eq:weightedconvergence}
+\end{equation}
+The formulas \eqref{eq:fderivatives}, with the regularized functions,
+and uniform convergence of their coefficients imply convergence of the
+local data in $H^2(\Omega)\times H^1(\Omega)$. Use exactly the extension
+operator and cutoff of \eqref{eq:extension}. Its simultaneous smooth and
+Sobolev bounds give compactly supported smooth $(F_\epsilon,G_\epsilon)$
+converging strongly to $(F,G)$.
+
+For $0\le t<1/k_\epsilon$, the regularized map
+$X_\epsilon=y+t v(f_\epsilon(y))$ has
+$J_\epsilon=1-\lambda t b_\epsilon\ge1-k_\epsilon t>0$ and maps
+$[0,\infty)$ onto $[v_at,\infty)$. It defines a smooth local solution on
+$D\cap\{t<1/k_\epsilon\}$. Any full-space classical solution with these
+data agrees with it there: the proof of \cref{lem:comparison} with zero
+initial difference gives smooth local uniqueness on compact caps.
+
+Fix $y_0=\epsilon/2$ and put $\delta(t)=1-k_\epsilon t$. Along the points
+whose longitudinal coordinate is $X_\epsilon(t,y_0)$ and whose transverse
+coordinate is $t(b-(e\cdot b)e)$, the distance from the left support plane
+is $\delta(t)y_0$. Once $1/k_\epsilon<T_0<1/2$ and $\epsilon$ is small,
+these points lie in $D_t$ for every $t<1/k_\epsilon$. On them
+\begin{equation}
+ \partial_s\Phi_\epsilon
+   =\frac{f_\epsilon'(y_0)}{\delta(t)}
+   =-\frac{k_\epsilon}{v'(f_\epsilon(y_0))\delta(t)}.
+ \label{eq:smoothcollapse}
+\end{equation}
+This tends to infinity in absolute value as $t\uparrow1/k_\epsilon$,
+while the spacetime points converge to a finite point. A full-space
+classical solution existing beyond that time would have bounded first
+derivatives near the point, a contradiction. Earlier breakdown elsewhere
+only shortens the lifespan. Strong convergence of the initial data and
+\eqref{eq:lifespan} give the final assertion.
+\end{proof}
+
+\section{Reference-state null structure and the remaining solution-class gap}
+\label{sec:scope}
+
+Consider the explicit diagonal family
+\begin{equation}
+ g(z)=-\dd t^2+(1+z^2)^{-2}\dd x_1^2+\dd x_2^2+\dd x_3^2.
+ \label{eq:example}
+\end{equation}
+It has $g(0)$ equal to the Minkowski metric and $g'(0)=0$. Thus the
+classical reference-state null criterion
+\begin{equation}
+ g'_{ab}(0)\ell^a\ell^b=0
+             \quad\hbox{for every }g(0)\hbox{-null vector }\ell
+ \label{eq:referencenull}
+\end{equation}
+holds. In the conventions of Speck's discussion, this is the vanishing
+of the reference-state null contraction of $G=g'$; see
+\cite[Section 1.4, (1.4.1a)--(1.4.1c), (1.4.4), Remarks 1.4.1--1.4.2]{Speck2014}
+in version arXiv:1407.6320v1, printed pp.~8--10. In contrast,
+\[
+       v(z,e_1)=1+z^2,\qquad v'(z,e_1)=2z,
+\]
+so \cref{thm:small} applies. There are arbitrarily small compact endpoint
+data with the stated proper-solution obstruction, despite
+\eqref{eq:referencenull}.
+
+The high-regularity small-data global-existence theory discussed in that
+source imposes more than small $H^2\times H^1$ norm. It therefore does not
+give global smooth solutions for the concentrated data here.
+\Cref{prop:persistence} displays their classical lifespan obstruction
+directly. This construction uses characteristic degeneration; it does not
+claim a new breakdown mechanism avoiding it. Nor does the single-state
+condition \eqref{eq:referencenull} imply $g'(z)$ vanishes on the actual
+null cone at every state. The latter condition would force conformality
+by \cref{lem:rigidity}.
+
+The small-data theorem also allows cone change that is infinitely flat at
+zero. For instance replace $1+z^2$ in \eqref{eq:example} by
+$1+\eta(z)$, where $\eta(0)=0$ and $\eta(z)=e^{-1/z^2}$ for $z\ne0$.
+All derivatives of the perturbation vanish at zero, but the family is not
+conformal on any neighborhood. The amplitude choice
+\eqref{eq:amplitudes} pays for the very small nonzero speed derivatives
+at neighboring states.
+
+There remains a precise gap if one wishes to remove $\pa$. One would
+need a weak--strong local uniqueness statement: an admissible solution
+$u\in C_tH^2\cap C^1_tH^1$ with the same initial data as a smooth $V$ on
+a causal cap must equal $V$ there. A sufficient difference estimate would
+be a Gronwall inequality for the $H^1\times L^2$ difference energy, with
+constants depending on the endpoint norm of $u$, smooth norms of $V$,
+the cap, and coefficient bounds, but not higher derivatives of $u$.
+The smooth proof in \cref{sec:comparison} does not provide this estimate.
+For example its rough bulk term would only give
+\begin{equation}
+ \int |\partial u|\,|\partial w|^2\dd x
+ \le \|\partial u\|_6\|\partial w\|_{12/5}^2
+ \le \|\partial u\|_6\|\partial w\|_2^{3/2}
+                            \|\partial w\|_6^{1/2}.
+ \label{eq:roughgap}
+\end{equation}
+With endpoint bounds this is proportional to the three-quarter power of
+the squared difference energy, not its first power. This calculation
+identifies a missing estimate; it does not disprove weak--strong
+uniqueness. No conclusion about arbitrary distributional endpoint
+solutions is drawn from it.
+
+Finally, conformality near zero is a necessary condition within the stated
+proper solution class, not a sufficiency theorem proved here. Families
+conformal on a neighborhood of zero but changing cones farther away are
+outside \cref{thm:small}, though a varying state still triggers
+\cref{thm:fixed}. Metrics depending on $\partial\phi$, additional source
+terms, and restricted data classes require separate arguments.
+
+\appendix
+\section{Source and proof-status record}
+\label{sec:record}
+
+The main results are proposed proofs, awaiting independent mathematical
+review. In the project's claim ledger, \cref{thm:fixed,thm:small} are
+M11 and M12, tagged \emph{conditional} on their specified solution class.
+The simple-wave and difference formulas are the smooth identities M09
+and A03; cone rigidity is M01. The classical-persistence assertion records
+the consequence attached to M10. These tags do not substitute for any
+step of the proofs above.
+
+The three source inputs have the following limited roles.
+\begin{enumerate}
+\item \textbf{Lindblad, published 1998 version.}
+Definition 1.1 (p.~606) motivates proper solutions; Lemma 1.7 (p.~608)
+and its proof (pp.~618--621) motivate comparison on smooth causal caps.
+Theorem 1.2 concerns its stated model family, rather than the general
+covariant equation here. The source uses the opposite flat wave-operator
+sign and a reduced principal-operator convention. Its Theorem 1.8
+(p.~608) has an infinite local norm at positive times, whereas
+\cref{prop:growth} has finite norms at each positive time diverging as
+$t\downarrow0$. The primary text was inspected at pp.~605--612 and
+618--622; its intervening geometric argument was not fully audited.
+No theorem is transferred by analogy.
+\item \textbf{Lu--Yao, arXiv:2211.15567v1, 28 November 2022.}
+Theorem 26(ii) and Lemma 27(i), printed p.~15, with construction (37),
+p.~16, supply the simultaneous compactly supported smooth/Sobolev
+extension on a bounded smooth domain. Theorem 1(ii), p.~1, is the
+half-space input. The statements and domain reduction were checked;
+the full half-space proof was not independently audited.
+\item \textbf{Speck, arXiv:1407.6320v1.}
+Section 1.4, printed pp.~8--10, supplies the reference-state null-condition
+dictionary used in \cref{sec:scope}. The version bears a 23 July 2014
+arXiv margin date and 24 July 2014 title-page date. The introductory
+regularity discussion on printed p.~2 distinguishes its smooth small-data
+setting. No optimal global regularity threshold is attributed here.
+\end{enumerate}
+
+Finite symbolic regressions in the accompanying project check the
+covariant cancellation, the difference identity, the Hessian and optical
+normalizations, and selected logarithmic and cone formulas. Numerical
+regressions check finitely many asymptotic cases. They do not prove the
+comparison lemma, uniform localization, or the general PDE result, and
+they are not independent mathematical review. The analytic constants,
+boundary signs, and order of approximation limits have been specified in
+the manuscript so those steps can be reviewed directly.
+
+\printbibliography[heading=bibintoc,title={References}]
+\end{document}

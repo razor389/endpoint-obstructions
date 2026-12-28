@@ -1,0 +1,65 @@
+\begin{theorem}[Conformal endpoint well-posedness]
+\label{thm:conformal-endpoint-positive}
+Suppose an open interval $J\subset I$ containing zero satisfies
+\begin{equation}
+ g(z)=\vartheta(z)g_\circ,\qquad g_\circ=g(0),\qquad
+ \vartheta\in C^\infty(J),\quad\vartheta>0.
+ \label{eq:conformal-class}
+\end{equation}
+Let $(F,G)\in H^2(\R^3)\times H^1(\R^3)$ be compactly supported,
+with $F(\R^3)$ contained in a compact interval $K\Subset J$.
+There are $T>0$, a compact interval $K_*\Subset J$, and a solution of
+\eqref{eq:scalar-densitized-weak} with these initial traces, all values
+in $K_*$, and
+\begin{equation}
+ u\in\mathcal X_T:=C([0,T];H^2)\cap C^1([0,T];H^1),\qquad
+ \|u\|_{\mathcal X_T}
+ =\sup_{0\le t\le T}(\|u(t)\|_{H^2}+\|u_t(t)\|_{H^1}).
+ \label{eq:conformal-topology}
+\end{equation}
+It is unique among solutions in this class with the same traces while
+the compared solutions stay in compact subintervals of $J$. Near each
+fixed datum, the solution map is locally Lipschitz into $\mathcal X_T$
+on a common interval and with a common compact range.
+
+For the exact mollifications
+$(F_\epsilon,G_\epsilon)=(\rho_\epsilon*F,\rho_\epsilon*G)$ of
+\cref{c:def:pa}, every sufficiently small $\epsilon$ has a smooth
+solution $u_\epsilon$ on this same interval, with values in $J$, and
+\begin{equation}
+ \|u_\epsilon-u\|_{\mathcal X_T}\longrightarrow0.
+ \label{eq:conformal-strong-pa}
+\end{equation}
+In particular $u$ is a proper endpoint solution. Higher integer Sobolev
+regularity persists on the same interval, and smooth compact data give
+smooth solutions.
+
+There are also $\delta_*,T_*>0$, depending only on a fixed conformal
+neighborhood and its coefficients, for which all compact data of norm
+$\|F\|_{H^2}+\|G\|_{H^1}<\delta_*$ have these properties on
+$[0,T_*]$, in a common compact field range. These constants are
+independent of the spatial support.
+\end{theorem}
+
+\begin{corollary}[Universal proper endpoint solvability]
+\label{cor:conformal-endpoint-characterization}
+The following are equivalent:
+\begin{enumerate}[label=(\roman*)]
+\item Every sufficiently small admissible compact $H^2\times H^1$
+datum admits a proper local endpoint solution.
+\item The family $g$ is conformal to $g(0)$ on some open interval
+containing zero.
+\end{enumerate}
+Likewise, every compact $H^2\times H^1$ datum whose initial field has
+range in a compact subinterval of $I$ admits such a solution if and
+only if $g$ is conformal to $g(0)$ throughout $I$.
+\end{corollary}
+
+The quantifier is over every datum in the indicated class; this is not
+a criterion for solvability of an individual datum. The positive proof,
+given in \cref{sec:conformal-endpoint-converse}, uses an elementary exact
+change of dependent variable, with no change of coordinates. Its
+uniqueness assertion needs no approximation property for a competing
+solution within the conformal range. It does not remove that property
+from either negative theorem.
+

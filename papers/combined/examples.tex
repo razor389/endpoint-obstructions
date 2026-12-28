@@ -1,0 +1,93 @@
+\section{Changing cones without simple-wave steepening}
+\label{d:sec:exception}
+
+For the scalar equation, constant support speeds in every direction
+force conformality. For the gradient equation, \eqref{d:eq:gn} tests
+the speed only along $p'=(-V,e)$. Two examples show how much freedom
+this leaves. Both have changing cones. Only the first admits a Lagrangian
+depending on the gradient alone, even up to a scalar multiplier near zero.
+
+\subsection{Timelike minimal graphs}
+
+Let $m$ be Minkowski, raise indices with $m$ and put
+\begin{equation}
+ D=1+m^{\alpha\beta}p_\alpha p_\beta>0,
+ \qquad h_{\alpha\beta}=m_{\alpha\beta}+p_\alpha p_\beta,
+ \qquad q^{\alpha\beta}=m^{\alpha\beta}-\frac{p^\alpha p^\beta}{D}.
+                                                        \label{d:eq:minimal}
+\end{equation}
+Let $k=p^\alpha\xi_\alpha$ and $r=m^{\alpha\beta}\xi_\alpha\xi_\beta$.
+Differentiating in the state direction $\xi$ gives
+\begin{equation}
+ \mathcal N(p,\xi)=-\frac{2kr}{D}+\frac{2k^3}{D^2}
+             =-\frac{2k}{D}\,q(p)(\xi,\xi).        \label{d:eq:minimalnull}
+\end{equation}
+Thus $V'=0$ along every compatible curve, even at a nonzero background.
+Yet at $p=(0,b,0,0)$ the speed in direction $e_1$ is
+$(1+b^2)^{-1/2}$. Here the cancellation comes with a variational
+structure. The Hessian of $\sqrt D$ in $p$ is $D^{-1/2}q$ by direct
+differentiation, so the reduced equation is equivalent for smooth
+fields to $\partial_\alpha(p^\alpha/\sqrt D)=0$.
+
+\subsection{An affine family}
+
+\begin{proposition}[Affine null families]
+\label{prop:affine-null}
+Let $q_0$ be a constant Lorentz matrix and let
+$C^{\alpha\beta\gamma}=C^{\beta\alpha\gamma}$ be constant with
+$C^{(\alpha\beta\gamma)}=0$. Then
+\[
+ q^{\alpha\beta}(p)=q_0^{\alpha\beta}+C^{\alpha\beta\gamma}p_\gamma
+\]
+satisfies $\mathcal N(p,\xi)=0$ for every $\xi$, on every admissible
+state set. For example, near $p=0$ the matrix
+\begin{equation}
+ q(p)=
+ \begin{pmatrix}
+  -1+2p_1&-p_0&0&0\\
+  -p_0&1&0&0\\
+  0&0&1&0\\
+  0&0&0&1
+ \end{pmatrix}
+ \label{eq:affine-null-example}
+\end{equation}
+has changing cones and satisfies the all-state condition.
+\end{proposition}
+
+\begin{proof}
+The cubic is $C^{\alpha\beta\gamma}\xi_\alpha\xi_\beta\xi_\gamma$,
+so only the completely symmetric part of $C$ contributes.
+For \eqref{eq:affine-null-example} it is
+$2\xi_0^2\xi_1-2\xi_0\xi_1\xi_0=0$.
+Near zero the matrix is Lorentzian with $q^{00}<0$. In direction
+$e_1$ the root equation is $(2p_1-1)v^2+2p_0v+1=0$. At $p=(0,b,0,0)$
+it gives $v=(1-2b)^{-1/2}$ and $(v_{p_0},v_{p_1})=(v^2,v^3)$.
+Thus $v_{p_1}\ne0$ while $-vv_{p_0}+v_{p_1}=0$.
+\end{proof}
+
+\input{papers/combined/affine-variational}
+
+\subsection{Positive results for minimal surfaces}
+\label{sec:positive-results}
+
+In three space dimensions two results illustrate the role of the
+choice of coordinates. Ai--Ifrim--Tataru prove local well-posedness
+in $H^s\times H^{s-1}$ for timelike graphs in fixed graph coordinates
+when $s>11/4$ and $1+|\nabla\phi_0|^2-\phi_1^2>0$. Their result
+includes continuous dependence, persistence of regularity and uniqueness
+as limits of smooth solutions
+\cite[(1.11)--(1.12), Theorem 1.3, (1.20)]{AiIfrimTataru2021}.
+In particular the index $s=3$ of \cref{d:thm:fixed} lies in this range.
+
+Moschidis--Rodnianski treat timelike minimal submanifolds of arbitrary
+codimension at $s>8/3$. Their parametrized initial submanifold and
+normal velocity on $\mathbb T^3$ are close to flat data in
+$H^s\times H^{s-1}$. Geometric uniqueness holds locally up to a $C^1$
+reparametrization for developments with matching initial normal frames
+and the additional gauge bounds (3.7)--(3.10)
+\cite[Theorems 1.1, 3.2 and 3.3]{MoschidisRodnianski2025}.
+The remark after Theorem~3.3 discusses extension by finite propagation
+to small asymptotically flat data on $\R^3$. Transferring this result
+to a prescribed fixed-graph Sobolev topology would require control
+of composition with the change of coordinates. Both thresholds above
+are strict.

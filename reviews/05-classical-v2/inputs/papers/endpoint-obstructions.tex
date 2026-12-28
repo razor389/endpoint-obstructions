@@ -1,0 +1,93 @@
+\documentclass[11pt,oneside]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,slashed}
+\usepackage{microtype,enumitem,booktabs,array,xcolor,fancyhdr}
+\usepackage[backend=biber,style=numeric,sorting=nyt,giveninits=true]{biblatex}
+\addbibresource{references/references.bib}
+\addbibresource{references/combined.bib}
+\AtEveryBibitem{\iffieldequalstr{eprinttype}{arxiv}{\clearfield{url}\clearfield{urlyear}\clearfield{urlmonth}\clearfield{urlday}}{}}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage[nameinlink,noabbrev]{cleveref}
+\hypersetup{pdftitle={Endpoint obstructions and nonlinear null structure for scalar quasilinear waves}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb R}
+\newcommand{\pa}{\mathrm{PA}_2}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\snabla}{\slashed{\nabla}}
+\DeclareMathOperator{\diam}{diam}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator*{\esssup}{ess\,sup}
+\numberwithin{equation}{section}
+\setlength{\emergencystretch}{2em}
+\setlist{nosep,leftmargin=*}
+\makeatletter
+\renewcommand*\l@subsection{\@dottedtocline{2}{1.5em}{3.3em}}
+\makeatother
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Endpoint obstructions for scalar quasilinear waves}
+\fancyfoot[C]{\thepage}
+\title{Endpoint obstructions and nonlinear null structure\\
+for scalar quasilinear waves}
+\author{}
+\date{Working draft, 27 December 2026}
+\begin{document}
+\thispagestyle{plain}
+\makeatletter
+\begin{center}
+ {\LARGE\@title\par}
+ \vspace{.75em}
+ {\large\@date\par}
+\end{center}
+\makeatother
+\begin{abstract}
+We study local solvability of two scalar wave equations in fixed
+$3+1$ coordinates. We require endpoint solutions with the prescribed traces,
+continuous in the indicated Sobolev spaces. We call them proper if,
+on each shorter interval, smooth full-space solutions from spatial
+mollifications of the data converge to them in distributions along
+some sequence of scales tending to zero.
+For $\Box_{g(\phi)}\phi=0$, every sufficiently small compactly supported
+$H^2\times H^1$ datum admits such a solution if and only if $g$ is
+conformal to $g(0)$ near zero. For the homogeneous reduced equation
+$q^{ab}(\partial\phi)\partial_{ab}\phi=0$, universal small-data proper
+solvability in $H^3\times H^2$ requires the nonlinear null condition
+on the actual characteristic cone at every sufficiently small gradient.
+We leave the converse open.
+
+When either condition fails arbitrarily close to zero, we construct
+arbitrarily small data supported in a fixed ball. No such distributional
+limit has bounded spatial endpoint norm down to time zero. In fact
+that norm cannot be integrable in time. We assume no uniform Sobolev
+bound on the smooth approximants. The proof combines planar simple
+waves, logarithmic concentration and local comparison, even for defects
+vanishing to infinite order at zero. Timelike minimal graphs illustrate
+how the nonlinear null condition permits varying cones.
+\end{abstract}
+{\small\setlength{\parskip}{0pt}\tableofcontents}
+\clearpage
+\input{papers/combined/introduction}
+\clearpage
+\part{The covariant scalar equation}
+\renewcommand{\pa}{\mathrm{PA}_2}
+\input{papers/combined/covariant}
+\clearpage
+\addtocontents{toc}{\protect\clearpage}
+\part{The derivative-dependent equation}
+\renewcommand{\pa}{\mathrm{PA}_3}
+\input{papers/combined/derivative}
+\clearpage
+\part{Null families and the positive problem}
+\input{papers/combined/examples}
+\input{papers/combined/null-families}
+\input{papers/combined/discussion}
+\clearpage
+\printbibliography[heading=bibintoc,title={References}]
+\end{document}

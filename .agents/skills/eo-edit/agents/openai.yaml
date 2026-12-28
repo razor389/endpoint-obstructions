@@ -1,0 +1,4 @@
+interface:
+  display_name: "Endpoint Manuscript Editing"
+  short_description: "Edit the paper while preserving its hypotheses"
+  default_prompt: "Use $eo-edit to tighten the assigned section and compare every affected claim before and after."

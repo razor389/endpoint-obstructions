@@ -1,0 +1,99 @@
+The condition can be expressed without restricting each calculation to
+the cone. Put $Q_p(\xi)=q^{\alpha\beta}(p)\xi_\alpha\xi_\beta$ and
+write $D_\xi=\xi_\gamma\partial_{p_\gamma}$ for a state derivative.
+Thus $\mathcal N=D_\xi Q_p$ with $\xi$ held fixed.
+
+\begin{proposition}[Divisibility of the null cubic]
+\label{prop:null-divisibility}
+For a smooth admissible family in four state dimensions, the all-state
+null condition is equivalent to
+\begin{equation}
+ \mathcal N(p,\xi)=\Lambda_p(\xi)Q_p(\xi),\qquad
+ \Lambda_p(\xi)=\varpi^\gamma(p)\xi_\gamma,
+ \label{eq:null-quotient}
+\end{equation}
+for a unique smooth linear form $\Lambda_p$. If $h=q^{-1}$ and
+\begin{equation}
+ T^{\alpha\beta\gamma}
+ =\tfrac13\bigl(\partial_{p_\gamma}q^{\alpha\beta}
+ +\partial_{p_\alpha}q^{\beta\gamma}
+ +\partial_{p_\beta}q^{\gamma\alpha}\bigr),
+ \qquad
+ \varpi^\gamma=\tfrac12h_{\alpha\beta}T^{\alpha\beta\gamma},
+ \label{eq:null-quotient-contraction}
+\end{equation}
+then the last formula gives this quotient.
+\end{proposition}
+
+\begin{proof}
+At a fixed state, choose a basis for the algebraic calculation in which
+$Q=-\tau^2+|z|^2$. Division of the homogeneous cubic by $Q$ in $\tau$
+gives $\mathcal N=Q\Lambda+\tau A_2(z)+A_3(z)$. On
+$\tau=\pm|z|$, nullity gives $\pm|z|A_2+A_3=0$, so both remainders
+vanish. Multiplication by $Q$ is injective on polynomials, giving
+uniqueness. Equality of the cubic coefficients reads
+\[
+ T^{\alpha\beta\gamma}
+ =\tfrac13\bigl(q^{\alpha\beta}\varpi^\gamma
+ +q^{\beta\gamma}\varpi^\alpha+q^{\gamma\alpha}\varpi^\beta\bigr).
+\]
+Contracting with $h_{\alpha\beta}$ gives
+$h_{\alpha\beta}T^{\alpha\beta\gamma}=2\varpi^\gamma$,
+which also proves smooth dependence. The basis choice has changed no
+independent variables in the Cauchy problem.
+\end{proof}
+
+For $\widetilde q=cq$ with $c>0$, \eqref{eq:conformal-null} gives
+$\widetilde\Lambda_p(\xi)=\Lambda_p(\xi)+D_\xi\log c$.
+On a small state ball, a multiplier making the cubic vanish for
+\emph{every} $\xi$ therefore exists precisely when the state one-form
+$\boldsymbol\varpi=\varpi^\gamma\dd p_\gamma$ is closed:
+one must solve $\dd_p\log c=-\boldsymbol\varpi$.
+We use explicit multipliers below; we do not assert a general normal
+form or an exhaustive classification here.
+
+\subsection{Polynomial families and a nonvariational example}
+
+The wedge $p\wedge\xi$ is constant along the compatible state line
+$p+s\xi$. This simple observation generates exact null families.
+
+\begin{proposition}[Exterior-product construction]
+\label{prop:wedge-null}
+Let $Q_0$ be a constant admissible Lorentz form,
+$\mathfrak B$ a constant bilinear form on
+$\R^4\times\Lambda^2\R^4$, and $\mathfrak C$ a constant symmetric
+bilinear form on $\Lambda^2\R^4$. The symbol
+\begin{equation}
+ \widetilde Q_p(\xi)=Q_0(\xi)+\mathfrak B(\xi,p\wedge\xi)
+                      +\mathfrak C(p\wedge\xi,p\wedge\xi)
+ \label{eq:wedge-null}
+\end{equation}
+defines a symmetric principal matrix of degree at most two in $p$,
+admissible near zero, whose cubic vanishes identically for every $\xi$.
+\end{proposition}
+
+\begin{proof}
+Polarize the homogeneous quadratic expression in $\xi$ to obtain the
+matrix. Since $(p+s\xi)\wedge\xi=p\wedge\xi$, its derivative along
+that state line is zero. This derivative is exactly the null cubic.
+Admissibility follows by continuity from $q(0)=q_0$.
+\end{proof}
+
+For example, with $X=m^{-1}(p,p)$, $Y=m^{-1}(p,\xi)$ and
+$Z=m^{-1}(\xi,\xi)$, the minimal-graph polynomial representative has
+symbol $(1+X)Z-Y^2$. Its quadratic addition is the wedge expression
+\begin{equation}
+ \tfrac12m^{\alpha\gamma}m^{\beta\delta}
+ (p\wedge\xi)_{\alpha\beta}(p\wedge\xi)_{\gamma\delta}
+ =XZ-Y^2.
+ \label{eq:minimal-wedge}
+\end{equation}
+The construction has a classical line-complex interpretation. The
+symmetrized condition in \cref{prop:null-divisibility} appears in
+Ferapontov--Moss \cite[Introduction, (3); Section 2.3, Theorem 1]{FerapontovMoss2012}.
+Their introduction states the associated equivalence in dimensions at
+least three, while their detailed eleven-type classification concerns
+three independent variables. Its transformations can mix the unknown
+and coordinates. We use this as structural context, without transferring
+that list or its equivalences to a fixed-coordinate $3+1$ Sobolev theory.
+

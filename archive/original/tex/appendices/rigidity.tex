@@ -1,0 +1,37 @@
+\section{Rigidity of all-state cone degeneracy}\label{app:rigidity}
+\status{elementary algebra and a conditional reduction}
+\begin{lemma}\label{lem:cone-rigidity}
+Let $g$ be a Lorentzian form in dimension at least three, and let $A$ be a
+symmetric bilinear form. If $A(L,L)=0$ on the $g$-null cone, then $A=\lambda g$.
+\end{lemma}
+\begin{proof}
+In a Lorentz-orthonormal basis write a null vector as $(1,\omega)$ with
+$|\omega|=1$. Comparing $\omega$ and $-\omega$ gives $A_{0i}=0$.
+The spatial quadratic form $A_{ij}\omega_i\omega_j$ is the constant
+$-A_{00}$ on the unit sphere, hence $A_{ij}=-A_{00}\delta_{ij}$.
+Thus $A=(-A_{00})g$.
+\end{proof}
+Applied to $A=g'(a)$ for each $a$, the lemma gives
+$g'(a)=\lambda(a)g(a)$. Solving this scalar matrix ODE yields
+\[
+ g(a)=\exp\left(\int_0^a\lambda(b)\,db\right)g(0)=\Omega(a)^2m.
+\]
+The dual statement applied to a symmetric $N^{\alpha\beta}(a)$ vanishing
+on the actual null covectors gives $N=n_0(a)q(a)$.
+If both all-state conditions hold, the conformal scalar-wave formula in
+four dimensions reduces \eqref{eq:model} to
+\[
+ \Box_m\phi=b(\phi)m^{\alpha\beta}p_\alpha p_\beta,
+ \qquad b=n_0-2\Omega'/\Omega.
+\]
+Choose $F''+bF'=0$ and $F'\ne0$. Then $\psi=F(\phi)$ solves
+$\Box_m\psi=0$. On a field interval where $F$ is a smooth diffeomorphism,
+with $F(0)=0$, standard Sobolev composition in $H^s(\R^3)$, $s>3/2$, and
+multiplication into $H^{s-1}$ transfer the linear evolution locally to the
+original variable. No coordinate transformation is involved.
+
+This is a genuine simplification of the scalar all-state class. It explains
+why imposing \eqref{eq:all-state} as an endpoint technical hypothesis would
+remove the intended cone-changing problem. By contrast, removing a source
+$N=n_0q$ alone, as in \cref{sec:problem}, leaves the cone-changing metric
+family intact.

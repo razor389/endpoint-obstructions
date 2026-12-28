@@ -1,0 +1,87 @@
+\documentclass[11pt,oneside]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,slashed}
+\usepackage{microtype,enumitem,booktabs,array,xcolor,fancyhdr}
+\usepackage[backend=biber,style=numeric,sorting=nyt,giveninits=true]{biblatex}
+\addbibresource{references/references.bib}
+\addbibresource{references/combined.bib}
+\AtEveryBibitem{\iffieldequalstr{eprinttype}{arxiv}{\clearfield{url}\clearfield{urlyear}\clearfield{urlmonth}\clearfield{urlday}}{}}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage[nameinlink,noabbrev]{cleveref}
+\hypersetup{pdftitle={Endpoint obstructions and nonlinear null structure for scalar quasilinear waves}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb R}
+\newcommand{\pa}{\mathrm{PA}_2}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\snabla}{\slashed{\nabla}}
+\DeclareMathOperator{\diam}{diam}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator*{\esssup}{ess\,sup}
+\numberwithin{equation}{section}
+\setlength{\emergencystretch}{2em}
+\setlist{nosep,leftmargin=*}
+\makeatletter
+\renewcommand*\l@subsection{\@dottedtocline{2}{1.5em}{3.3em}}
+\makeatother
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Endpoint obstructions for scalar quasilinear waves}
+\fancyfoot[C]{\thepage}
+\title{Endpoint obstructions and nonlinear null structure\\
+for scalar quasilinear waves}
+\author{}
+\date{1 October 2026}
+\begin{document}
+\maketitle
+\vspace{-2em}
+\begin{abstract}
+We study two endpoint obstructions in fixed $3+1$ coordinates.
+For the covariant equation $\Box_{g(\phi)}\phi=0$, any variation of a
+characteristic support speed produces compact $H^2\times H^1$ data
+with no bounded-$H^2$ limit of common-time smooth solutions with
+mollified data. If the metric is nonconformal on every neighborhood
+of zero, these data can be arbitrarily small with fixed support.
+Conversely, an exact scalar linearization gives conformal families
+local endpoint well-posedness and strong proper approximation.
+Thus conformality near zero characterizes universal small-data
+proper endpoint solvability for this covariant class.
+For the homogeneous reduced equation
+$q^{\alpha\beta}(\partial\phi)\partial_{\alpha\beta}\phi=0$,
+the analogous $H^3\times H^2$ obstruction is governed by the
+nonlinear null cubic on the actual characteristic cone.
+The proof uses compatible simple waves, logarithmic concentration,
+and local comparison on smooth causal caps. Uniform localization
+allows the nonlinearity to vanish to arbitrary order at the reference
+state. The solution classes are specified explicitly.
+The derivative-dependent null condition admits nonconformal families,
+including timelike minimal graphs. We develop their algebraic and
+variational structures, derive exact graph curvature identities,
+and explain a conditional connection between the fixed-graph $11/4$
+regularity count and $L^2$ curvature flux. General sufficiency of
+the derivative-dependent null condition is not asserted.
+\end{abstract}
+{\small\tableofcontents}
+\clearpage
+\input{papers/combined/introduction}
+\part{The covariant scalar equation}
+\renewcommand{\pa}{\mathrm{PA}_2}
+\input{papers/combined/covariant}
+\clearpage
+\part{The derivative-dependent equation}
+\renewcommand{\pa}{\mathrm{PA}_3}
+\input{papers/combined/derivative}
+\clearpage
+\part{Null families and the positive problem}
+\input{papers/combined/examples}
+\input{papers/combined/null-families}
+\input{papers/combined/discussion}
+\clearpage
+\printbibliography[heading=bibintoc,title={References}]
+\end{document}

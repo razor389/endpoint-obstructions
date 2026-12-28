@@ -1,0 +1,207 @@
+\subsection{Alignment and the Gauss identity for minimal graphs}
+\label{sec:minimal-structure}
+
+For the minimal graph in \eqref{d:eq:minimal}, write $g=m+d\phi\otimes d\phi$, $X=m^{-1}(d\phi,d\phi)$,
+$D=1+X>0$, and $q=g^{-1}$. For any null vector $L$,
+\begin{equation}
+ G_{LL}^{\gamma}:=
+ L^\alpha L^\beta\partial_{p_\gamma}g_{\alpha\beta}
+       =2(L\phi)L^\gamma.
+ \label{eq:minimal-alignment}
+\end{equation}
+Indeed $\partial_{p_\gamma}g_{\alpha\beta}
+=\delta_\alpha^\gamma p_\beta+p_\alpha\delta_\beta^\gamma$.
+For a general null family, inverse differentiation only shows
+$G_{LL}^{\gamma}k_\gamma=0$ when $L=qk$ and $q(k,k)=0$:
+$\mathcal N=-G_{LL}^{\gamma}k_\gamma$.
+This places $G_{LL}$ in the null hyperplane $\ker k$. For example,
+in \eqref{eq:affine-null-example} at $p=0$, $k=(-1,0,1,0)$ gives
+$L=(1,0,1,0)$ and $G_{LL}=(0,-2,0,0)$, transverse to the generator
+within $\ker k$. Formula \eqref{eq:minimal-alignment} supplies
+the stronger alignment. The same computation for the graph family
+replaces $L\phi$ by $(a+\kappa p)(L)$.
+
+For the unit spacelike normal of the graph, choose the sign so that
+its second fundamental form is
+\begin{equation}
+ \mathrm{II}_{\alpha\beta}=D^{-1/2}\partial_{\alpha\beta}\phi.
+ \label{eq:minimal-second-form}
+\end{equation}
+Thus the equation is $\operatorname{tr}_g\mathrm{II}=0$.
+\Cref{prop:graph-curvature}, with $c=D^{-1}$, gives
+\begin{equation}
+ R_{\alpha\beta\gamma\delta}[g]
+ =\mathrm{II}_{\alpha\gamma}\mathrm{II}_{\beta\delta}
+       -\mathrm{II}_{\alpha\delta}\mathrm{II}_{\beta\gamma},
+ \qquad
+ \operatorname{Ric}_{\beta\delta}[g]
+ =-q^{\alpha\gamma}\mathrm{II}_{\alpha\delta}\mathrm{II}_{\beta\gamma}.
+ \label{eq:minimal-gauss}
+\end{equation}
+The Gauss identity holds off the equation. The displayed Ricci
+contraction uses $\operatorname{tr}_g\mathrm{II}=0$, as does the
+vanishing of the contracted connection. These properties remove
+the generic term linear in $\partial^3\phi$ from graph curvature and
+make the original graph coordinates harmonic. They do not make the
+metric vacuum.
+
+\subsection{Two forms of the graph linearization}
+\label{app:linearization}
+
+The metric in the Gauss identity depends on the representative.
+For the Lagrangian in \cref{prop:graph-lagrangian},
+\cref{prop:variational-linearization} gives
+\begin{equation}
+ q_{\mathscr L}=\mathcal Q_h^{-1/2}q_h,
+ \qquad
+ \widehat h=|\det G|^{-1/2}\mathcal Q_h^{-1}h.
+ \label{eq:graph-versus-linear-metric}
+\end{equation}
+To check the factor, $\det q_{\mathscr L}=(\det G)^{-1}\mathcal Q_h^{-3}$.
+For minimal graphs, $\widehat g=D^{-1}g$. The full variational
+linearization is $D^{-3/2}\Box_{\widehat g}$ by
+\eqref{eq:variational-linear-metric}. On a solution background
+$\Box_g$ gives its principal part after multiplication by $D^{1/2}$. Conformal curvature
+corrections involve second derivatives of $\log D$, and hence
+generically third derivatives of $\phi$. The Gauss formula
+\eqref{eq:minimal-gauss} applies to $g$ and cannot be assigned unchanged
+to $\widehat g$. There is a useful alternative on a smooth solution.
+
+\paragraph{Conjugation on the graph.}
+Let $\mathcal L_\phi$ denote the linearization of
+$q_h^{ab}\phi_{ab}$ for the graph representative of
+\cref{prop:graph-lagrangian}. Write $A=\tfrac12\log\mathcal Q_h$
+and $\operatorname{Scal}_h=q_h^{ab}\operatorname{Ric}_{ab}$.
+Then
+\begin{equation}
+ \mathcal L_\phi v
+ =\Box_h v-2q_h(\dd A,\dd v)
+ =e^A(\Box_h-\operatorname{Scal}_h)(e^{-A}v).
+ \label{eq:graph-conjugation}
+\end{equation}
+Indeed $A_a=Z^\mu S_{\mu a}$ by the determinant derivative.
+Differentiating the inverse in the variation direction $\dd v$ gives
+the first equality by \eqref{eq:graph-harmonic-ricci}. Differentiating
+$q_h^{ab}S_{ab}=0$ in $x^\mu$ gives
+$q_h^{ab}\partial_\mu S_{ab}=2q_h^{a\nu}S_{\nu\mu}Z^b S_{ab}$.
+Thus, raising indices with $q_h$ and using \eqref{eq:graph-Z-derivative},
+\[
+ \Box_h A
+ =q_h^{ab}(\partial_a Z^\mu) S_{\mu b}
+      +Z^\mu q_h^{ab}\partial_\mu S_{ab}
+ =q_h(\dd A,\dd A)+cS_{ab}S^{ab}
+ =q_h(\dd A,\dd A)-\operatorname{Scal}_h .
+\]
+The product rule proves \eqref{eq:graph-conjugation}. For minimal
+graphs the new unknown is $D^{-1/2}v$. Estimating this change of
+unknown and the quadratic potential at low regularity is a separate
+problem.
+
+\subsection{Spatial curvature and null flux at \texorpdfstring{$s=11/4$}{s=11/4}}
+\label{sec:minimal-curvature-count}
+
+The graph Gauss identity gives a concrete reason to examine $11/4$.
+On a three-dimensional manifold with controlled Sobolev geometry,
+\begin{equation}
+ H^{3/4}\hookrightarrow L^4,
+ \qquad L^4\cdot L^4\hookrightarrow L^2,
+ \qquad \frac{11}{4}=2+\frac34.
+ \label{eq:curvature-regularity-count}
+\end{equation}
+This is an exact product count for curvature quadratic in second
+derivatives. Its application on a characteristic hypersurface requires
+a trace estimate, rather than just the corresponding spatial norm.
+
+\begin{proposition}[Spatial curvature and conditional characteristic flux]
+\label{prop:minimal-conditional-flux}
+Let $\phi$ be a smooth minimal-graph solution on an admissible compact
+gradient range, with $D$ bounded below. On a fixed time slice, set
+$E_s=\|\phi\|_{H^s(\R^3)}+\|\phi_t\|_{H^{s-1}(\R^3)}$.
+For $s=11/4$ and $E_s\le M$,
+\begin{equation}
+ \|\mathrm{II}\|_{H^{3/4}(\Sigma_t)}\le C_M E_s,
+ \qquad \|R[g]\|_{L^2(\Sigma_t)}\le C_M E_s^2.
+ \label{eq:minimal-spatial-curvature}
+\end{equation}
+Take the inhomogeneous Sobolev norms componentwise in the original
+Cartesian coordinates, including components with time indices.
+Use Euclidean component norms. The induced slice measure is uniformly
+equivalent to $\dd x$ on the given range.
+
+Let $\mathcal H$ be a smooth null hypersurface with spacelike sections
+$S_t$. Use $\dd t\dd A_{S_t}$ with $g$-area on the sections, and the
+Euclidean norm of the components in a bounded adapted frame
+$(L,U,E_1,E_2)$ with $Lt=1$, $g(L,U)=-2$ and orthonormal section
+vectors. For the first bound fix an auxiliary Riemannian metric on
+$\mathcal H$ and assume its scalar $H^{3/4}$ norm controls $L^4$
+for the stated measure with constant $C_{\mathcal H}$. Apply this
+norm to each frame component separately. With finite right sides,
+\begin{align}
+ \|R[g]\|_{L^2(\mathcal H)}
+ &\le C C_{\mathcal H}^2
+                         \|\mathrm{II}\|_{H^{3/4}(\mathcal H)}^2,
+ \label{eq:minimal-full-conditional-flux}\\
+ \|R[g]\cdot L\|_{L^2(\mathcal H)}
+ &\le C\|\mathrm{II}\|_{L^4(\mathcal H)}
+                    \|\mathrm{II}(L,\cdot)\|_{L^4(\mathcal H)}.
+ \label{eq:minimal-mixed-flux}
+\end{align}
+Here $R\cdot L$ denotes all frame components with at least one slot
+equal to $L$; the second bound needs only the stated two $L^4$ norms.
+\end{proposition}
+
+\begin{proof}
+On a slice, $p\in H^{7/4}$, the spatial Hessian and mixed time-space
+derivatives lie in $H^{3/4}$, and the solved equation gives
+\[
+ \phi_{tt}=-(q^{00})^{-1}
+          (2q^{0i}\phi_{ti}+q^{ij}\phi_{ij}).
+\]
+Smooth functions of $p$ on the compact admissible range belong to
+a constant plus $H^{7/4}$. Since $7/4>3/2$, the fractional product
+estimate makes them bounded multipliers on $H^{3/4}$, with constants
+controlled by $M$ and the range. This bounds all components of
+$\partial^2\phi$ and then \eqref{eq:minimal-second-form} in
+$H^{3/4}$. The spatial embedding and Gauss formula prove
+\eqref{eq:minimal-spatial-curvature}.
+On $\mathcal H$, apply the assumed embedding and H\"older's inequality
+to \eqref{eq:minimal-gauss}. For the last assertion use
+\[
+ R(A,B,C,L)
+ =\mathrm{II}(A,C)\mathrm{II}(B,L)
+                  -\mathrm{II}(A,L)\mathrm{II}(B,C).
+\]
+Curvature symmetries cover any other placement of $L$.
+\end{proof}
+
+The slice estimate is supplied by the scalar regularity and equation.
+The null-hypersurface norms and Sobolev constants in the second part
+are additional hypotheses. An ordinary bulk or slice bound cannot be
+restricted uniformly to a characteristic hypersurface for free, and
+the null induced metric itself is degenerate. A prospective proof
+must construct the optical geometry and justify the characteristic
+products, uniformly under smooth approximation. The mixed estimate
+\eqref{eq:minimal-mixed-flux} may be a more useful target than imposing
+isotropic $H^{3/4}(\mathcal H)$ control on every component of
+$\mathrm{II}$.
+
+Klainerman--Rodnianski--Szeftel use this derivative count for a
+curvature input in the vacuum problem. Their bootstrap requires
+spatial $L^2$ curvature and $L^2(\mathcal H)$ control of
+$R\cdot L$, together with a regular null geometry and further
+connection and product bounds
+\cite[Section 5.2, Definition 5.3; Section 5.3, (5.3)--(5.4)]{KRS2014}.
+To compare normalizations, use here
+$Lt=1$, $g(L,U)=-2$, and lapse $n=(-q^{00})^{-1/2}$.
+For the future slice unit normal $T$, $g(L,T)=-n$, so
+$L_{\mathrm{KRS}}=n^{-1}L$ has their normalization $g(L_{\mathrm{KRS}},T)=-1$.
+On the compact admissible range $0<c_0\le n\le C_0$, so the two
+normalizations give comparable component bounds.
+The scalar Ricci source in \eqref{eq:minimal-gauss} must be retained.
+Even with the characteristic bounds in
+\cref{prop:minimal-conditional-flux}, an approach along the lines of
+\cite[Section 2, Steps B--C]{KRS2014} would still require uniform
+control of the optical geometry, the error of a plane-wave parametrix
+and the multilinear and difference estimates. The conjugation
+\eqref{eq:graph-conjugation} also requires control of the quadratic
+curvature potential at the regularity of the solution.

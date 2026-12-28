@@ -1,0 +1,4 @@
+interface:
+  display_name: "Endpoint Review Integration"
+  short_description: "Track objections, corrections and handoff"
+  default_prompt: "Use $eo-integrate to integrate the review record, check affected claims and prepare the local handoff."

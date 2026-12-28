@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "kind": "blind-derivation",
+  "created_utc": "2026-12-27T22:39:12.683330+00:00",
+  "question_sha256": "bf475dee3ce5bd29b394eb175f345d04e57740a6009b8b315a56e4397f26308d",
+  "inputs": {
+    ".agents/skills/eo-derive/SKILL.md": "71973fc1c4b9d7c8a97566c8da6b7bdb76ecc7e9f96da28cf7af3fcf429e1c0a",
+    "agents/REVIEW_TEMPLATE.md": "ddd64f316fff3470595469fcca3ceae115c85a6a8bb9f04492d7b5fabad14ba0"
+  },
+  "claims": {}
+}

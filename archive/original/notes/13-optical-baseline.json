@@ -1,0 +1,40 @@
+{
+  "date": "2026-10-01",
+  "authorization": "User: okay proceed with your recommendation, following the detailed workbook-target discussion.",
+  "task12_baseline_verified_before_edits": true,
+  "historical_workbook_hashes": {
+    "main.tex": "bc7c9fbd851a847757c0bcd3509ae1d1c9a22c63bfb27d6641db0cfcc80ac6cf",
+    "build/research-notes.pdf": "590a74ecdd0ad4ff3bf21eb8f7b7c90da889fd5503d2ddabeb8726c4f0ec88ac",
+    "tex/derivative/01_equations.tex": "1299c6161028f69af11e4f784d180f96d5d51a38a3e40fd5d72b3f473bf1b1bd",
+    "tex/derivative/02_curvature.tex": "61b416d595c1c9d180529aa7990e41e2a400655cda796b2e382ae43ed03f1a3a",
+    "tex/derivative/03_null_geometry.tex": "a56f2a3f6ed0a1131c135fef9fc081b6d2eb9a9df5da25ae6745aa7bab7d1b6e",
+    "tex/derivative/04_energy.tex": "7b00df5ec6f00bd7911572d9745dd3a802e23ad4986cda519fbd72a79529aff2",
+    "tex/derivative/05_null_gain.tex": "29bc9bb05c4ad3f951a7e4ca032ca84d1a8cf3e7f435fb7b7e47096b25d26c76",
+    "tex/derivative/06_parametrix.tex": "4278a6cc5b1337781553ac0e2897c9135984fb92d563f8e20becfaf8b9f7574d",
+    "tex/derivative/07_mass_aspect.tex": "21d87fe40039a1111dd19597e2d82f961fe36bb2655fe83d86b8d12f6c061067",
+    "tex/derivative/08_energy_bulk.tex": "e0c24c0c120d6729b6b7d6b343c70919689b9b5c0bcdfc388bcef9aad42b72b6"
+  },
+  "preserved_this_task": {
+    "papers/endpoint-obstructions.tex": "d3558ac48d8218bc3d0e76604bbf5b2a8df2f8e89ba4a38416a3a0df76e086d1",
+    "build/endpoint-obstructions.pdf": "fd464d1a8c76d6a33276e23dd15b38e3ec043a87b05699645ce91d1fe798a75a",
+    "references/combined.bib": "0c472d63b8a8ee9a55fd654258311dc551996524b3227856e05e9b773a69ec4f",
+    "references/references.bib": "61b1390f7dfb16aeaf46a1972017da9e9adb17fd61a25b8a9273860db7ee3303",
+    "tex/macros.tex": "24fb228f7ea7564e69c70b6358fe18d4f3ee0f4a90e491c91d71cb2eea236bec",
+    "papers/combined/affine-variational.tex": "cfed8c07c9cd2bf213f0a914d8f504316f5e5f25f05e87079b07e927ab805947",
+    "papers/combined/conformal-converse.tex": "f7f62439c4ee94ee3bc33564fd986ab004002e9877005e836ea0a8d9138d2c4e",
+    "papers/combined/conformal-statements.tex": "9ad6f1daa9c12459411ced5b2fcad84df6ccfee646fe44479cd8d40fc89513e0",
+    "papers/combined/conformal-weak.tex": "ed111a843b458e1ee87685bac3906437f03d7d427b127b2e36dceb624c5b335f",
+    "papers/combined/covariant.tex": "a648953ebcf6aa07694801e7519eaadc18c3688a823fb74fdb09cd850c775766",
+    "papers/combined/derivative.tex": "20fa0adea6e8c293b3813a1a13514f01ef04b1a28b0ea8cec37ee184a75f7e0f",
+    "papers/combined/discussion.tex": "27db3ade023685f674f4015e05f5af1cdd7b9cb5b73afd57b082a654114a3948",
+    "papers/combined/examples.tex": "0464411aecab55247f9609e2144aeeac22931ef1d8caafd89271b52906a704f1",
+    "papers/combined/graph-curvature.tex": "b50c85e24e81bdf6397dd062b8b055803a94d3c79bb6f5fea68c94079e7385cd",
+    "papers/combined/introduction.tex": "a7f8801848d4f5fbac51b29be15fe3c31eeb80811020e1729ee130f9e9653ff3",
+    "papers/combined/lorentz-lagrangians.tex": "a7d1b03067b68002bd05365d4aa0273187a6224c3a1aad1b70e13b52d36be9e3",
+    "papers/combined/minimal-structure.tex": "996eb4d7f6f189ebb39bb3aca8e41faa6a7a503d8f024438e29835968fc5195e",
+    "papers/combined/null-algebra.tex": "0eca720ba6ed5d25bfb5db50191b532e584eb4baa21fa0394ff90eaf42b3f95e",
+    "papers/combined/null-families.tex": "52998c2f0da4d0a6dcdff4cace1ce948667c70280f41ff3644abc82b20b1bd51",
+    "papers/combined/variational-families.tex": "7ff7543a4a448f1ebc4077bcfa554ccba1778a272579f9faaa93f23bff0610f2"
+  },
+  "policy": "Task 13 authorizes workbook additions; task-12 workbook hashes remain historical and are not reset. Import packets stay checked against task 12. The combined paper, its bibliography and shared macros remain unchanged, as do the original artifacts protected by combined_preservation.py."
+}

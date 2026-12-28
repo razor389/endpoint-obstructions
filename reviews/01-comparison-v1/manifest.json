@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "kind": "proof-review",
+  "created_utc": "2026-12-27T22:31:23.591595+00:00",
+  "question_sha256": "803d505412bc61d4e4d265fa615a143434a014b7c9c0af29becf0e32825299c7",
+  "inputs": {
+    ".agents/skills/eo-referee/SKILL.md": "3c7dfa29f80e19a71fdf0b78598c34834c530bfd5ef54f0b5c667ef6e281e2d2",
+    "agents/REVIEW_TEMPLATE.md": "ddd64f316fff3470595469fcca3ceae115c85a6a8bb9f04492d7b5fabad14ba0",
+    "papers/combined/conformal-statements.tex": "9ad6f1daa9c12459411ced5b2fcad84df6ccfee646fe44479cd8d40fc89513e0",
+    "papers/combined/conformal-weak.tex": "ed111a843b458e1ee87685bac3906437f03d7d427b127b2e36dceb624c5b335f",
+    "papers/combined/covariant.tex": "a648953ebcf6aa07694801e7519eaadc18c3688a823fb74fdb09cd850c775766",
+    "papers/combined/derivative.tex": "20fa0adea6e8c293b3813a1a13514f01ef04b1a28b0ea8cec37ee184a75f7e0f",
+    "papers/endpoint-obstructions.tex": "d3558ac48d8218bc3d0e76604bbf5b2a8df2f8e89ba4a38416a3a0df76e086d1"
+  },
+  "claims": {
+    "A03": {
+      "fingerprint": "20d2b4d125515c851636ce8ca8f24320ba694764eac3d0e2b9c926cd753a13dd",
+      "claim": {
+        "id": "A03",
+        "status": "identity",
+        "claim": "For smooth covariant solutions u,v and w=u-v, Box_g(u) w equals [q(v)-q(u)] Hess(v) - C(u) dv dw - [C(u)-C(v)] dv dv, where C=q'+(log sqrt(abs(det g)))'q=-H.",
+        "file": "papers/combined/covariant.tex",
+        "labels": [
+          "c:lem:difference"
+        ],
+        "assignment": "01"
+      },
+      "audit": {
+        "dependencies": null,
+        "dependency_scope": "unmapped",
+        "input_files": [
+          "papers/endpoint-obstructions.tex",
+          "papers/combined/conformal-weak.tex",
+          "papers/combined/conformal-statements.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "identity"
+      }
+    },
+    "DD03": {
+      "fingerprint": "00326325c6dcd36c030f9f1613443af7e00b79b153dd28975d987227fa11626b",
+      "claim": {
+        "id": "DD03",
+        "status": "conditional",
+        "claim": "Common-time smooth exact solutions for the derivative-dependent reduced equation converge to a fixed local smooth solution on compact strict causal caps when their initial data converge smoothly on the compact base.",
+        "file": "papers/combined/derivative.tex",
+        "labels": [
+          "d:lem:comparison"
+        ],
+        "assignment": "01"
+      },
+      "audit": {
+        "dependencies": null,
+        "dependency_scope": "unmapped",
+        "input_files": [
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [
+          "Z_m <= kappa on moving balls, with kappa chosen for admissibility and lateral flux."
+        ],
+        "hypotheses": [
+          {
+            "statement": "Compact cap with admissible gradient margin, common smooth lifetime and smooth convergence on the base",
+            "supplier": "additional_assumption",
+            "status": "assumed"
+          }
+        ],
+        "estimate_role": "necessary_for_argument"
+      }
+    },
+    "EO01": {
+      "fingerprint": "9cec484f7354e01158bc825e89e0490c52330f343e486d5afebe5594187c9437",
+      "claim": {
+        "id": "EO01",
+        "status": "conditional",
+        "claim": "On the strict compact caps in Lemma 8.2, smooth solutions on a common interval converge locally smoothly to V given smooth convergence of both initial data on compact subsets of the base.",
+        "file": "papers/combined/covariant.tex",
+        "labels": [
+          "c:lem:comparison"
+        ],
+        "assignment": "01"
+      },
+      "audit": {
+        "dependencies": [
+          "A03"
+        ],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/endpoint-obstructions.tex",
+          "papers/combined/conformal-weak.tex",
+          "papers/combined/conformal-statements.tex"
+        ],
+        "bootstrap_inputs": [
+          "Small high order cap energy and small C0 field difference, improved by continuity for each fixed cap."
+        ],
+        "hypotheses": [
+          {
+            "statement": "Strict flux margin on a fixed compact cap and smooth comparison field",
+            "supplier": "additional_assumption",
+            "status": "assumed"
+          },
+          {
+            "statement": "Common-time smooth solutions and local smooth convergence on the initial base",
+            "supplier": "additional_assumption",
+            "status": "assumed"
+          }
+        ],
+        "estimate_role": "necessary_for_argument"
+      }
+    }
+  }
+}

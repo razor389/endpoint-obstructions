@@ -1,0 +1,146 @@
+\section{Introduction}
+\label{sec:introduction}
+
+An endpoint existence question first asks which coefficient families
+can support the proposed theory. A null condition at one background
+need not answer that question. An arbitrarily small compact datum can
+contain a small region close to a different constant state, and that
+region can carry a highly concentrated wave. The relevant obstruction
+must therefore be tested at neighboring states, including states where
+the nonlinear coefficient is extremely small.
+
+This paper carries out that test for two scalar equations:
+\begin{align}
+ \Box_{g(\phi)}\phi&=0,
+       &(\phi_0,\phi_1)&\in H^2(\R^3)\times H^1(\R^3),\label{eq:intro-cov}\\
+ q^{\alpha\beta}(\partial\phi)\partial_{\alpha\beta}\phi&=0,
+       &(\phi_0,\phi_1)&\in H^3(\R^3)\times H^2(\R^3).\label{eq:intro-der}
+\end{align}
+All coordinates and Sobolev norms are fixed. The metrics have signature
+$(-+++)$ and the given time slices are spacelike; neither unit lapse nor
+zero shift is imposed. Equation \eqref{eq:intro-cov} includes its
+connection terms. Equation \eqref{eq:intro-der} is the stated reduced
+equation, and is not replaced by a covariant scalar equation.
+
+\subsection{The two conclusions}
+
+For \eqref{eq:intro-cov}, a nonzero derivative of a characteristic support
+speed at any admissible scalar state gives a compact endpoint datum with
+no approximation limit bounded in $H^2$ on any interval $(0,T)$.
+If the metric family is not conformal on any neighborhood of zero,
+the obstructing data have arbitrarily small norm and support in one
+fixed ball; see \cref{c:thm:fixed,c:thm:small}. Consequently a
+small-data endpoint existence theory in the specified approximation
+class requires conformality on a neighborhood. An exact scalar
+linearization proves the converse, with uniqueness and a locally
+Lipschitz endpoint solution map; see
+\cref{thm:conformal-endpoint-positive,cor:conformal-endpoint-characterization}.
+This gives an equivalence for universal proper solvability. The quantifier over
+neighboring states is essential: vanishing of every Taylor coefficient
+of the cone variation at zero does not remove the obstruction.
+
+For \eqref{eq:intro-der}, define
+\begin{equation}
+ \mathcal N(p,\xi)=\partial_{p_\gamma}q^{\alpha\beta}(p)
+                         \xi_\alpha\xi_\beta\xi_\gamma .
+ \label{eq:intro-null}
+\end{equation}
+Failure of $\mathcal N(p,\xi)=0$ on the actual $q(p)$-null cone at
+arbitrarily small gradient states gives the corresponding arbitrarily
+small $H^3\times H^2$ obstruction; see \cref{d:thm:fixed,d:cor:small}.
+Thus the relevant necessary condition is the nonlinear null condition
+throughout a neighborhood of gradient space. This condition appears in
+\cite[Definition 11, printed p.~218]{Tataru2003} and
+\cite[Definition 1.2, (1.18)]{AiIfrimTataru2021}.
+
+The distinction between the equations is structural. For a metric
+depending on one undifferentiated scalar, stationarity of all cones
+forces conformality. In gradient space, the cubic in
+\eqref{eq:intro-null} only tests variation along a compatible
+characteristic direction. Its vanishing can coexist with changing
+cones. Timelike minimal graphs give the central example. The final part
+distinguishes polynomial nullity, variational structure and exact graph
+curvature, proves their overlaps, and gives a classification within a
+Lorentz-invariant ansatz. These are direct structural calculations;
+we make no priority claim for the elementary identities or conformal
+linearization.
+
+The approximation properties $\mathrm{PA}_2$ and $\mathrm{PA}_3$ are
+defined in \cref{c:def:pa,d:def:pa}. The conclusion excludes even
+$L^\infty((0,T);H^k)$ limits with those properties, for $k=2,3$,
+respectively. It does not exclude every distributional solution.
+The two proper-solution definitions retain their own admissible state
+range and common-time smooth approximation requirement.
+
+\subsection{Relation to Lindblad's counterexamples}
+
+Lindblad's published 1998 paper already establishes both endpoint
+counterexamples for model nonlinearities. In its opposite flat
+wave-operator convention, Theorem~1.2, equation~(1.7), includes
+\[
+ \Box_+u=uD^2u,\qquad
+ \Box_+u=(Du)D^2u,\qquad D=\partial_{x_1}-\partial_t,
+\]
+at $\dot H^2\times\dot H^1$ and $\dot H^3\times\dot H^2$,
+respectively \cite[p.~606]{Lindblad1998}. Its Definition~1.1 uses
+proper solutions selected by smooth approximation. Logarithmic
+concentration and comparison in smooth domains of dependence are
+central precedents; see its Lemma~1.7 and proof, pp.~608 and 618--621.
+
+The extension here is from these model examples to coefficient criteria:
+exact covariant cancellation in \eqref{eq:intro-cov}, compatibility in
+gradient space for \eqref{eq:intro-der}, and uniform localization when
+the nonzero defect tends arbitrarily rapidly to zero. The thresholds
+and characteristic concentration mechanism are not new. Nor is our
+positive-time singularity stronger: Lindblad's Theorem~1.8, p.~608,
+has infinite local norm at positive times, whereas our comparison
+solutions have finite local norms at each positive time and unbounded
+norms as $t\downarrow0$. We retain an explicit approximation class.
+
+The contribution is therefore a general obstruction test and its
+consequences for candidate coefficient families. We make no broader
+priority claim about all forms of quasilinear ill-posedness.
+
+\subsection{Why the construction works}
+
+The starting point is an exact planar simple wave. Its characteristics
+have a speed determined by the wave state. A logarithmic slope has
+enough concentration to make the characteristic Jacobian arbitrarily
+small, while the shrinking sections of a tangent three-dimensional
+ball keep the initial endpoint norm finite.
+
+The rough characteristic map is not inverted across its folded region.
+At each positive time we use an outgoing branch whose inverse is
+smooth on a comparison domain. The local endpoint norm on that
+domain grows without bound as time approaches zero. Smooth solutions
+with mollified data must agree with this branch in the approximation
+limit, because their initial data converge in every smooth seminorm
+away from the tip. This identification is made on a fixed compact
+causal cap before taking times toward zero.
+
+Two volume effects enter the lower bound. The longitudinal
+change of variables contributes the characteristic Jacobian, while
+the transverse area of the comparison ball also shrinks near its
+tip. Discarding either factor gives the wrong concentration rate.
+For the gradient-dependent equation, the wave must first be integrated
+to an exact scalar potential. This adds one derivative to the critical
+norm and introduces an additional inverse-speed term that must be
+estimated separately.
+
+Finally, the amplitude is chosen after the background and its nonzero
+speed derivative. Uniform estimates for the compact extension and
+state range then allow the background to approach zero. No uniform
+lower bound for the nonlinear defect is needed. This order of choices
+is what reaches families satisfying the classical null condition at
+zero, including infinitely flat perturbations.
+
+Part~I gives the covariant obstruction and its conformal endpoint
+converse. Part~II gives the derivative-dependent obstruction, whose
+null condition remains a necessary condition with an open general
+sufficiency problem. Part~III develops the surviving families and
+places them beside the known positive regularity results. For minimal
+graphs, curvature is quadratic in the second fundamental form; the
+three-dimensional product $H^{3/4}\cdot H^{3/4}\to L^2$ explains a
+potential geometric role for $11/4=2+3/4$. We distinguish the spatial
+bound this gives from the characteristic estimates still needed for
+a rough-parametrix argument.

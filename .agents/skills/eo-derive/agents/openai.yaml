@@ -1,0 +1,4 @@
+interface:
+  display_name: "Endpoint Derivation"
+  short_description: "Reconstruct a disputed step from the equations"
+  default_prompt: "Use $eo-derive to derive the disputed estimate and identify its exact assumptions."

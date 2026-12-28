@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "kind": "proof-review",
+  "created_utc": "2026-12-27T23:56:04.960491+00:00",
+  "question_sha256": "ff26849bdcf22078740c2dcc1555a16d43a52ba85c9bacf5094e49b9aa109035",
+  "inputs": {
+    ".agents/skills/eo-referee/SKILL.md": "3c7dfa29f80e19a71fdf0b78598c34834c530bfd5ef54f0b5c667ef6e281e2d2",
+    "agents/REVIEW_TEMPLATE.md": "ddd64f316fff3470595469fcca3ceae115c85a6a8bb9f04492d7b5fabad14ba0",
+    "papers/combined/conformal-statements.tex": "9ad6f1daa9c12459411ced5b2fcad84df6ccfee646fe44479cd8d40fc89513e0",
+    "papers/combined/conformal-weak.tex": "ed111a843b458e1ee87685bac3906437f03d7d427b127b2e36dceb624c5b335f",
+    "papers/combined/covariant.tex": "16d8b7a5894aca8d4be2b7b85d9f91a1c5fcb22ad4332f93d8237d417875a740",
+    "papers/endpoint-obstructions.tex": "270b0aaec404bffc2b9cf00873056a64d62e5ad6cb3ffac470827e52c43b64e3",
+    "references/READING_MAP.md": "cd2a117d0aa2160753693e55f2ddf01959bfe0415e41fe3b134ae4603d2527e2",
+    "references/combined.bib": "4a4eb642161aa4817616e98d5b3da9f1043bd6d00f93ed60e1f2a019f3efbb86",
+    "references/manifest.json": "7a8d1bb55bbe453c299157d6b4d37807b7f9c5055d36ff2e5156740d02ab310d",
+    "references/references.bib": "1e672830035bde9c972f99686fd0ba499104c91bb2f4d313334cd21baf09a5f5"
+  },
+  "claims": {
+    "A03": {
+      "fingerprint": "207d9ad6ca4bb9adb952dc0d010045315bbffd35eee9f52fba8bc9e274f6d02f",
+      "claim": {
+        "id": "A03",
+        "status": "identity",
+        "claim": "For C2 covariant solutions u,v and w=u-v, Box_g(u) w equals [q(v)-q(u)] Hess(v) - C(u) dv dw - [C(u)-C(v)] dv dv, where C=q'+(log sqrt(abs(det g)))'q=-H.",
+        "file": "papers/combined/covariant.tex",
+        "labels": [
+          "c:lem:difference"
+        ],
+        "assignment": "01"
+      },
+      "audit": {
+        "dependencies": null,
+        "dependency_scope": "unmapped",
+        "input_files": [
+          "papers/endpoint-obstructions.tex",
+          "papers/combined/conformal-weak.tex",
+          "papers/combined/conformal-statements.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "identity"
+      }
+    },
+    "EO05": {
+      "fingerprint": "d11755fe80e624ef1789f40630d75f91f32f3a571f9d7aadc7f9fa9d7aa83fec",
+      "claim": {
+        "id": "EO05",
+        "status": "conditional",
+        "claim": "A strong H2 x H1 approximation by smooth compact plateau data has maximal full-space classical (C2 up to the initial slice) lifespans bounded by 1/k_delta tending to zero. No assertion about the PA2 mollifications.",
+        "file": "papers/combined/covariant.tex",
+        "labels": [
+          "c:prop:persistence",
+          "c:eq:classical-difference"
+        ],
+        "assignment": "05"
+      },
+      "audit": {
+        "dependencies": [
+          "M09",
+          "A03",
+          "EO08",
+          "L03"
+        ],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [
+          {
+            "statement": "Zero-data agreement at C2 on each closed cap before collapse using the reference metric. Proposed repair for the objection on p. 3 awaits an independent check.",
+            "supplier": "scalar_energy",
+            "status": "proved_in_candidate"
+          }
+        ],
+        "estimate_role": "statement"
+      }
+    },
+    "EO08": {
+      "fingerprint": "6931aaf72b5cd29e0e383afe92db0e60f19c1c3a94d9c77046aef3e5b35bc356",
+      "claim": {
+        "id": "EO08",
+        "status": "conditional",
+        "claim": "Uncommuted cap energy inequality for a C2 scalar in a C1 Lorentz metric with spacelike slices and nonnegative outward flux for future causal vectors.",
+        "file": "papers/combined/covariant.tex",
+        "labels": [
+          "c:eq:cap-energy",
+          "c:eq:stress"
+        ],
+        "assignment": "01"
+      },
+      "audit": {
+        "dependencies": [],
+        "dependency_scope": "partial",
+        "input_files": [
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "necessary_for_argument"
+      }
+    },
+    "L03": {
+      "fingerprint": "c502fdfd4b8c28f62a33338eebb2a8ef21d1fe0c9416e2f8d1ecb64645e9341d",
+      "claim": {
+        "id": "L03",
+        "status": "established_source",
+        "claim": "A fixed bounded smooth domain has a compactly supported extension operator simultaneously bounded on H1, H2 and every Ck, as needed to preserve smooth cap data.",
+        "file": "papers/combined/covariant.tex",
+        "labels": [
+          "c:eq:extension"
+        ],
+        "assignment": "09"
+      },
+      "audit": {
+        "dependencies": null,
+        "dependency_scope": "unmapped",
+        "input_files": [
+          "papers/endpoint-obstructions.tex",
+          "references/references.bib",
+          "references/READING_MAP.md",
+          "references/manifest.json"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "source"
+      }
+    },
+    "M09": {
+      "fingerprint": "438019789228840264aa720be573df5f468ed9abffb3d039ad6def4454220613",
+      "claim": {
+        "id": "M09",
+        "status": "identity",
+        "claim": "For any smooth one-scalar Lorentz metric with spacelike t-slices, the planar simple-wave equation psi_t+v(psi,e)psi_s=0 solves the full covariant scalar equation when v is a characteristic root; no lapse or shift normalization is required.",
+        "file": "papers/combined/covariant.tex",
+        "labels": [
+          "c:lem:simple"
+        ],
+        "assignment": "02"
+      },
+      "audit": {
+        "dependencies": null,
+        "dependency_scope": "unmapped",
+        "input_files": [
+          "papers/endpoint-obstructions.tex"
+        ],
+        "bootstrap_inputs": [],
+        "hypotheses": [],
+        "estimate_role": "identity"
+      }
+    }
+  }
+}
